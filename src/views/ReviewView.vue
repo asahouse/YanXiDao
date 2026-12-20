@@ -202,13 +202,13 @@ function startReviewPractice() {
           <!-- TTS button -->
           <button
             @click="playTTS(item.sentenceEn)"
-            class="p-2.5 rounded-xl bg-[#1e2338] hover:bg-indigo-600 text-slate-300 hover:text-white transition-colors cursor-pointer"
+            class="p-2.5 rounded-xl bg-[#1e2338] hover:bg-indigo-600 text-slate-300 hover:text-white transition-colors cursor-pointer shrink-0"
             title="TTS发音"
           >
             <Volume2 class="w-4 h-4" />
           </button>
 
-          <div>
+          <div class="min-w-0 flex-1">
             <div class="text-sm font-bold text-slate-100 flex items-center gap-2.5 flex-wrap">
               <span>{{ item.sentenceEn }}</span>
               <span v-if="item.phonetic" class="text-xs text-slate-500 font-normal font-mono">/{{ item.phonetic }}/</span>
@@ -249,33 +249,33 @@ function startReviewPractice() {
         </div>
 
         <!-- Right actions & course info -->
-        <div class="flex items-center gap-4">
-          <div class="text-right text-[11px] text-slate-500">
-            <div>{{ item.courseTitle }}</div>
-            <div class="mt-0.5">{{ item.createdAt }}</div>
+        <div class="flex items-center gap-3.5 shrink-0">
+          <div class="text-right text-[11px] text-slate-500 shrink-0">
+            <div class="whitespace-nowrap max-w-[11rem] truncate" :title="item.courseTitle">{{ item.courseTitle }}</div>
+            <div class="mt-0.5 whitespace-nowrap font-mono">{{ item.createdAt }}</div>
           </div>
 
           <!-- 学会了 / 已掌握 (Mark learned) -->
           <button
             v-if="!item.isLearned"
             @click="handleMarkLearned(item.id)"
-            class="px-3.5 py-1.5 rounded-xl bg-[#1b2135] hover:bg-emerald-600/20 hover:text-emerald-400 hover:border-emerald-500/40 border border-[#27304d] text-xs font-semibold text-indigo-300 flex items-center gap-1.5 transition-all cursor-pointer"
+            class="px-3.5 py-1.5 rounded-xl bg-[#1b2135] hover:bg-emerald-600/20 hover:text-emerald-400 hover:border-emerald-500/40 border border-[#27304d] text-xs font-semibold text-teal-300 flex items-center gap-1.5 transition-all cursor-pointer whitespace-nowrap shrink-0"
           >
-            <CheckCircle class="w-3.5 h-3.5" />
+            <CheckCircle class="w-3.5 h-3.5 shrink-0" />
             <span>学会了</span>
           </button>
           <div
             v-else
-            class="px-3 py-1.5 rounded-xl bg-emerald-950/20 border border-emerald-800/30 text-emerald-400 text-xs font-semibold flex items-center gap-1.5"
+            class="px-3 py-1.5 rounded-xl bg-emerald-950/20 border border-emerald-800/30 text-emerald-400 text-xs font-semibold flex items-center gap-1.5 whitespace-nowrap shrink-0"
           >
-            <Check class="w-3.5 h-3.5" />
+            <Check class="w-3.5 h-3.5 shrink-0" />
             <span>已学会</span>
           </div>
 
           <!-- Delete single item -->
           <button
             @click="handleDeleteOne(item.id)"
-            class="p-2 rounded-xl text-slate-500 hover:text-rose-400 hover:bg-rose-500/10 transition-colors cursor-pointer"
+            class="p-2 rounded-xl text-slate-500 hover:text-rose-400 hover:bg-rose-500/10 transition-colors cursor-pointer shrink-0"
             title="从复习本移除"
           >
             <Trash2 class="w-3.5 h-3.5" />
