@@ -32,7 +32,7 @@ const userProgress = ref<UserProgress | null>(null)
 
 async function fetchUserProgress() {
   try {
-    const res = await userFetch(`/api/user/progress?courseId=${courseId.value}&userId=8723192`)
+    const res = await userFetch(`/api/user/progress?courseId=${courseId.value}`)
     if (res.ok) {
       userProgress.value = await res.json()
     }
@@ -59,9 +59,16 @@ function goBack() {
   router.back()
 }
 
+function showToast(msg: string) {
+  toastMsg.value = msg
+  setTimeout(() => {
+    if (toastMsg.value === msg) toastMsg.value = ''
+  }, 2600)
+}
+
 function startLesson(lesson: { id: string; sentenceCount?: number }) {
   if (lesson.sentenceCount !== undefined && lesson.sentenceCount === 0) {
-    alert('该课时暂未导入题目内容，请在后台管理系统中为此课时导入题库！')
+    showToast('该课时暂未导入题目内容，请在后台管理系统中导入题库')
     return
   }
   if (typeof window !== 'undefined' && window.speechSynthesis) {
@@ -89,7 +96,7 @@ function handleContinueLearning() {
   if (activeLesson) {
     startLesson(activeLesson)
   } else {
-    alert('该课程暂无已导入题目的课时，请先在后台管理系统中导入题目！')
+    showToast('该课程暂无已导入题目的课时，请先在后台管理系统中导入题目')
   }
 }
 
@@ -218,6 +225,8 @@ function formatDuration(seconds: number) {
               ? 'bg-[#181d33] border-indigo-500 shadow-lg shadow-indigo-950/60 ring-1 ring-indigo-500/50'
               : lesson.isRecent
               ? 'bg-[#161c2e] border-indigo-500/80 shadow-lg shadow-indigo-950/50'
+              : (lesson.sentenceCount || 0) === 0
+              ? 'bg-[#141826]/60 border-[#22283e]/60 opacity-65 hover:opacity-85'
               : 'bg-[#141826] border-[#22283e] hover:border-[#323b5c]'
           ]"
         >

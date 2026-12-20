@@ -10,6 +10,7 @@ import { ttsService } from '../services/ttsService'
 import { soundService } from '../services/soundService'
 import { userFetch } from '../utils/userApi'
 import VirtualKeyboard from '../components/practice/VirtualKeyboard.vue'
+import SceneCard from '../components/practice/SceneCard.vue'
 import PracticeSettingsModal from '../components/modals/PracticeSettingsModal.vue'
 import PersonalizationModal from '../components/modals/PersonalizationModal.vue'
 import ContentsDrawer from '../components/modals/ContentsDrawer.vue'
@@ -18,7 +19,6 @@ import confetti from 'canvas-confetti'
 import {
   ArrowLeft,
   Settings,
-  ChevronDown,
   BookOpen,
   RotateCcw,
   Palette,
@@ -26,13 +26,13 @@ import {
   Maximize2,
   Clock,
   Volume2,
-  Check,
   RefreshCw,
   X,
   ArrowRight,
   ChevronLeft,
   ChevronRight,
   Star,
+  Image as ImageIcon,
 } from 'lucide-vue-next'
 import type { PracticeMode } from '../types'
 
@@ -52,6 +52,24 @@ const lessonId = computed(() => route.params.lessonId as string)
 const currentLesson = computed(() => {
   return courseStore.getLessonById(lessonId.value) || courseStore.currentLesson
 })
+
+const currentCourse = computed(() => {
+  return courseStore.currentCourse?.id === courseId.value
+    ? courseStore.currentCourse
+    : courseStore.getCourseById(courseId.value)
+})
+
+const lessonProgressPercent = computed(() => {
+  const total = Math.max(1, practiceStore.totalSentences || 1)
+  return Math.min(100, Math.round(((practiceStore.currentSentenceIndex + 1) / total) * 100))
+})
+
+const modeTabs: Array<{ id: PracticeMode; label: string }> = [
+  { id: 'typing', label: '打字' },
+  { id: 'translation', label: '中译英' },
+  { id: 'dictation', label: '听写' },
+  { id: 'puzzle', label: '拼图' },
+]
 
 const currentSentence = computed(() => practiceStore.currentSentence)
 
@@ -1053,127 +1071,119 @@ function handleGlobalKeydown(e: KeyboardEvent) {
 
 <template>
   <div class="h-screen w-screen flex flex-col bg-[var(--user-practice-bg,#0a0c13)] text-white select-none overflow-hidden relative">
-    <!-- Top Toolbar (SRS 2.4.2) -->
-    <header class="h-14 flex items-center justify-between px-6 border-b border-[#1e2336]/80 bg-[#0d101b] shrink-0 z-30">
-      <!-- Left Return & Title Progress -->
-      <div class="flex items-center gap-4">
+    <!-- Single-row Immersive Header with live lesson progress bar -->
+    <header class="relative h-14 flex items-center justify-between px-4 md:px-6 border-b border-[#1e2336]/80 bg-[#0d101b]/95 backdrop-blur shrink-0 z-30 gap-3">
+      <!-- Left: Back + Title + Progress -->
+      <div class="flex items-center gap-3 min-w-0">
         <button
           @click="handleExit"
-          class="px-3 py-1.5 rounded-xl bg-[#1a2034] hover:bg-[#232b45] text-slate-300 hover:text-white text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer"
+          class="px-2.5 py-1.5 rounded-xl bg-[#1a2034] hover:bg-[#232b45] text-slate-300 hover:text-white text-xs font-semibold flex items-center gap-1 transition-colors cursor-pointer shrink-0"
+          title="返回课程详情"
         >
           <ArrowLeft class="w-3.5 h-3.5" />
-          <span>返回</span>
+          <span class="hidden sm:inline">返回</span>
         </button>
 
-        <div class="text-xs font-medium text-slate-300 flex items-center gap-2">
-          <span class="font-bold text-white">{{ currentLesson?.titleEn }} {{ currentLesson?.titleCn }}</span>
-          <span class="text-indigo-400 font-mono">({{ practiceStore.currentSentenceIndex + 1 }}/{{ practiceStore.totalSentences }})</span>
-          <button
-            v-if="nextLesson"
-            @click="proceedToNextLesson"
-            class="px-2.5 py-1 rounded-lg bg-indigo-600/20 hover:bg-indigo-600/30 border border-indigo-500/30 text-indigo-300 text-[11px] font-semibold flex items-center gap-1 transition-colors cursor-pointer ml-2"
-            title="快捷进入下一课时"
-          >
-            <span>下一课</span>
-            <ArrowRight class="w-3 h-3" />
-          </button>
+        <div class="flex items-center gap-2 min-w-0 text-xs">
+          <span class="font-bold text-white truncate max-w-[14rem] md:max-w-[20rem]">{{ currentLesson?.titleCn || currentLesson?.titleEn }}</span>
+          <span class="text-amber-300 font-mono font-semibold shrink-0">{{ practiceStore.currentSentenceIndex + 1 }}/{{ practiceStore.totalSentences }}</span>
+          <span class="hidden md:inline-flex items-center gap-1 text-slate-400 font-mono text-[11px] pl-2 border-l border-[#252c46] shrink-0">
+            <Clock class="w-3 h-3" />
+            {{ formattedTimer }}
+          </span>
         </div>
+
+        <button
+          v-if="nextLesson"
+          @click="proceedToNextLesson"
+          class="hidden xl:flex px-2.5 py-1 rounded-lg bg-indigo-600/20 hover:bg-indigo-600/30 border border-indigo-500/30 text-indigo-300 text-[11px] font-semibold items-center gap-1 transition-colors cursor-pointer shrink-0"
+          title="快捷进入下一课时"
+        >
+          <span>下一课</span>
+          <ArrowRight class="w-3 h-3" />
+        </button>
       </div>
 
-      <!-- Right Control Icons -->
-      <div class="flex items-center gap-2 text-xs">
-        <!-- Settings -->
+      <!-- Center: One-click Mode Segmented Pills -->
+      <div class="hidden lg:flex items-center gap-1 p-1 rounded-xl bg-[#141827] border border-[#232940] shrink-0">
         <button
-          @click="practiceStore.showSettingsModal = true"
-          class="px-3 py-1.5 rounded-xl bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 flex items-center gap-1.5 transition-colors cursor-pointer"
+          v-for="tab in modeTabs"
+          :key="tab.id"
+          @click="switchMode(tab.id)"
+          :class="[
+            'px-3 py-1 rounded-lg text-xs font-medium transition-all cursor-pointer',
+            practiceStore.mode === tab.id
+              ? 'bg-indigo-600 text-white shadow-sm font-semibold'
+              : 'text-slate-400 hover:text-slate-200 hover:bg-[#1e2438]'
+          ]"
         >
-          <Settings class="w-3.5 h-3.5" />
-          <span>设置</span>
+          {{ tab.label }}
+        </button>
+      </div>
+
+      <!-- Right: Compact Controls -->
+      <div class="flex items-center gap-1.5 text-xs shrink-0">
+        <!-- Split / Whole toggle -->
+        <button
+          v-if="practiceStore.mode !== 'puzzle'"
+          @click="toggleSplitMode(!practiceStore.isSplitMode)"
+          class="px-2.5 py-1.5 rounded-xl border text-xs font-medium transition-colors cursor-pointer"
+          :class="practiceStore.isSplitMode ? 'bg-indigo-600/25 border-indigo-500/50 text-indigo-200' : 'bg-[#161a2b] hover:bg-[#202740] border-[#252c46] text-slate-300'"
+          :title="practiceStore.isSplitMode ? '当前：拆句逐词练习（点击切换整句）' : '当前：整句练习（点击切换拆句）'"
+        >
+          {{ practiceStore.isSplitMode ? '拆句' : '整句' }}
         </button>
 
-        <!-- Mode Switch Dropdown -->
-        <div class="relative">
-          <button
-            @click="showModeDropdown = !showModeDropdown"
-            class="px-3 py-1.5 rounded-xl bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 flex items-center gap-1.5 transition-colors cursor-pointer"
-          >
-            <span>{{ getModeLabel(practiceStore.mode) }}</span>
-            <ChevronDown class="w-3.5 h-3.5" />
-          </button>
+        <!-- Scene Image toggle -->
+        <button
+          @click="practiceStore.showImage = !practiceStore.showImage"
+          class="p-1.5 rounded-xl border transition-colors cursor-pointer"
+          :class="practiceStore.showImage ? 'bg-amber-500/20 border-amber-500/40 text-amber-300' : 'bg-[#161a2b] hover:bg-[#202740] border-[#252c46] text-slate-400'"
+          :title="practiceStore.showImage ? '隐藏场景配图' : '显示场景配图'"
+        >
+          <ImageIcon class="w-3.5 h-3.5" />
+        </button>
 
-          <!-- Dropdown menu -->
-          <div
-            v-if="showModeDropdown"
-            class="absolute right-0 top-full mt-1.5 w-36 py-1.5 rounded-xl bg-[#181c2d] border border-[#29324e] shadow-2xl z-50 flex flex-col"
-          >
-            <button
-              @click="switchMode('translation')"
-              :class="['px-4 py-2 text-xs text-left flex items-center justify-between', practiceStore.mode === 'translation' ? 'text-indigo-400 font-bold' : 'text-slate-300 hover:bg-[#222840]']"
-            >
-              <span>中译英模式</span>
-              <Check v-if="practiceStore.mode === 'translation'" class="w-3.5 h-3.5" />
-            </button>
-            <button
-              @click="switchMode('dictation')"
-              :class="['px-4 py-2 text-xs text-left flex items-center justify-between', practiceStore.mode === 'dictation' ? 'text-indigo-400 font-bold' : 'text-slate-300 hover:bg-[#222840]']"
-            >
-              <span>听写模式</span>
-              <Check v-if="practiceStore.mode === 'dictation'" class="w-3.5 h-3.5" />
-            </button>
-            <button
-              @click="switchMode('typing')"
-              :class="['px-4 py-2 text-xs text-left flex items-center justify-between', practiceStore.mode === 'typing' ? 'text-indigo-400 font-bold' : 'text-slate-300 hover:bg-[#222840]']"
-            >
-              <span>打字练习</span>
-              <Check v-if="practiceStore.mode === 'typing'" class="w-3.5 h-3.5" />
-            </button>
-            <button
-              @click="switchMode('puzzle')"
-              :class="['px-4 py-2 text-xs text-left flex items-center justify-between', practiceStore.mode === 'puzzle' ? 'text-indigo-400 font-bold' : 'text-slate-300 hover:bg-[#222840]']"
-            >
-              <span>拼图模式</span>
-              <Check v-if="practiceStore.mode === 'puzzle'" class="w-3.5 h-3.5" />
-            </button>
-          </div>
-        </div>
-
-        <!-- Contents list -->
         <button
           @click="practiceStore.showContentsDrawer = true"
-          class="px-3 py-1.5 rounded-xl bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 flex items-center gap-1.5 transition-colors cursor-pointer"
+          class="p-1.5 rounded-xl bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 transition-colors cursor-pointer"
+          title="学习内容目录"
         >
           <BookOpen class="w-3.5 h-3.5" />
-          <span>学习内容</span>
         </button>
 
-        <!-- Reset progress -->
         <button
-          @click="resetProgress"
-          class="px-3 py-1.5 rounded-xl bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 flex items-center gap-1.5 transition-colors cursor-pointer"
+          @click="practiceStore.showSettingsModal = true"
+          class="p-1.5 rounded-xl bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 transition-colors cursor-pointer"
+          title="练习设置"
         >
-          <RotateCcw class="w-3.5 h-3.5" />
-          <span>重置进度</span>
+          <Settings class="w-3.5 h-3.5" />
         </button>
 
-        <!-- Personalization -->
         <button
           @click="practiceStore.showPersonalizationModal = true"
-          class="px-3 py-1.5 rounded-xl bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 flex items-center gap-1.5 transition-colors cursor-pointer"
+          class="p-1.5 rounded-xl bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 transition-colors cursor-pointer"
+          title="个性化外观"
         >
           <Palette class="w-3.5 h-3.5" />
-          <span>个性化</span>
         </button>
 
-        <!-- Report Issue -->
+        <button
+          @click="resetProgress"
+          class="hidden sm:flex p-1.5 rounded-xl bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 transition-colors cursor-pointer"
+          title="重置本节进度"
+        >
+          <RotateCcw class="w-3.5 h-3.5" />
+        </button>
+
         <button
           @click="practiceStore.showReportModal = true"
-          class="px-3 py-1.5 rounded-xl bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 flex items-center gap-1.5 transition-colors cursor-pointer"
+          class="hidden sm:flex p-1.5 rounded-xl bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 transition-colors cursor-pointer"
+          title="内容报错"
         >
           <AlertCircle class="w-3.5 h-3.5" />
-          <span>报错</span>
         </button>
 
-        <!-- Fullscreen -->
         <button
           @click="toggleFullscreen"
           class="p-1.5 rounded-xl bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 transition-colors cursor-pointer"
@@ -1182,75 +1192,29 @@ function handleGlobalKeydown(e: KeyboardEvent) {
           <Maximize2 class="w-3.5 h-3.5" />
         </button>
       </div>
+
+      <!-- Thin ambient progress line along bottom edge -->
+      <div class="absolute bottom-0 left-0 right-0 h-[2px] bg-[#1a2033]">
+        <div
+          class="h-full bg-gradient-to-r from-indigo-500 via-purple-400 to-amber-400 transition-all duration-300"
+          :style="{ width: `${lessonProgressPercent}%` }"
+        ></div>
+      </div>
     </header>
 
-    <!-- Sub Toolbar: Timer & Split / Image toggles (SRS 2.4.3) -->
-    <div class="h-12 flex items-center justify-between px-6 border-b border-[#181c2c]/60 bg-[#0a0c14] shrink-0 text-xs">
-      <div class="flex items-center gap-4">
-        <!-- Timer -->
-        <div class="flex items-center gap-1.5 text-slate-400 font-mono">
-          <Clock class="w-3.5 h-3.5" />
-          <span>{{ formattedTimer }}</span>
-        </div>
-
-        <!-- Split / Whole toggle -->
-        <div class="flex items-center bg-[#151928] rounded-lg p-0.5 border border-[#22283e]">
-          <button
-            @click="toggleSplitMode(true)"
-            :class="['px-2.5 py-1 rounded text-xs font-medium transition-colors cursor-pointer', practiceStore.isSplitMode ? 'bg-indigo-600 text-white font-semibold' : 'text-slate-400 hover:text-slate-200']"
-          >
-            拆句练习
-          </button>
-          <button
-            @click="toggleSplitMode(false)"
-            :class="['px-2.5 py-1 rounded text-xs font-medium transition-colors cursor-pointer', !practiceStore.isSplitMode ? 'bg-indigo-600 text-white font-semibold' : 'text-slate-400 hover:text-slate-200']"
-          >
-            整句练习
-          </button>
-        </div>
-
-        <!-- Show Image switch -->
-        <label class="flex items-center gap-2 cursor-pointer text-slate-400 hover:text-slate-200">
-          <input type="checkbox" v-model="practiceStore.showImage" class="accent-indigo-600 w-4 h-4 rounded" />
-          <span>显示图片</span>
-        </label>
-      </div>
-
-      <!-- Favorite Sentence button -->
-      <button
-        @click="toggleFavoriteCurrentSentence"
-        :class="[
-          'flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs transition-colors cursor-pointer border',
-          isCurrentSentenceFavorited
-            ? 'bg-amber-500/20 text-amber-300 border-amber-500/40'
-            : 'bg-[#181d2f] hover:bg-[#23293f] text-slate-300 hover:text-white border-transparent'
-        ]"
-        :title="isCurrentSentenceFavorited ? '点击取消收藏此句' : '点击收藏此句 (Ctrl+S)'"
-      >
-        <Star class="w-3.5 h-3.5" :class="isCurrentSentenceFavorited ? 'text-amber-400 fill-amber-400' : 'text-slate-400'" />
-        <span>{{ isCurrentSentenceFavorited ? '已收藏' : '收藏 (Ctrl+S)' }}</span>
-      </button>
-
-      <!-- Quick TTS Speaker trigger -->
-      <button
-        @click="playSentenceTTS"
-        class="flex items-center gap-1.5 px-3 py-1 rounded-lg bg-[#181d2f] hover:bg-indigo-600 text-slate-300 hover:text-white transition-colors cursor-pointer"
-      >
-        <Volume2 class="w-3.5 h-3.5" />
-        <span>发音 (Ctrl+A)</span>
-      </button>
-    </div>
-
     <!-- Main Practice Center Stage -->
-    <main class="flex-1 flex flex-col items-center justify-center p-6 overflow-y-auto relative">
-      <div v-if="currentSentence" class="w-full max-w-3xl flex flex-col items-center text-center space-y-6">
-        <!-- Question Image (smooth fade) -->
-        <div
-          v-if="practiceStore.showImage && currentSentence.imageUrl"
-          class="w-56 h-36 rounded-2xl overflow-hidden shadow-2xl border border-[#262c44] bg-slate-800 shrink-0"
-        >
-          <img :src="currentSentence.imageUrl" alt="Question" class="w-full h-full object-cover" />
-        </div>
+    <main class="flex-1 flex flex-col items-center justify-center p-5 md:p-6 overflow-y-auto relative">
+      <div v-if="currentSentence" class="w-full max-w-3xl flex flex-col items-center text-center space-y-5">
+        <!-- Scene Illustration Card (real photo when available, rich offline scene card otherwise) -->
+        <SceneCard
+          v-if="practiceStore.showImage"
+          :image-url="currentSentence.imageUrl"
+          :sentence-en="currentSentence.sentenceEn"
+          :sentence-cn="currentSentence.sentenceCn"
+          :course-title="currentCourse?.title"
+          :lesson-title="currentLesson?.titleCn || currentLesson?.titleEn"
+          :course-cover="currentCourse?.cover"
+        />
 
         <!-- Chinese Translation (Hidden in dictation mode) -->
         <div
@@ -1316,9 +1280,9 @@ function handleGlobalKeydown(e: KeyboardEvent) {
               <div class="px-4 py-2 rounded-xl bg-white text-slate-900 font-bold text-xl shadow-lg">
                 {{ word.word }}
               </div>
-              <!-- Sub Tag -->
-              <span v-if="word.posTag" class="px-2 py-0.5 rounded text-[10px] bg-[#1a1f33] text-slate-400">
-                {{ word.posTag }}
+              <!-- Word meaning hint -->
+              <span v-if="word.meaning" class="text-[11px] text-slate-400 max-w-[6rem] truncate">
+                {{ word.meaning }}
               </span>
             </div>
           </div>
@@ -1626,76 +1590,78 @@ function handleGlobalKeydown(e: KeyboardEvent) {
       </div>
     </main>
 
-    <!-- Bottom Shortcut Keys Bar (SRS 2.4.4) -->
-    <footer class="h-14 px-6 border-t border-[#1e2336]/80 bg-[#0d101b] flex items-center justify-center shrink-0 z-30">
-      <div class="flex items-center gap-2 text-xs overflow-x-auto">
+    <!-- Bottom Action Bar (clickable buttons separated from static <kbd> hints) -->
+    <footer class="h-14 px-4 md:px-6 border-t border-[#1e2336]/80 bg-[#0d101b]/95 flex items-center justify-between gap-3 shrink-0 z-30">
+      <!-- Left static keyboard hints -->
+      <div class="hidden xl:flex items-center gap-3 text-[11px] text-slate-500 shrink-0">
+        <span class="inline-flex items-center gap-1">
+          <kbd class="px-1.5 py-0.5 rounded bg-[#181d2f] border border-[#28314b] text-slate-300 font-mono text-[10px]">Space</kbd>
+          <span>跳格</span>
+        </span>
+        <span class="inline-flex items-center gap-1">
+          <kbd class="px-1.5 py-0.5 rounded bg-[#181d2f] border border-[#28314b] text-slate-300 font-mono text-[10px]">Shift+←→</kbd>
+          <span>切题</span>
+        </span>
+      </div>
+
+      <!-- Center primary clickable actions -->
+      <div class="flex items-center justify-center gap-2 text-xs mx-auto overflow-x-auto">
         <button
           @click="practiceStore.prevSentence"
-          class="px-3 py-1.5 rounded-lg bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 font-medium flex items-center gap-1 cursor-pointer"
+          class="px-3 py-1.5 rounded-lg bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 font-medium flex items-center gap-1 cursor-pointer transition-colors"
         >
-          <span>&lt; 上一题</span>
-        </button>
-
-        <span class="px-2.5 py-1.5 rounded-lg bg-[#161a2b] border border-[#252c46] text-slate-400 font-medium">
-          空格/←→ 跳格
-        </span>
-
-        <button
-          @click="playSentenceTTS"
-          class="px-2.5 py-1.5 rounded-lg bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 font-medium cursor-pointer"
-          title="朗读整句 (快捷键: Ctrl+A 或 F2)"
-        >
-          Ctrl A/F2 朗读
+          <ChevronLeft class="w-3.5 h-3.5" />
+          <span>上一题</span>
         </button>
 
         <button
           @click="handleAddToUnfamiliar"
-          class="px-2.5 py-1.5 rounded-lg bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 font-medium cursor-pointer"
+          class="px-2.5 py-1.5 rounded-lg bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 font-medium cursor-pointer transition-colors"
           title="将当前题目加入复习本（快捷键: Ctrl+Q）"
         >
-          Ctrl Q 不熟悉
-        </button>
-
-        <button
-          @click="handleSubmit"
-          class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold cursor-pointer"
-          title="提交完成本题 (快捷键: Enter)"
-        >
-          Enter 提交
+          不熟悉 <span class="text-slate-500 font-mono text-[10px]">Ctrl+Q</span>
         </button>
 
         <button
           @click="practiceStore.isAnswerRevealed = !practiceStore.isAnswerRevealed"
-          class="px-2.5 py-1.5 rounded-lg bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 font-medium cursor-pointer"
+          class="px-2.5 py-1.5 rounded-lg bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 font-medium cursor-pointer transition-colors"
+          title="显示或隐藏答案（快捷键: ↓ / ↑）"
         >
-          ↓↑ 答案
+          {{ practiceStore.isAnswerRevealed ? '隐藏答案' : '看答案' }}
         </button>
-
-        <span class="px-2.5 py-1.5 rounded-lg bg-[#161a2b] border border-[#252c46] text-slate-400 font-medium">
-          Shift ←→ 切题
-        </span>
 
         <button
           @click="practiceStore.resetSentenceState()"
-          class="px-2.5 py-1.5 rounded-lg bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 font-medium cursor-pointer"
+          class="px-2.5 py-1.5 rounded-lg bg-[#161a2b] hover:bg-[#202740] border border-[#252c46] text-slate-300 font-medium cursor-pointer transition-colors"
+          title="清空重练（快捷键: Ctrl+;）"
         >
-          Ctrl ; 再来一次
+          重练
+        </button>
+
+        <button
+          @click="handleSubmit"
+          class="px-3.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold cursor-pointer transition-colors shadow-sm"
+          title="提交完成本题 (快捷键: Enter)"
+        >
+          提交 <span class="font-mono text-[10px] opacity-80">Enter</span>
         </button>
 
         <button
           @click="handleNextOrFinish"
           :class="[
-            'px-3 py-1.5 rounded-lg border font-semibold flex items-center gap-1.5 transition-all cursor-pointer',
+            'px-3.5 py-1.5 rounded-lg border font-semibold flex items-center gap-1.5 transition-all cursor-pointer',
             isCurrentSentenceCompleted
-              ? 'bg-indigo-600 hover:bg-indigo-500 border-indigo-500/50 text-white shadow-md shadow-indigo-600/30'
-              : 'bg-slate-800 hover:bg-slate-700/80 border-slate-700 text-slate-400 hover:text-slate-200'
+              ? 'bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 border-amber-400/50 text-slate-950 font-bold shadow-md shadow-amber-500/20'
+              : 'bg-[#1a1f32] hover:bg-[#252c46] border-[#2b3450] text-slate-300'
           ]"
           :title="isCurrentSentenceCompleted ? '进入下一题或完成课时' : '请先完成当前句子的单词输入'"
         >
-          <span>{{ practiceStore.currentSentenceIndex >= practiceStore.totalSentences - 1 ? '完成课时 ✓' : '下一题 >' }}</span>
-          <span v-if="!isCurrentSentenceCompleted" class="text-[10px] px-1.5 py-0.5 rounded bg-slate-700/80 text-amber-300 font-normal">待完成</span>
+          <span>{{ practiceStore.currentSentenceIndex >= practiceStore.totalSentences - 1 ? '完成课时' : '下一题' }}</span>
+          <ChevronRight class="w-3.5 h-3.5" />
         </button>
       </div>
+
+      <div class="hidden xl:block w-28 shrink-0"></div>
     </footer>
 
     <!-- Toast Notification Overlay -->

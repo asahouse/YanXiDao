@@ -31,7 +31,7 @@ const favoriteSentences = ref<{ id: string; sentenceEn: string; sentenceCn: stri
 
 async function fetchFavoriteSentences() {
   try {
-    const res = await userFetch('/api/favorites/sentences?userId=8723192')
+    const res = await userFetch('/api/favorites/sentences')
     if (res.ok) {
       favoriteSentences.value = await res.json()
     }

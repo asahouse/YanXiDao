@@ -18,7 +18,7 @@ const progressMap = ref<Record<string, any>>({})
 
 async function fetchProgressMap() {
   try {
-    const res = await userFetch('/api/user/progress/all?userId=8723192')
+    const res = await userFetch('/api/user/progress/all')
     if (res.ok) {
       progressMap.value = await res.json()
     }

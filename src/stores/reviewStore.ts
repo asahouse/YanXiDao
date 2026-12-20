@@ -55,7 +55,7 @@ export const useReviewStore = defineStore('review', {
     async fetchReviews() {
       try {
         this.isLoading = true
-        const res = await userFetch('/api/reviews?userId=8723192')
+        const res = await userFetch('/api/reviews')
         if (res.ok) {
           const data: ReviewItem[] = await res.json()
           // 载入当前用户的所有复习本数据，并保持学会/学习中状态

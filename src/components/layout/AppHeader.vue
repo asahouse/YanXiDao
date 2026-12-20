@@ -2,14 +2,12 @@
 import { ref, computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useUserStore } from '../../stores/userStore'
-import { useSettingsStore } from '../../stores/settingsStore'
 import { VIP_TYPE_INFO } from '../../utils/levelRules'
-import { Clock, Sun, Moon, Flame, Sparkles, Crown, Award, LogIn } from 'lucide-vue-next'
+import { Clock, Flame, Sparkles, Crown, Award, LogIn } from 'lucide-vue-next'
 
 const route = useRoute()
 const router = useRouter()
 const userStore = useUserStore()
-const settingsStore = useSettingsStore()
 
 const isCheckingIn = ref(false)
 const showCheckinToast = ref(false)
@@ -121,16 +119,6 @@ function openLevelTab() {
           <Clock class="w-3 h-3" />
           <span>今日剩 {{ formattedRemainingQuota }}</span>
         </span>
-      </button>
-
-      <!-- Quick Theme Switcher -->
-      <button
-        @click="settingsStore.toggleTheme()"
-        class="header-theme-btn p-2 rounded-full bg-[#151928] hover:bg-[#1d2338] border border-[#262c44] text-slate-300 hover:text-white transition-all cursor-pointer"
-        :title="settingsStore.settings.personalization?.theme === 'light' ? '切换为深色模式' : '切换为浅色模式'"
-      >
-        <Sun v-if="settingsStore.settings.personalization?.theme === 'light'" class="w-4 h-4 text-amber-500" />
-        <Moon v-else class="w-4 h-4 text-indigo-400" />
       </button>
 
       <!-- Daily Continuous Check-in -->
