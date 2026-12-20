@@ -1105,15 +1105,15 @@ function handleGlobalKeydown(e: KeyboardEvent) {
           >
             <span
               class="w-1.5 h-1.5 rounded-full shrink-0"
-              :class="isIdlePaused ? 'bg-amber-400/80' : 'bg-emerald-400 animate-pulse'"
+              :class="isIdlePaused ? 'bg-amber-500' : 'bg-emerald-500 animate-pulse'"
             ></span>
             <Clock class="w-3 h-3" />
             <span>{{ formattedTimer }}</span>
-            <span v-if="isIdlePaused" class="text-[10px] font-sans text-amber-500/85 dark:text-amber-300/85">待输入</span>
+            <span v-if="isIdlePaused" class="text-[10px] font-sans font-medium text-amber-700 dark:text-amber-300">待输入</span>
           </span>
           <span
             v-if="practiceStore.comboCount >= 3"
-            class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-500/20 border border-amber-500/40 text-amber-500 dark:text-amber-300 font-mono text-[11px] font-bold shrink-0 animate-pulse"
+            class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-500/15 border border-amber-500/45 text-amber-700 dark:text-amber-300 font-mono text-[11px] font-bold shrink-0 animate-pulse"
             :title="`最高连击 ${practiceStore.maxCombo}`"
           >
             🔥 x{{ practiceStore.comboCount }}
@@ -1155,7 +1155,7 @@ function handleGlobalKeydown(e: KeyboardEvent) {
           v-if="practiceStore.mode !== 'puzzle'"
           @click="toggleSplitMode(!practiceStore.isSplitMode)"
           class="px-2.5 py-1.5 rounded-xl border text-xs font-medium transition-colors cursor-pointer"
-          :class="practiceStore.isSplitMode ? 'bg-indigo-600/25 border-indigo-500/50 text-indigo-200' : 'bg-[#161a2b] hover:bg-[#202740] border-[#252c46] text-slate-300'"
+          :class="practiceStore.isSplitMode ? 'bg-teal-600/15 border-teal-600/45 text-teal-800 dark:text-teal-200 font-semibold' : 'bg-[#161a2b] hover:bg-[#202740] border-[#252c46] text-slate-300'"
           :title="practiceStore.isSplitMode ? '当前：拆句逐词练习（点击切换整句）' : '当前：整句练习（点击切换拆句）'"
         >
           {{ practiceStore.isSplitMode ? '拆句' : '整句' }}
@@ -1711,7 +1711,7 @@ function handleGlobalKeydown(e: KeyboardEvent) {
     <!-- Toast Notification Overlay -->
     <div
       v-if="practiceStore.toastMessage"
-      class="fixed top-8 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-xl bg-indigo-600/90 backdrop-blur-md text-white font-medium text-xs shadow-2xl border border-indigo-400/40 animate-fade-in"
+      class="practice-toast fixed top-16 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-xl bg-teal-700/95 backdrop-blur-md text-white keep-white font-semibold text-xs shadow-xl border border-teal-400/40 animate-fade-in"
     >
       {{ practiceStore.toastMessage }}
     </div>

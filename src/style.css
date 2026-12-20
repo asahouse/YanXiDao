@@ -189,8 +189,8 @@ html.light .bg-\[\#1c2237\],
 html.light .bg-indigo-950\/30,
 html.light .bg-indigo-950\/40,
 html.light .bg-indigo-950\/50 {
-  background-color: #eef2ff !important;
-  color: #4338ca !important;
+  background-color: rgba(13, 148, 136, 0.1) !important;
+  color: #0f766e !important;
 }
 
 html.light .bg-purple-900\/30 {
@@ -243,17 +243,17 @@ html.light .drawer-tabs-wrapper button:not(.bg-indigo-600):hover {
 }
 html.light .drawer-item-active,
 html.light .bg-\[\#222a44\] {
-  background-color: #eef2ff !important;
-  border-color: #818cf8 !important;
-  box-shadow: 0 2px 8px -1px rgba(99, 102, 241, 0.15) !important;
+  background-color: #e6f5f2 !important;
+  border-color: #14b8a6 !important;
+  box-shadow: 0 2px 8px -1px rgba(13, 148, 136, 0.15) !important;
 }
 html.light .drawer-item-active .text-slate-100,
 html.light .bg-\[\#222a44\] .text-slate-100 {
-  color: #1e1b4b !important;
+  color: #122124 !important;
 }
 html.light .drawer-item-active .text-slate-400,
 html.light .bg-\[\#222a44\] .text-slate-400 {
-  color: #4338ca !important;
+  color: #0f766e !important;
 }
 
 /* Category Pill Buttons (Smooth Shadow Transition, No Clipping) */
@@ -282,9 +282,9 @@ html.light .category-pill-btn:not(.is-active):hover {
 
 /* Grade Sub-Filter Buttons in Light Mode */
 html.light .grade-pill-btn.is-active {
-  background-color: #eef2ff !important;
-  border-color: #818cf8 !important;
-  color: #4338ca !important;
+  background-color: #e6f5f2 !important;
+  border-color: #14b8a6 !important;
+  color: #0f766e !important;
 }
 
 html.light .grade-pill-btn:not(.is-active) {
@@ -320,9 +320,9 @@ html.light .font-size-btn.is-inactive:hover {
   color: #0f172a !important;
 }
 html.light .font-size-btn.is-active {
-  background-color: #eef2ff !important;
-  border: 1px solid #6366f1 !important;
-  color: #4338ca !important;
+  background-color: #e6f5f2 !important;
+  border: 1px solid #0d9488 !important;
+  color: #0f766e !important;
   font-weight: 600 !important;
 }
 html.light .font-size-btn.is-inactive .border-slate-600 {
@@ -332,9 +332,9 @@ html.light .font-size-btn.is-inactive .border-slate-600 {
 
 /* ReportModal report type buttons */
 html.light .report-type-btn.is-active {
-  background-color: #e0e7ff !important;
-  border: 2px solid #6366f1 !important;
-  color: #3730a3 !important;
+  background-color: #e6f5f2 !important;
+  border: 2px solid #0d9488 !important;
+  color: #0f766e !important;
   font-weight: 700 !important;
 }
 html.light .report-type-btn.is-inactive {
@@ -1544,7 +1544,7 @@ html.light .practice-mode-group button:not(.bg-teal-600):hover {
   background-color: rgba(15, 23, 42, 0.06) !important;
   color: #1c2426 !important;
 }
-html.light .practice-shell .text-white:not(.bg-teal-600):not(.bg-indigo-600) {
+html.light .practice-shell .text-white:not(.bg-teal-600):not(.bg-teal-700):not(.bg-indigo-600):not(.keep-white):not(.practice-toast) {
   color: #1c2426 !important;
 }
 html.light .practice-shell .bg-teal-600,
@@ -1600,7 +1600,46 @@ html.light .vk-container button.bg-indigo-500\/10 { background-color: #ccfbf1 !i
 
 /* Remove remaining purple badge accents on Course cards in Light Mode */
 html.light .bg-purple-500\/90,
-html.light .bg-indigo-500\/90 {
+html.light .bg-indigo-500\/90,
+html.light .bg-indigo-600\/85,
+html.light .bg-indigo-600\/90,
+html.light .practice-toast,
+html.light .practice-shell .practice-toast.text-white {
   background-color: #0f766e !important;
   color: #ffffff !important;
+  border-color: rgba(20, 184, 166, 0.45) !important;
+}
+html.light .practice-toast * {
+  color: #ffffff !important;
+}
+
+/* Global Light Mode Modal, Drawer & Soft Pill Harmonization (No Legacy Indigo) */
+html.light .text-indigo-200,
+html.light .text-indigo-300,
+html.light .text-indigo-400 {
+  color: #0f766e !important;
+}
+html.light .border-indigo-500,
+html.light .border-indigo-500\/30,
+html.light .border-indigo-500\/40,
+html.light .border-indigo-500\/50,
+html.light .border-indigo-500\/60,
+html.light .border-indigo-800\/50 {
+  border-color: rgba(13, 148, 136, 0.4) !important;
+}
+html.light .bg-indigo-600\/20,
+html.light .bg-indigo-600\/25,
+html.light .bg-indigo-600\/30,
+html.light .bg-indigo-500\/15,
+html.light .bg-indigo-500\/20 {
+  background-color: rgba(13, 148, 136, 0.12) !important;
+}
+html.light .text-amber-300,
+html.light .text-amber-400 {
+  color: #b45309 !important;
+}
+html.light .sentence-word-card.is-active {
+  background-color: #e6f5f2 !important;
+  border-color: #0d9488 !important;
+  box-shadow: 0 8px 20px -8px rgba(13, 148, 136, 0.25) !important;
 }

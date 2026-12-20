@@ -237,7 +237,7 @@ function goToDetail(id: string) {
           <!-- Progress Badge -->
           <div
             v-if="progressMap[material.id]"
-            class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-lg bg-indigo-600/85 backdrop-blur-md text-white text-[10px] font-bold z-10 shadow"
+            class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-lg bg-teal-700/90 backdrop-blur-md text-white keep-white text-[10px] font-bold z-10 shadow"
           >
             已学 {{ progressMap[material.id].progressPercent }}%
           </div>
