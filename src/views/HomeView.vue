@@ -88,6 +88,19 @@ const dailyRingPercent = computed(() =>
 const ringCircumference = 2 * Math.PI * 28
 const ringDashOffset = computed(() => ringCircumference * (1 - dailyRingPercent.value / 100))
 
+// Gamification: 3 achievable daily micro-quests
+const dailyQuests = computed(() => {
+  const checkedIn = Boolean(userStore.profile.hasCheckedInToday)
+  const sentences = Number(userStore.profile.todaySentenceCount || 0)
+  const studyMins = Math.floor(Number(userStore.profile.todayStudySeconds || 0) / 60)
+  return [
+    { id: 'checkin', label: '完成今日打卡', current: checkedIn ? 1 : 0, target: 1, unit: '次', done: checkedIn },
+    { id: 'sentences', label: '敲击 10 个句子', current: Math.min(10, sentences), target: 10, unit: '句', done: sentences >= 10 },
+    { id: 'minutes', label: '专注学习 5 分钟', current: Math.min(5, studyMins), target: 5, unit: '分', done: studyMins >= 5 },
+  ]
+})
+const completedQuestsCount = computed(() => dailyQuests.value.filter(q => q.done).length)
+
 async function fetchRecentProgress() {
   try {
     const [recentRes, allRes] = await Promise.all([
@@ -425,6 +438,50 @@ function downloadSharePoster() {
           </div>
 
           <div ref="chartRef" class="w-full h-56"></div>
+        </div>
+
+        <!-- Gamified Daily Micro-Quests Strip -->
+        <div class="mac-card rounded-2xl border p-4 space-y-3">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-semibold uppercase tracking-wider opacity-55">每日微任务</span>
+              <span class="text-[11px] font-mono px-2 py-0.5 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-300 font-semibold">
+                {{ completedQuestsCount }} / 3
+              </span>
+            </div>
+            <span
+              v-if="completedQuestsCount === 3"
+              class="text-[11px] font-semibold text-emerald-600 dark:text-emerald-300"
+            >
+              研习岛今日点亮 ✨
+            </span>
+            <span v-else class="text-[11px] opacity-50">全部完成点亮今日小岛</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <div
+              v-for="q in dailyQuests"
+              :key="q.id"
+              class="rounded-xl p-3 border transition-colors"
+              :class="q.done
+                ? 'bg-emerald-500/10 border-emerald-500/30'
+                : 'bg-black/[0.03] dark:bg-white/[0.03] border-black/5 dark:border-white/5'"
+            >
+              <div class="flex items-center justify-between gap-2 text-xs font-medium">
+                <span class="truncate">{{ q.label }}</span>
+                <span class="font-mono text-[10px] shrink-0" :class="q.done ? 'text-emerald-600 dark:text-emerald-300 font-bold' : 'opacity-60'">
+                  {{ q.done ? '✓' : `${q.current}/${q.target}${q.unit}` }}
+                </span>
+              </div>
+              <div class="mt-2 w-full h-1.5 rounded-full bg-black/10 dark:bg-white/10 overflow-hidden">
+                <div
+                  class="h-full rounded-full transition-all duration-300"
+                  :class="q.done ? 'bg-emerald-500' : 'bg-teal-500'"
+                  :style="{ width: `${Math.min(100, (q.current / q.target) * 100)}%` }"
+                ></div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 

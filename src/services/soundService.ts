@@ -20,8 +20,8 @@ class SoundService {
     return Math.max(0, Math.min(1.0, v))
   }
 
-  // Typewriter / keypress mechanical click
-  public playTypingSound(volume = 0.5) {
+  // Typewriter / keypress mechanical click with subtle musical combo pitch rise
+  public playTypingSound(volume = 0.5, combo = 0) {
     const ctx = this.getContext()
     if (!ctx) return
     const safeVol = this.getSafeVolume(volume, 0.5)
@@ -29,18 +29,43 @@ class SoundService {
     const osc = ctx.createOscillator()
     const gain = ctx.createGain()
 
-    osc.type = 'triangle'
-    osc.frequency.setValueAtTime(600 + Math.random() * 200, ctx.currentTime)
-    osc.frequency.exponentialRampToValueAtTime(100, ctx.currentTime + 0.04)
+    // Gentle pentatonic pitch lift as combo climbs (capped at +12 semitones)
+    const step = Math.min(12, Math.floor(Math.max(0, combo) / 3))
+    const pitchMult = Math.pow(2, step / 24)
+    const baseFreq = (560 + Math.random() * 120) * pitchMult
 
-    gain.gain.setValueAtTime(safeVol * 0.15, ctx.currentTime)
-    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.04)
+    osc.type = 'triangle'
+    osc.frequency.setValueAtTime(baseFreq, ctx.currentTime)
+    osc.frequency.exponentialRampToValueAtTime(110, ctx.currentTime + 0.04)
+
+    gain.gain.setValueAtTime(safeVol * 0.16, ctx.currentTime)
+    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.045)
 
     osc.connect(gain)
     gain.connect(ctx.destination)
 
     osc.start()
     osc.stop(ctx.currentTime + 0.05)
+  }
+
+  // Subtle milestone chime at Combo 10 / 25 / 50
+  public playComboMilestone(volume = 0.5) {
+    const ctx = this.getContext()
+    if (!ctx) return
+    const safeVol = this.getSafeVolume(volume, 0.5)
+    ;[659.25, 987.77].forEach((freq, i) => {
+      const osc = ctx.createOscillator()
+      const gain = ctx.createGain()
+      osc.type = 'sine'
+      osc.frequency.setValueAtTime(freq, ctx.currentTime + i * 0.06)
+      gain.gain.setValueAtTime(0, ctx.currentTime)
+      gain.gain.setValueAtTime(safeVol * 0.18, ctx.currentTime + i * 0.06)
+      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.06 + 0.22)
+      osc.connect(gain)
+      gain.connect(ctx.destination)
+      osc.start(ctx.currentTime + i * 0.06)
+      osc.stop(ctx.currentTime + i * 0.06 + 0.25)
+    })
   }
 
   // Switch question whoosh / soft tick

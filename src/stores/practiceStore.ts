@@ -43,6 +43,16 @@ export const usePracticeStore = defineStore('practice', {
     isAnswerCorrect: false,
     isShaking: false,
 
+    // Gamification: Combo, Accuracy & WPM rating
+    comboCount: 0,
+    maxCombo: 0,
+    sentenceErrors: 0,
+    sentenceHits: 0,
+    sentenceStartMs: 0,
+    lastSentenceRank: '' as '' | 'S' | 'A' | 'B',
+    lastSentenceWpm: 0,
+    lastSentenceAccuracy: 100,
+
     // Puzzle mode state
     puzzleTokens: [] as { id: string; word: string; isUsed: boolean }[],
     selectedPuzzleWords: [] as { id: string; word: string }[],
@@ -115,6 +125,12 @@ export const usePracticeStore = defineStore('practice', {
       this.isAnswerRevealed = false
       this.isAnswerCorrect = false
       this.isShaking = false
+      this.sentenceErrors = 0
+      this.sentenceHits = 0
+      this.sentenceStartMs = 0
+      this.lastSentenceRank = ''
+      this.lastSentenceWpm = 0
+      this.lastSentenceAccuracy = 100
 
       // Init puzzle tokens if in puzzle mode
       if (this.currentSentence) {
@@ -128,6 +144,30 @@ export const usePracticeStore = defineStore('practice', {
         this.puzzleTokens = tokens
         this.selectedPuzzleWords = []
       }
+    },
+
+    recordKeyHit(): boolean {
+      if (!this.sentenceStartMs) this.sentenceStartMs = Date.now()
+      this.sentenceHits += 1
+      this.comboCount += 1
+      if (this.comboCount > this.maxCombo) this.maxCombo = this.comboCount
+      return [10, 25, 50, 100].includes(this.comboCount)
+    },
+
+    recordKeyMiss() {
+      this.sentenceErrors += 1
+      this.comboCount = 0
+    },
+
+    computeSentenceRank(wordCount: number) {
+      const total = Math.max(1, this.sentenceHits + this.sentenceErrors)
+      const accuracy = Math.round((this.sentenceHits / total) * 100)
+      const elapsedSec = this.sentenceStartMs ? Math.max(1, (Date.now() - this.sentenceStartMs) / 1000) : 10
+      const wpm = Math.max(1, Math.round((Math.max(1, wordCount) / elapsedSec) * 60))
+      const rank: 'S' | 'A' | 'B' = accuracy >= 96 ? 'S' : accuracy >= 85 ? 'A' : 'B'
+      this.lastSentenceAccuracy = accuracy
+      this.lastSentenceWpm = wpm
+      this.lastSentenceRank = rank
     },
 
     setMode(newMode: PracticeMode) {

@@ -650,15 +650,16 @@ function handleInputChar(char: string) {
   const curWord = words[activeWordIndex.value]
   const currentTyped = wordInputs.value[activeWordIndex.value] || ''
 
-  if (settingsStore.settings.sound.typing.enabled) {
-    soundService.playTypingSound(settingsStore.settings.sound.typing.volume / 100)
-  }
-
   // Next expected character in current active word
   const nextExpected = curWord.raw[currentTyped.length]
 
   // Branch A: Direct case-insensitive match
   if (nextExpected && char.toLowerCase() === nextExpected.toLowerCase()) {
+    const isMilestone = practiceStore.recordKeyHit()
+    if (settingsStore.settings.sound.typing.enabled) {
+      soundService.playTypingSound(settingsStore.settings.sound.typing.volume / 100, practiceStore.comboCount)
+      if (isMilestone) soundService.playComboMilestone(settingsStore.settings.sound.typing.volume / 100)
+    }
     wordInputs.value[activeWordIndex.value] = currentTyped + nextExpected
     advanceWordIfCompleted()
     checkCompletion()
@@ -669,6 +670,11 @@ function handleInputChar(char: string) {
   if (nextExpected === "'" && curWord.raw[currentTyped.length + 1]) {
     const charAfter = curWord.raw[currentTyped.length + 1]
     if (char.toLowerCase() === charAfter.toLowerCase()) {
+      const isMilestone = practiceStore.recordKeyHit()
+      if (settingsStore.settings.sound.typing.enabled) {
+        soundService.playTypingSound(settingsStore.settings.sound.typing.volume / 100, practiceStore.comboCount)
+        if (isMilestone) soundService.playComboMilestone(settingsStore.settings.sound.typing.volume / 100)
+      }
       wordInputs.value[activeWordIndex.value] = currentTyped + "'" + charAfter
       advanceWordIfCompleted()
       checkCompletion()
@@ -786,6 +792,7 @@ function handleSubmit() {
 
 function triggerTypingError() {
   practiceStore.errorCount += 1
+  practiceStore.recordKeyMiss()
   practiceStore.triggerShake()
   if (settingsStore.settings.sound.answerError.enabled) {
     soundService.playErrorSound(settingsStore.settings.sound.answerError.volume / 100)
@@ -817,6 +824,7 @@ function handleAddToUnfamiliar() {
 }
 
 function onAnswerSuccess() {
+  practiceStore.computeSentenceRank(sentenceWordList.value.length)
   practiceStore.isAnswerCorrect = true
   practiceStore.isAnswerRevealed = true
   sentenceWordList.value.forEach((w, i) => {
@@ -1091,6 +1099,13 @@ function handleGlobalKeydown(e: KeyboardEvent) {
             <Clock class="w-3 h-3" />
             {{ formattedTimer }}
           </span>
+          <span
+            v-if="practiceStore.comboCount >= 3"
+            class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-500/20 border border-amber-500/40 text-amber-500 dark:text-amber-300 font-mono text-[11px] font-bold shrink-0 animate-pulse"
+            :title="`最高连击 ${practiceStore.maxCombo}`"
+          >
+            🔥 x{{ practiceStore.comboCount }}
+          </span>
         </div>
 
         <button
@@ -1286,6 +1301,23 @@ function handleGlobalKeydown(e: KeyboardEvent) {
               </span>
             </div>
           </div>
+          <!-- Non-blocking S / A / B Rating + WPM + Accuracy badge -->
+          <div
+            v-if="practiceStore.lastSentenceRank"
+            class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border text-xs font-mono shadow-sm"
+            :class="practiceStore.lastSentenceRank === 'S'
+              ? 'bg-amber-500/15 border-amber-500/40 text-amber-600 dark:text-amber-300'
+              : practiceStore.lastSentenceRank === 'A'
+              ? 'bg-teal-500/15 border-teal-500/40 text-teal-700 dark:text-teal-300'
+              : 'bg-sky-500/15 border-sky-500/40 text-sky-700 dark:text-sky-300'"
+          >
+            <span class="text-sm font-extrabold">{{ practiceStore.lastSentenceRank }}</span>
+            <span class="opacity-40">|</span>
+            <span>准确率 {{ practiceStore.lastSentenceAccuracy }}%</span>
+            <span class="opacity-40">|</span>
+            <span>{{ practiceStore.lastSentenceWpm }} WPM</span>
+          </div>
+
           <!-- Manual Re-read button when revealed -->
           <button
             @click="playSentenceTTS"
