@@ -98,7 +98,8 @@ export const usePracticeStore = defineStore('practice', {
         this.timerSeconds = initialSeconds
       }
       this.resetSentenceState()
-      this.startTimer()
+      // Timer starts only on genuine active typing/keyboard input (anti-AFK)
+      this.stopTimer()
     },
 
     setTimerSeconds(seconds: number) {

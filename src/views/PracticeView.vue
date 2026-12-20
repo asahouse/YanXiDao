@@ -223,18 +223,23 @@ const nextLesson = computed(() => {
   return null
 })
 
-// Real-time study time heartbeat, 30s idle detection, and daily free quota guard
+// Effective active-typing timer: starts PAUSED until real keystroke/keyboard input,
+// and auto-pauses after 5s of inactivity so idle AFK time never farms EXP or duration.
+const ACTIVE_TYPING_IDLE_MS = 5000
 let lastSyncStudySeconds = 0
 let studyHeartbeatTimer: any = null
-let lastActivityAt = Date.now()
+let lastActivityAt = 0
 let warnedTwoMinutes = false
-const isIdlePaused = ref(false)
+const isIdlePaused = ref(true)
 const showQuotaExhaustedModal = ref(false)
 const pendingQuotaExhausted = ref(false)
 
-function recordUserActivity() {
+function recordEffectiveTypingActivity() {
   lastActivityAt = Date.now()
-  if (isIdlePaused.value && !document.hidden && !userStore.isFreeQuotaExhausted && !showLessonCompletedModal.value) {
+  if (document.hidden || userStore.isFreeQuotaExhausted || showLessonCompletedModal.value || showQuotaExhaustedModal.value) {
+    return
+  }
+  if (isIdlePaused.value || !practiceStore.timerInterval) {
     isIdlePaused.value = false
     practiceStore.startTimer()
   }
@@ -244,13 +249,9 @@ function handleVisibilityChange() {
   if (document.hidden) {
     syncStudySeconds(true)
     practiceStore.stopTimer()
-  } else {
-    lastActivityAt = Date.now()
-    if (!userStore.isFreeQuotaExhausted && !showLessonCompletedModal.value && !showQuotaExhaustedModal.value) {
-      isIdlePaused.value = false
-      practiceStore.startTimer()
-    }
+    isIdlePaused.value = true
   }
+  // Returning to the tab stays paused until the user actually types again
 }
 
 function checkFreeQuotaStatus() {
@@ -283,13 +284,18 @@ function syncStudySeconds(force = false) {
 
 function startStudyHeartbeat() {
   if (studyHeartbeatTimer) clearInterval(studyHeartbeatTimer)
-  lastActivityAt = Date.now()
+  // Always begin paused until the first real typing interaction occurs
+  isIdlePaused.value = true
+  lastActivityAt = 0
+  practiceStore.stopTimer()
+  lastSyncStudySeconds = practiceStore.timerSeconds
+
   studyHeartbeatTimer = setInterval(() => {
-    if (document.hidden || Date.now() - lastActivityAt > 30000) {
+    if (document.hidden || lastActivityAt === 0 || Date.now() - lastActivityAt > ACTIVE_TYPING_IDLE_MS) {
       if (!isIdlePaused.value) {
         isIdlePaused.value = true
         practiceStore.stopTimer()
-        lastSyncStudySeconds = practiceStore.timerSeconds
+        syncStudySeconds(false)
       }
       return
     }
@@ -523,9 +529,6 @@ onMounted(async () => {
     startStudyHeartbeat()
   }
   window.addEventListener('keydown', handleGlobalKeydown)
-  window.addEventListener('keydown', recordUserActivity)
-  window.addEventListener('mousedown', recordUserActivity)
-  window.addEventListener('touchstart', recordUserActivity)
   document.addEventListener('visibilitychange', handleVisibilityChange)
   window.addEventListener('beforeunload', handleBeforeUnload)
 })
@@ -538,9 +541,6 @@ onUnmounted(() => {
   if (countdownTimer) clearInterval(countdownTimer)
   if (sentenceTtsTimer) clearTimeout(sentenceTtsTimer)
   window.removeEventListener('keydown', handleGlobalKeydown)
-  window.removeEventListener('keydown', recordUserActivity)
-  window.removeEventListener('mousedown', recordUserActivity)
-  window.removeEventListener('touchstart', recordUserActivity)
   document.removeEventListener('visibilitychange', handleVisibilityChange)
   window.removeEventListener('beforeunload', handleBeforeUnload)
 })
@@ -652,6 +652,9 @@ function handleInputChar(char: string) {
 
   // Next expected character in current active word
   const nextExpected = curWord.raw[currentTyped.length]
+
+  // Record genuine typing/virtual-keyboard activity
+  recordEffectiveTypingActivity()
 
   // Branch A: Direct case-insensitive match
   if (nextExpected && char.toLowerCase() === nextExpected.toLowerCase()) {
@@ -968,6 +971,7 @@ function handleNextOrFinish() {
 
 // Puzzle mode logic
 function addPuzzleWord(token: { id: string; word: string; isUsed: boolean }) {
+  recordEffectiveTypingActivity()
   if (token.isUsed || practiceStore.isAnswerCorrect) return
   token.isUsed = true
   practiceStore.selectedPuzzleWords.push(token)
@@ -1095,9 +1099,17 @@ function handleGlobalKeydown(e: KeyboardEvent) {
         <div class="flex items-center gap-2 min-w-0 text-xs">
           <span class="font-bold text-white truncate max-w-[14rem] md:max-w-[20rem]">{{ currentLesson?.titleCn || currentLesson?.titleEn }}</span>
           <span class="text-amber-300 font-mono font-semibold shrink-0">{{ practiceStore.currentSentenceIndex + 1 }}/{{ practiceStore.totalSentences }}</span>
-          <span class="hidden md:inline-flex items-center gap-1 text-slate-400 font-mono text-[11px] pl-2 border-l border-[#252c46] shrink-0">
+          <span
+            class="hidden md:inline-flex items-center gap-1.5 text-slate-400 font-mono text-[11px] pl-2 border-l border-[#252c46] shrink-0"
+            :title="isIdlePaused ? '有效打字计时已暂停：按下键盘或点击虚拟键盘后开始计时（5秒无输入自动暂停）' : '正在统计有效打字时间'"
+          >
+            <span
+              class="w-1.5 h-1.5 rounded-full shrink-0"
+              :class="isIdlePaused ? 'bg-amber-400/80' : 'bg-emerald-400 animate-pulse'"
+            ></span>
             <Clock class="w-3 h-3" />
-            {{ formattedTimer }}
+            <span>{{ formattedTimer }}</span>
+            <span v-if="isIdlePaused" class="text-[10px] font-sans text-amber-500/85 dark:text-amber-300/85">待输入</span>
           </span>
           <span
             v-if="practiceStore.comboCount >= 3"
