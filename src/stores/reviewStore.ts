@@ -1,4 +1,4 @@
-﻿import { userFetch } from '../utils/userApi'
+﻿import { userFetch, getUserToken } from '../utils/userApi'
 import { defineStore } from 'pinia'
 import type { ReviewItem, WordToken } from '../types'
 
@@ -53,6 +53,7 @@ export const useReviewStore = defineStore('review', {
   },
   actions: {
     async fetchReviews() {
+      if (!getUserToken()) return
       try {
         this.isLoading = true
         const res = await userFetch('/api/reviews')

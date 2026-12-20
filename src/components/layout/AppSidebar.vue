@@ -46,7 +46,7 @@ function isActive(path: string) {
   <aside class="w-56 h-screen flex flex-col bg-[#0f121d] border-r border-[#1e2335] select-none shrink-0 z-20">
     <!-- Logo Header -->
     <div class="h-16 flex items-center gap-3 px-6 border-b border-[#1e2335]/50">
-      <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-indigo-500 via-indigo-600 to-sky-500 p-1.5 flex items-center justify-center shadow-lg shadow-indigo-500/25 ring-1 ring-white/20 shrink-0 group transition-transform duration-200 hover:scale-105">
+      <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-teal-400 via-teal-500 to-emerald-600 p-1.5 flex items-center justify-center shadow-lg shadow-teal-500/25 ring-1 ring-white/20 shrink-0 group transition-transform duration-200 hover:scale-105">
         <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-sm">
           <defs>
             <linearGradient id="logo-star-grad" x1="14" y1="2" x2="14" y2="8" gradientUnits="userSpaceOnUse">
@@ -69,7 +69,7 @@ function isActive(path: string) {
           <!-- Right Page / Wing -->
           <path d="M23.5 21.5C20.2 19.3 17 19.3 14.2 21V10.5C17 9 20.2 9 23.5 10.5V21.5Z" fill="url(#logo-book-right)" />
           <!-- Center Island Spine / Lighthouse beam line -->
-          <path d="M14 10.5V21.2" stroke="#4f46e5" stroke-width="1.2" stroke-linecap="round" />
+          <path d="M14 10.5V21.2" stroke="#0d9488" stroke-width="1.2" stroke-linecap="round" />
           <!-- Island Horizon Base Wave -->
           <path d="M5 24.5C9 23 19 23 23 24.5" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.4" stroke-linecap="round" />
         </svg>
@@ -86,8 +86,8 @@ function isActive(path: string) {
         :class="[
           'w-full flex items-center gap-3.5 px-4 py-3 rounded-xl text-sm font-medium transition-all duration-200 text-left',
           isActive(item.path)
-            ? 'bg-[#1c2237] text-white shadow-md shadow-indigo-950/40 border border-indigo-500/30'
-            : 'text-slate-400 hover:text-slate-200 hover:bg-[#151928]'
+            ? 'bg-teal-500/15 text-white shadow-sm border border-teal-500/35'
+            : 'text-slate-400 hover:text-slate-200 hover:bg-[#1a2529]'
         ]"
       >
         <component

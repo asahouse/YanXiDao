@@ -1,7 +1,7 @@
 import { defineStore } from 'pinia'
 import type { UserProfile, PurchaseRecord } from '../types'
 import { getLevelInfo, isVipActive, getVipRemainingDays } from '../utils/levelRules'
-import { getClientType, userFetch } from '../utils/userApi'
+import { getClientType, getUserToken, userFetch } from '../utils/userApi'
 
 const USER_TOKEN_KEY = 'yxd_user_token'
 const SYNC_OUTBOX_KEY = 'yxd_sync_outbox'
@@ -207,8 +207,9 @@ export const useUserStore = defineStore('user', {
     },
 
     async fetchProfile() {
+      if (!getUserToken()) return
       try {
-        const res = await userFetch(`/api/user/profile?userId=${this.profile.id || '8723192'}`)
+        const res = await userFetch('/api/user/profile')
         if (res.status === 403) {
           const errData = await res.json().catch(() => ({}))
           if (errData.disabled) {
@@ -229,8 +230,9 @@ export const useUserStore = defineStore('user', {
     },
 
     async fetchPurchases() {
+      if (!getUserToken()) return
       try {
-        const res = await fetch('/api/user/purchases')
+        const res = await userFetch('/api/user/purchases')
         if (res.ok) {
           this.purchaseRecords = await res.json()
         }

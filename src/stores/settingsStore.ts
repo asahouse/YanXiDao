@@ -1,4 +1,5 @@
 import { defineStore } from 'pinia'
+import { userFetch, getUserToken } from '../utils/userApi'
 import type { AppSettings } from '../types'
 
 const DEFAULT_SETTINGS: AppSettings = {
@@ -77,8 +78,9 @@ export const useSettingsStore = defineStore('settings', {
   actions: {
     async fetchSettings() {
       this.isHydrating = true
+      if (!getUserToken()) return
       try {
-        const res = await fetch('/api/user/settings')
+        const res = await userFetch('/api/user/settings')
         if (res.ok) {
           const data = await res.json()
           if (data && typeof data === 'object') {
@@ -102,8 +104,9 @@ export const useSettingsStore = defineStore('settings', {
         // Ignored
       }
       this.applyCSSVariables()
+      if (!getUserToken()) return
       try {
-        await fetch('/api/user/settings', {
+        await userFetch('/api/user/settings', {
           method: 'PUT',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(this.settings),

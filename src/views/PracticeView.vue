@@ -1113,8 +1113,8 @@ function handleGlobalKeydown(e: KeyboardEvent) {
           :class="[
             'px-3 py-1 rounded-lg text-xs font-medium transition-all cursor-pointer',
             practiceStore.mode === tab.id
-              ? 'bg-indigo-600 text-white shadow-sm font-semibold'
-              : 'text-slate-400 hover:text-slate-200 hover:bg-[#1e2438]'
+              ? 'bg-teal-600 text-white shadow-sm font-semibold'
+              : 'text-slate-400 hover:text-slate-200 hover:bg-[#1f2c31]'
           ]"
         >
           {{ tab.label }}
@@ -1196,7 +1196,7 @@ function handleGlobalKeydown(e: KeyboardEvent) {
       <!-- Thin ambient progress line along bottom edge -->
       <div class="absolute bottom-0 left-0 right-0 h-[2px] bg-[#1a2033]">
         <div
-          class="h-full bg-gradient-to-r from-indigo-500 via-purple-400 to-amber-400 transition-all duration-300"
+          class="h-full bg-gradient-to-r from-teal-400 via-emerald-400 to-amber-400 transition-all duration-300"
           :style="{ width: `${lessonProgressPercent}%` }"
         ></div>
       </div>
@@ -1515,7 +1515,7 @@ function handleGlobalKeydown(e: KeyboardEvent) {
                   :class="[
                     'w-full h-1 rounded-full mt-2 transition-all duration-200',
                     activeWordIndex === wIdx
-                      ? 'bg-indigo-500 shadow-sm shadow-indigo-400'
+                      ? 'bg-teal-400 shadow-sm shadow-teal-400/50'
                       : isWordCompleted(wIdx)
                         ? 'bg-emerald-400/70'
                         : 'bg-slate-700'

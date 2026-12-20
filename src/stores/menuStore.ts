@@ -1,4 +1,5 @@
 import { defineStore } from 'pinia'
+import { userFetch, getUserToken } from '../utils/userApi'
 import type { MenuItemConfig } from '../types'
 
 const DEFAULT_MENU_ITEMS: MenuItemConfig[] = [
@@ -33,8 +34,9 @@ export const useMenuStore = defineStore('menu', {
   },
   actions: {
     async fetchMenu() {
+      if (!getUserToken()) return
       try {
-        const res = await fetch('/api/user/menu')
+        const res = await userFetch('/api/user/menu')
         if (res.ok) {
           const data = await res.json()
           if (Array.isArray(data) && data.length > 0) {
@@ -54,8 +56,9 @@ export const useMenuStore = defineStore('menu', {
       } catch {
         // Ignored
       }
+      if (!getUserToken()) return
       try {
-        await fetch('/api/user/menu', {
+        await userFetch('/api/user/menu', {
           method: 'PUT',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(this.menuItems),

@@ -79,7 +79,7 @@ function openLevelTab() {
   <header class="h-16 flex items-center justify-between px-6 border-b border-[#1e2335]/70 bg-[#0c0e17]/80 backdrop-blur select-none z-10 shrink-0">
     <!-- Breadcrumb -->
     <div class="flex items-center gap-2.5 text-sm text-slate-300">
-      <div class="w-2 h-2 rounded-full bg-indigo-500"></div>
+      <div class="w-2 h-2 rounded-full bg-teal-400"></div>
       <span class="font-medium tracking-wide">{{ pageTitle }}</span>
     </div>
 
@@ -97,7 +97,7 @@ function openLevelTab() {
         </span>
         <div class="w-12 h-1.5 bg-slate-800 rounded-full overflow-hidden">
           <div
-            class="h-full bg-gradient-to-r from-indigo-500 to-cyan-400 transition-all duration-300"
+            class="h-full bg-gradient-to-r from-teal-400 to-amber-400 transition-all duration-300"
             :style="{ width: `${userStore.levelInfo.progressPercent}%` }"
           ></div>
         </div>

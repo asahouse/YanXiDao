@@ -191,9 +191,9 @@ function initChart() {
         const mins = dailyMinutes[item.dataIndex] || 0
         return `${currentMonthLabel.value}-${item.name}<br/>学习时长：<strong>${mins.toFixed(1)} 分钟</strong>`
       },
-      backgroundColor: isLight ? '#ffffff' : '#1b2032',
-      borderColor: isLight ? '#e7e5e4' : '#313954',
-      textStyle: { color: isLight ? '#1c1917' : '#f5f5f4', fontSize: 12 },
+      backgroundColor: isLight ? '#fffdf9' : '#182226',
+      borderColor: isLight ? '#e3dfd5' : '#2c3d44',
+      textStyle: { color: isLight ? '#1c2426' : '#f0f5f4', fontSize: 12 },
     },
     grid: {
       left: '1%',
@@ -205,15 +205,15 @@ function initChart() {
     xAxis: {
       type: 'category',
       data: days,
-      axisLine: { lineStyle: { color: isLight ? '#e7e5e4' : '#252b41' } },
+      axisLine: { lineStyle: { color: isLight ? '#e3dfd5' : '#28363c' } },
       axisTick: { show: false },
-      axisLabel: { color: isLight ? '#78716c' : '#8e9bb2', fontSize: 11 },
+      axisLabel: { color: isLight ? '#627075' : '#8da2a8', fontSize: 11 },
     },
     yAxis: {
       type: 'value',
       minInterval: 1,
-      splitLine: { lineStyle: { color: isLight ? '#f5f5f4' : '#1d2336', type: 'dashed' } },
-      axisLabel: { color: isLight ? '#a8a29e' : '#64748b', fontSize: 10 },
+      splitLine: { lineStyle: { color: isLight ? '#edeae2' : '#1e2a2f', type: 'dashed' } },
+      axisLabel: { color: isLight ? '#8c9496' : '#6f858b', fontSize: 10 },
     },
     series: [
       {
@@ -228,13 +228,13 @@ function initChart() {
               color: isToday
                 ? new echarts.graphic.LinearGradient(0, 0, 0, 1, [
                     { offset: 0, color: '#f59e0b' },
-                    { offset: 1, color: '#6366f1' },
+                    { offset: 1, color: '#14b8a6' },
                   ])
                 : hasData
-                ? '#6366f1'
+                ? '#14b8a6'
                 : isLight
-                ? '#eceae6'
-                : '#1e2436',
+                ? '#e8e4da'
+                : '#1f2d32',
               borderRadius: [6, 6, 0, 0],
             },
           }
@@ -288,22 +288,22 @@ function downloadSharePoster() {
   const ctx = canvas.getContext('2d')
   if (!ctx) return
 
-  // Warm dark gradient background
+  // Warm island gradient background
   const grad = ctx.createLinearGradient(0, 0, 720, 920)
-  grad.addColorStop(0, '#1e2238')
-  grad.addColorStop(0.55, '#15192b')
-  grad.addColorStop(1, '#101424')
+  grad.addColorStop(0, '#182b2e')
+  grad.addColorStop(0.55, '#132023')
+  grad.addColorStop(1, '#0f181a')
   ctx.fillStyle = grad
   ctx.fillRect(0, 0, 720, 920)
 
   // Accent glow
   const glow = ctx.createRadialGradient(580, 140, 20, 580, 140, 280)
-  glow.addColorStop(0, 'rgba(245, 158, 11, 0.22)')
+  glow.addColorStop(0, 'rgba(245, 158, 11, 0.24)')
   glow.addColorStop(1, 'rgba(245, 158, 11, 0)')
   ctx.fillStyle = glow
   ctx.fillRect(0, 0, 720, 920)
 
-  ctx.fillStyle = '#a5b4fc'
+  ctx.fillStyle = '#5eead4'
   ctx.font = 'bold 28px "Plus Jakarta Sans", sans-serif'
   ctx.fillText('研习岛 · 学习战报', 64, 96)
 
@@ -362,10 +362,10 @@ const monthlyActiveDays = computed(() => {
   <div class="p-6 md:p-8 space-y-6 max-w-7xl mx-auto select-none">
     <!-- Hero Section: Warm Welcome + Primary Continue Learning CTA -->
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
-      <div class="lg:col-span-2 relative overflow-hidden p-6 md:p-7 rounded-3xl bg-gradient-to-br from-[#1d233a] via-[#171c2f] to-[#131726] border border-[#2b3452] shadow-xl">
+      <div class="home-hero-card lg:col-span-2 relative overflow-hidden p-6 md:p-7 rounded-3xl bg-gradient-to-br from-[#1b2d30] via-[#172327] to-[#121c1f] border border-[#2c4146] shadow-xl">
         <!-- Subtle warm ambient glow -->
-        <div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-amber-400/10 blur-3xl pointer-events-none"></div>
-        <div class="absolute right-20 -bottom-20 w-56 h-56 rounded-full bg-indigo-500/15 blur-3xl pointer-events-none"></div>
+        <div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-amber-400/12 blur-3xl pointer-events-none"></div>
+        <div class="absolute right-24 -bottom-20 w-56 h-56 rounded-full bg-teal-400/15 blur-3xl pointer-events-none"></div>
 
         <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div class="space-y-3 max-w-xl">
@@ -397,7 +397,7 @@ const monthlyActiveDays = computed(() => {
             <!-- Course progress bar -->
             <div v-if="recentProgress" class="w-full max-w-md h-2 rounded-full bg-white/10 overflow-hidden">
               <div
-                class="h-full rounded-full bg-gradient-to-r from-indigo-400 via-purple-400 to-amber-400 transition-all duration-500"
+                class="h-full rounded-full bg-gradient-to-r from-teal-400 via-emerald-400 to-amber-400 transition-all duration-500"
                 :style="{ width: `${Math.min(100, Math.max(4, recentProgress.progressPercent))}%` }"
               ></div>
             </div>
@@ -443,7 +443,7 @@ const monthlyActiveDays = computed(() => {
 
         <button
           @click="showShareModal = true"
-          class="share-achievement-btn w-full py-2.5 rounded-xl bg-indigo-600/20 hover:bg-indigo-600/35 border border-indigo-500/40 text-indigo-200 font-semibold text-xs flex items-center justify-center gap-2 transition-all cursor-pointer"
+          class="share-achievement-btn w-full py-2.5 rounded-xl bg-teal-500/15 hover:bg-teal-500/25 border border-teal-500/35 text-teal-200 font-semibold text-xs flex items-center justify-center gap-2 transition-all cursor-pointer"
         >
           <Share2 class="w-3.5 h-3.5" />
           <span>生成学习战报海报</span>
@@ -498,7 +498,7 @@ const monthlyActiveDays = computed(() => {
     <div class="p-6 rounded-3xl bg-[#141826] border border-[#22283e] space-y-4">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div class="flex items-center gap-2.5">
-          <div class="w-2.5 h-2.5 rounded-full bg-gradient-to-r from-indigo-400 to-amber-400"></div>
+          <div class="w-2.5 h-2.5 rounded-full bg-gradient-to-r from-teal-400 to-amber-400"></div>
           <div class="text-sm font-semibold text-slate-200">本月学习时长分布</div>
           <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-[#1e2436] text-slate-300 font-mono">
             活跃 {{ monthlyActiveDays }} 天
@@ -527,7 +527,7 @@ const monthlyActiveDays = computed(() => {
     </div>
 
     <!-- Subtle Philosophy Bar -->
-    <div class="flex flex-wrap items-center justify-between gap-3 px-6 py-4 rounded-2xl bg-[#141826]/80 border border-[#22283e]">
+    <div class="home-philosophy-bar flex flex-wrap items-center justify-between gap-3 px-6 py-4 rounded-2xl bg-[#141826]/80 border border-[#22283e]">
       <div class="flex items-center gap-3">
         <Heart class="w-4 h-4 text-rose-400 shrink-0" />
         <span class="text-xs md:text-sm text-slate-300">我们不想让英语变得更难，我们只想让你敲着敲着就会了。</span>

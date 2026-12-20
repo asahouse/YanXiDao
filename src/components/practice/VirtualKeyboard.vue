@@ -125,7 +125,7 @@ const currentFingerMeta = computed(() => {
       </svg>
 
       <!-- Virtual Keyboard Glass Container -->
-      <div class="p-3.5 rounded-3xl bg-[#121522]/90 border border-[#262e47]/80 backdrop-blur-md shadow-2xl relative z-10">
+      <div class="p-3.5 rounded-3xl bg-[#162024]/95 border border-[#2a3b42] backdrop-blur-md shadow-2xl relative z-10">
         <!-- Row 1 -->
         <div class="flex justify-center gap-1.5 mb-1.5">
           <button
@@ -185,8 +185,8 @@ const currentFingerMeta = computed(() => {
             :class="[
               'w-60 h-8 rounded-xl text-xs font-mono font-semibold flex items-center justify-center border transition-all duration-150 tracking-wider cursor-pointer',
               isKeyActive('Space')
-                ? 'bg-indigo-500 text-white ring-2 ring-indigo-300 shadow-lg shadow-indigo-500/40 scale-[1.03]'
-                : 'bg-[#1a1f33] text-slate-400 border-white/5 hover:bg-[#252c48]'
+                ? 'bg-teal-500 text-slate-950 ring-2 ring-teal-200 shadow-lg shadow-teal-500/40 scale-[1.03]'
+                : 'bg-[#1f2c31] text-slate-300 border-white/10 hover:bg-[#27383e]'
             ]"
           >
             Space

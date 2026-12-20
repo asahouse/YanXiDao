@@ -2,48 +2,51 @@
 
 :root {
   color-scheme: dark;
-  --bg-primary: #0a0c13;
-  --bg-secondary: #12151f;
-  --bg-card: #181c2b;
-  --bg-card-hover: #20263a;
-  --border-subtle: #252b3d;
-  --border-active: #4f46e5;
-  --text-main: #f1f5f9;
-  --text-muted: #8e9bb2;
-  --brand-blue: #3b82f6;
-  --brand-purple: #6366f1;
+  --bg-primary: #101618;
+  --bg-secondary: #151d20;
+  --bg-card: #182226;
+  --bg-card-hover: #202d32;
+  --border-subtle: #28363c;
+  --border-active: #14b8a6;
+  --text-main: #f0f5f4;
+  --text-muted: #8da2a8;
+  --brand-blue: #0ea5a4;
+  --brand-purple: #14b8a6;
+  --accent-teal: #14b8a6;
   --accent-green: #10b981;
+  --accent-warm: #f59e0b;
   --accent-red: #ef4444;
 
   /* Personalized customizable variables */
-  --user-input-color: #38bdf8;
-  --user-practice-text-color: #ffffff;
-  --user-practice-bg: #0a0c13;
-  --user-card-bg: #1e2235;
+  --user-input-color: #2dd4bf;
+  --user-practice-text-color: #f0f5f4;
+  --user-practice-bg: #101618;
+  --user-card-bg: #182226;
   --user-font-size-input: 24px;
   --user-font-size-result: 22px;
 }
 
 :root.light, html.light {
   color-scheme: light;
-  --bg-primary: #fafaf9;
-  --bg-secondary: #ffffff;
-  --bg-card: #ffffff;
-  --bg-card-hover: #f5f5f4;
-  --border-subtle: #e7e5e4;
-  --border-active: #6366f1;
-  --text-main: #1c1917;
-  --text-muted: #78716c;
-  --brand-blue: #2563eb;
-  --brand-purple: #6366f1;
+  --bg-primary: #f6f4ef;
+  --bg-secondary: #fffdf9;
+  --bg-card: #fffdf9;
+  --bg-card-hover: #edeae2;
+  --border-subtle: #e3dfd5;
+  --border-active: #0d9488;
+  --text-main: #1c2426;
+  --text-muted: #627075;
+  --brand-blue: #0d9488;
+  --brand-purple: #0d9488;
+  --accent-teal: #0d9488;
   --accent-green: #059669;
+  --accent-warm: #d97706;
   --accent-red: #dc2626;
-  --accent-warm: #f59e0b;
 
-  --user-input-color: #0284c7;
-  --user-practice-text-color: #1c1917;
-  --user-practice-bg: #fafaf9;
-  --user-card-bg: #ffffff;
+  --user-input-color: #0d9488;
+  --user-practice-text-color: #1c2426;
+  --user-practice-bg: #f6f4ef;
+  --user-card-bg: #fffdf9;
 }
 
 body {
@@ -53,7 +56,7 @@ body {
   font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, sans-serif;
   overflow-x: hidden;
   user-select: none;
-  scrollbar-color: #2b3247 #0a0c13;
+  scrollbar-color: #2a3a40 #101618;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
@@ -62,9 +65,9 @@ code, kbd, .font-mono {
 }
 
 html.light body {
-  background-color: #fafaf9;
-  color: #1c1917;
-  scrollbar-color: #d6d3d1 #fafaf9;
+  background-color: #f6f4ef;
+  color: #1c2426;
+  scrollbar-color: #cbc6b8 #f6f4ef;
 }
 
 html.light ::-webkit-scrollbar-track {
@@ -255,9 +258,9 @@ html.light .bg-\[\#222a44\] .text-slate-400 {
 
 /* Category Pill Buttons (Smooth Shadow Transition, No Clipping) */
 .category-pill-btn.is-active {
-  background-color: #6366f1 !important;
+  background-color: #0d9488 !important;
   color: #ffffff !important;
-  box-shadow: 0 4px 14px -1px rgba(99, 102, 241, 0.45) !important;
+  box-shadow: 0 4px 14px -1px rgba(13, 148, 136, 0.4) !important;
 }
 
 html.light .category-pill-btn.is-active {
@@ -1148,3 +1151,187 @@ html.light .user-review-card .text-slate-300 {
 }
 
 
+
+
+/* ========================================================================= */
+/* Signature Brand Theme Layer: "晨光暖岛" (Lagoon Teal + Sunlit Amber)      */
+/* ========================================================================= */
+html:not(.light) body {
+  background-color: #101618;
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(20, 184, 166, 0.08), transparent 34%),
+    radial-gradient(circle at 88% 12%, rgba(245, 158, 11, 0.06), transparent 32%);
+}
+
+/* Dark Mode Structural Canvases & Cards (Warm Lagoon Charcoal) */
+html:not(.light) .bg-\[\#0a0c13\],
+html:not(.light) .bg-\[\#0a0c14\],
+html:not(.light) .bg-\[\#090b14\] {
+  background-color: #101618 !important;
+}
+
+html:not(.light) .bg-\[\#0c0e17\],
+html:not(.light) .bg-\[\#0c0e17\]\/80,
+html:not(.light) .bg-\[\#0d101b\],
+html:not(.light) .bg-\[\#0d101b\]\/95,
+html:not(.light) .bg-\[\#0f121d\] {
+  background-color: #131b1e !important;
+}
+
+html:not(.light) .bg-\[\#141826\],
+html:not(.light) .bg-\[\#141826\]\/80,
+html:not(.light) .bg-\[\#181c2b\],
+html:not(.light) .bg-\[\#181c2d\],
+html:not(.light) .bg-\[\#12151f\],
+html:not(.light) .bg-\[\#121624\],
+html:not(.light) .bg-\[\#121629\]\/95,
+html:not(.light) .bg-\[\#121522\]\/90,
+html:not(.light) .bg-\[\#161b2b\],
+html:not(.light) .bg-\[\#161c2e\],
+html:not(.light) .bg-\[\#181d33\],
+html:not(.light) .bg-\[\#1e2235\] {
+  background-color: #182226 !important;
+}
+
+html:not(.light) .bg-\[\#151928\],
+html:not(.light) .bg-\[\#151928\]\/80,
+html:not(.light) .bg-\[\#161a2b\],
+html:not(.light) .bg-\[\#141827\],
+html:not(.light) .bg-\[\#181d2f\],
+html:not(.light) .bg-\[\#181d30\],
+html:not(.light) .bg-\[\#1a1f32\],
+html:not(.light) .bg-\[\#1a1f33\],
+html:not(.light) .bg-\[\#1a2034\],
+html:not(.light) .bg-\[\#1a2035\],
+html:not(.light) .bg-\[\#1c2132\],
+html:not(.light) .bg-\[\#1c2237\],
+html:not(.light) .bg-\[\#1e2338\],
+html:not(.light) .bg-\[\#1e2436\],
+html:not(.light) .bg-\[\#20263c\],
+html:not(.light) .bg-\[\#23293f\] {
+  background-color: #1f2b30 !important;
+}
+
+html:not(.light) .border-\[\#1e2335\],
+html:not(.light) .border-\[\#1e2335\]\/50,
+html:not(.light) .border-\[\#1e2335\]\/70,
+html:not(.light) .border-\[\#1e2336\],
+html:not(.light) .border-\[\#1e2336\]\/80,
+html:not(.light) .border-\[\#21273d\],
+html:not(.light) .border-\[\#22283e\],
+html:not(.light) .border-\[\#23293e\],
+html:not(.light) .border-\[\#232940\],
+html:not(.light) .border-\[\#242a40\],
+html:not(.light) .border-\[\#242b42\],
+html:not(.light) .border-\[\#252c46\],
+html:not(.light) .border-\[\#262c44\],
+html:not(.light) .border-\[\#262e47\]\/80,
+html:not(.light) .border-\[\#272d45\],
+html:not(.light) .border-\[\#272e47\],
+html:not(.light) .border-\[\#28314b\],
+html:not(.light) .border-\[\#293049\],
+html:not(.light) .border-\[\#2b3450\],
+html:not(.light) .border-\[\#2b3452\],
+html:not(.light) .border-\[\#2c3554\],
+html:not(.light) .border-\[\#2d3652\] {
+  border-color: #29383e !important;
+}
+
+/* Accent Harmonization: Indigo -> Lagoon Teal */
+.bg-indigo-600 {
+  background-color: #0d9488 !important;
+}
+.hover\:bg-indigo-500:hover,
+.hover\:bg-indigo-600:hover {
+  background-color: #14b8a6 !important;
+}
+.text-indigo-400,
+.text-indigo-300 {
+  color: #2dd4bf !important;
+}
+html.light .text-indigo-400,
+html.light .text-indigo-300,
+html.light .text-indigo-600 {
+  color: #0f766e !important;
+}
+.border-indigo-500,
+.border-indigo-500\/30,
+.border-indigo-500\/40,
+.border-indigo-500\/50 {
+  border-color: rgba(20, 184, 166, 0.45) !important;
+}
+.bg-indigo-500\/15,
+.bg-indigo-500\/20,
+.bg-indigo-600\/20,
+.bg-indigo-600\/25,
+.bg-indigo-600\/30 {
+  background-color: rgba(20, 184, 166, 0.16) !important;
+}
+.bg-indigo-950\/50,
+.bg-indigo-950\/40,
+.bg-indigo-950\/30 {
+  background-color: rgba(13, 148, 136, 0.18) !important;
+}
+.accent-indigo-600 {
+  accent-color: #0d9488 !important;
+}
+
+/* Warm Linen Paper Overrides for Light Mode */
+html.light body,
+html.light .bg-\[\#0a0c13\],
+html.light .bg-\[\#0a0c14\] {
+  background-color: #f6f4ef !important;
+}
+html.light .bg-\[\#0c0e17\],
+html.light .bg-\[\#0c0e17\]\/80,
+html.light .bg-\[\#0d101b\],
+html.light .bg-\[\#0f121d\],
+html.light .bg-\[\#141826\],
+html.light .bg-\[\#181c2b\] {
+  background-color: #fffdf9 !important;
+  border-color: #e3dfd5 !important;
+}
+html.light .bg-\[\#151928\],
+html.light .bg-\[\#161a2b\],
+html.light .bg-\[\#181d2f\],
+html.light .bg-\[\#1a2034\],
+html.light .bg-\[\#1c2237\],
+html.light .bg-\[\#1e2436\],
+html.light .bg-\[\#20263c\],
+html.light .bg-\[\#23293f\] {
+  background-color: #f0ede6 !important;
+}
+html.light .home-hero-card {
+  background: linear-gradient(135deg, #e5f5f1 0%, #f3faf8 55%, #fdf5e7 100%) !important;
+  border-color: #bce0d9 !important;
+  box-shadow: 0 12px 32px -12px rgba(13, 148, 136, 0.16) !important;
+}
+html.light .home-hero-card h1 {
+  color: #122124 !important;
+}
+html.light .home-hero-card p {
+  color: #3f555a !important;
+}
+html.light .home-hero-card .bg-white\/5 {
+  background-color: rgba(13, 148, 136, 0.08) !important;
+  border-color: rgba(13, 148, 136, 0.25) !important;
+  color: #0f766e !important;
+}
+html.light .home-hero-card .bg-white\/10 {
+  background-color: rgba(15, 23, 42, 0.1) !important;
+}
+html.light .home-philosophy-bar {
+  background-color: #fffdf9 !important;
+  border-color: #e3dfd5 !important;
+}
+html.light .home-philosophy-bar span {
+  color: #3f555a !important;
+}
+html.light .share-achievement-btn {
+  background-color: rgba(13, 148, 136, 0.1) !important;
+  border-color: rgba(13, 148, 136, 0.3) !important;
+  color: #0f766e !important;
+}
+html.light .share-achievement-btn:hover {
+  background-color: rgba(13, 148, 136, 0.18) !important;
+}
