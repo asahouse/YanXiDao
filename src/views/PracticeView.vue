@@ -1070,9 +1070,9 @@ function handleGlobalKeydown(e: KeyboardEvent) {
 </script>
 
 <template>
-  <div class="h-screen w-screen flex flex-col bg-[var(--user-practice-bg,#0a0c13)] text-white select-none overflow-hidden relative">
+  <div class="practice-shell h-screen w-screen flex flex-col bg-[var(--user-practice-bg,#0a0c13)] text-white select-none overflow-hidden relative">
     <!-- Single-row Immersive Header with live lesson progress bar -->
-    <header class="relative h-14 flex items-center justify-between px-4 md:px-6 border-b border-[#1e2336]/80 bg-[#0d101b]/95 backdrop-blur shrink-0 z-30 gap-3">
+    <header class="practice-header relative h-14 flex items-center justify-between px-4 md:px-6 border-b border-[#1e2336]/80 bg-[#0d101b]/95 backdrop-blur shrink-0 z-30 gap-3">
       <!-- Left: Back + Title + Progress -->
       <div class="flex items-center gap-3 min-w-0">
         <button
@@ -1105,7 +1105,7 @@ function handleGlobalKeydown(e: KeyboardEvent) {
       </div>
 
       <!-- Center: One-click Mode Segmented Pills -->
-      <div class="hidden lg:flex items-center gap-1 p-1 rounded-xl bg-[#141827] border border-[#232940] shrink-0">
+      <div class="practice-mode-group hidden lg:flex items-center gap-1 p-1 rounded-xl bg-[#141827] border border-[#232940] shrink-0">
         <button
           v-for="tab in modeTabs"
           :key="tab.id"
@@ -1591,7 +1591,7 @@ function handleGlobalKeydown(e: KeyboardEvent) {
     </main>
 
     <!-- Bottom Action Bar (clickable buttons separated from static <kbd> hints) -->
-    <footer class="h-14 px-4 md:px-6 border-t border-[#1e2336]/80 bg-[#0d101b]/95 flex items-center justify-between gap-3 shrink-0 z-30">
+    <footer class="practice-footer h-14 px-4 md:px-6 border-t border-[#1e2336]/80 bg-[#0d101b]/95 flex items-center justify-between gap-3 shrink-0 z-30">
       <!-- Left static keyboard hints -->
       <div class="hidden xl:flex items-center gap-3 text-[11px] text-slate-500 shrink-0">
         <span class="inline-flex items-center gap-1">

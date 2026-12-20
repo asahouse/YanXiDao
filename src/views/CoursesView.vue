@@ -242,7 +242,7 @@ function goToCourse(courseId: string) {
           <!-- Progress Badge -->
           <div
             v-if="progressMap[course.id]"
-            class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-lg bg-indigo-600/85 backdrop-blur-md text-white text-[10px] font-bold z-10 shadow"
+            class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-lg bg-teal-700/90 backdrop-blur-md text-white text-[10px] font-bold z-10 shadow"
           >
             已学 {{ progressMap[course.id].progressPercent }}%
           </div>

@@ -264,20 +264,20 @@ html.light .bg-\[\#222a44\] .text-slate-400 {
 }
 
 html.light .category-pill-btn.is-active {
-  background-color: #4f46e5 !important;
+  background-color: #0f766e !important;
   color: #ffffff !important;
-  box-shadow: 0 4px 12px -2px rgba(79, 70, 229, 0.3) !important;
+  box-shadow: 0 4px 12px -2px rgba(15, 118, 110, 0.35) !important;
 }
 
 html.light .category-pill-btn:not(.is-active) {
-  background-color: #f1f5f9 !important;
-  color: #475569 !important;
-  border: 1px solid #e2e8f0 !important;
+  background-color: #f0ede6 !important;
+  color: #465358 !important;
+  border: 1px solid #e0dbd0 !important;
 }
 
 html.light .category-pill-btn:not(.is-active):hover {
-  background-color: #e2e8f0 !important;
-  color: #0f172a !important;
+  background-color: #e6e2d8 !important;
+  color: #1c2426 !important;
 }
 
 /* Grade Sub-Filter Buttons in Light Mode */
@@ -304,7 +304,7 @@ html.light .bg-\[\#20263b\] {
   border: 1px solid #cbd5e1 !important;
 }
 html.light .drawer-index-tag.bg-indigo-600 {
-  background-color: #4f46e5 !important;
+  background-color: #0f766e !important;
   color: #ffffff !important;
 }
 
@@ -496,12 +496,12 @@ html.light .user-progress-banner .fill-indigo-400 {
 html.light .user-progress-continue-btn,
 html.light .user-progress-banner button,
 html.light .user-progress-banner .user-progress-continue-btn {
-  background-color: #4f46e5 !important;
+  background-color: #0f766e !important;
   color: #ffffff !important;
 }
 html.light .user-progress-continue-btn:hover,
 html.light .user-progress-banner button:hover {
-  background-color: #4338ca !important;
+  background-color: #0d9488 !important;
 }
 html.light .user-progress-continue-btn *,
 html.light .user-progress-banner button * {
@@ -626,7 +626,7 @@ html.light h1, html.light h2, html.light h3, html.light h4 {
   color: #0f172a;
 }
 
-html.light .text-white:not([class*="bg-indigo"]):not([class*="bg-blue"]):not([class*="bg-emerald"]):not([class*="bg-purple"]):not([class*="bg-rose"]):not([class*="bg-red"]):not(.keep-white) {
+html.light .text-white:not([class*="bg-indigo"]):not([class*="bg-teal"]):not([class*="bg-amber"]):not([class*="bg-cyan"]):not([class*="bg-blue"]):not([class*="bg-emerald"]):not([class*="bg-purple"]):not([class*="bg-rose"]):not([class*="bg-red"]):not(.keep-white) {
   color: #0f172a !important;
 }
 
@@ -1484,4 +1484,123 @@ html.light .mac-spotlight {
 }
 html.light .mac-spotlight-active {
   background: rgba(13, 148, 136, 0.12);
+}
+
+/* ========================================================================= */
+/* Unified Light-Mode Button & PracticeView Contrast Fixes (WCAG AA+)        */
+/* ========================================================================= */
+html.light .bg-indigo-600,
+html.light .bg-teal-600 {
+  background-color: #0f766e !important;
+  color: #ffffff !important;
+}
+html.light .bg-indigo-600 *,
+html.light .bg-teal-600 * {
+  color: #ffffff !important;
+}
+html.light .hover\:bg-indigo-500:hover,
+html.light .hover\:bg-indigo-600:hover,
+html.light .hover\:bg-teal-500:hover {
+  background-color: #0d9488 !important;
+}
+
+/* CourseDetail Progress Banner in Lagoon Teal (no legacy purple) */
+html.light .user-progress-banner {
+  background: linear-gradient(135deg, #e6f5f2 0%, #f0f9f7 65%, #fdf6e9 100%) !important;
+  border-color: #b7ded7 !important;
+  box-shadow: 0 6px 20px -10px rgba(13, 148, 136, 0.18) !important;
+}
+html.light .user-progress-banner-title {
+  color: #122124 !important;
+}
+html.light .user-progress-continue-btn {
+  background-color: #0f766e !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px -2px rgba(15, 118, 110, 0.35) !important;
+}
+html.light .user-progress-continue-btn * {
+  color: #ffffff !important;
+}
+
+/* Full Light-Mode Support for Immersive PracticeView & VirtualKeyboard */
+html.light .practice-shell {
+  background-color: #f6f4ef !important;
+  color: #1c2426 !important;
+}
+html.light .practice-header,
+html.light .practice-footer {
+  background-color: rgba(255, 253, 249, 0.94) !important;
+  border-color: #e3dfd5 !important;
+  color: #1c2426 !important;
+}
+html.light .practice-mode-group {
+  background-color: #efece5 !important;
+  border-color: #dfdace !important;
+}
+html.light .practice-mode-group button:not(.bg-teal-600) {
+  color: #465358 !important;
+}
+html.light .practice-mode-group button:not(.bg-teal-600):hover {
+  background-color: rgba(15, 23, 42, 0.06) !important;
+  color: #1c2426 !important;
+}
+html.light .practice-shell .text-white:not(.bg-teal-600):not(.bg-indigo-600) {
+  color: #1c2426 !important;
+}
+html.light .practice-shell .bg-teal-600,
+html.light .practice-shell .bg-indigo-600 {
+  background-color: #0f766e !important;
+  color: #ffffff !important;
+}
+html.light .practice-shell .bg-teal-600 *,
+html.light .practice-shell .bg-indigo-600 * {
+  color: #ffffff !important;
+}
+html.light .practice-footer kbd {
+  background-color: #efece5 !important;
+  border-color: #d7d1c4 !important;
+  color: #364347 !important;
+}
+html.light .practice-footer button:not(.bg-teal-600):not(.bg-indigo-600):not(.from-amber-500) {
+  background-color: #f0ede6 !important;
+  border-color: #ded8cb !important;
+  color: #2f3b3f !important;
+}
+html.light .practice-footer button:not(.bg-teal-600):not(.bg-indigo-600):not(.from-amber-500):hover {
+  background-color: #e5e1d7 !important;
+  color: #1c2426 !important;
+}
+html.light .vk-container {
+  background-color: #ece8df !important;
+  border-color: #d8d2c5 !important;
+  box-shadow: 0 12px 30px -14px rgba(15, 23, 42, 0.16) !important;
+}
+html.light .vk-container button {
+  color: #1c2426 !important;
+  border-color: rgba(0, 0, 0, 0.08) !important;
+}
+html.light .vk-container button.scale-105,
+html.light .vk-container button.scale-\[1\.03\] {
+  color: #1c2426 !important;
+}
+html.light .vk-container button.bg-rose-500,
+html.light .vk-container button.bg-indigo-500 {
+  color: #ffffff !important;
+}
+html.light .vk-container button.bg-\[\#1f2c31\] {
+  background-color: #fffdf9 !important;
+  color: #3b474b !important;
+  border-color: #d8d2c5 !important;
+}
+html.light .vk-container button.bg-rose-500\/10 { background-color: #fce7f3 !important; }
+html.light .vk-container button.bg-amber-500\/10 { background-color: #fef3c7 !important; }
+html.light .vk-container button.bg-emerald-500\/10 { background-color: #d1fae5 !important; }
+html.light .vk-container button.bg-sky-500\/10 { background-color: #e0f2fe !important; }
+html.light .vk-container button.bg-indigo-500\/10 { background-color: #ccfbf1 !important; }
+
+/* Remove remaining purple badge accents on Course cards in Light Mode */
+html.light .bg-purple-500\/90,
+html.light .bg-indigo-500\/90 {
+  background-color: #0f766e !important;
+  color: #ffffff !important;
 }

@@ -125,7 +125,7 @@ const currentFingerMeta = computed(() => {
       </svg>
 
       <!-- Virtual Keyboard Glass Container -->
-      <div class="p-3.5 rounded-3xl bg-[#162024]/95 border border-[#2a3b42] backdrop-blur-md shadow-2xl relative z-10">
+      <div class="vk-container p-3.5 rounded-3xl bg-[#162024]/95 border border-[#2a3b42] backdrop-blur-md shadow-2xl relative z-10">
         <!-- Row 1 -->
         <div class="flex justify-center gap-1.5 mb-1.5">
           <button
