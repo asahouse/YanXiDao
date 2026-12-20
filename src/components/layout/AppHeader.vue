@@ -2,8 +2,11 @@
 import { ref, computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useUserStore } from '../../stores/userStore'
-import { VIP_TYPE_INFO } from '../../utils/levelRules'
-import { Clock, Flame, Sparkles, Crown, Award, LogIn } from 'lucide-vue-next'
+import { ChevronLeft, ChevronRight, Clock, Flame, Sparkles, Crown, Search } from 'lucide-vue-next'
+
+const emit = defineEmits<{
+  (e: 'openSpotlight'): void
+}>()
 
 const route = useRoute()
 const router = useRouter()
@@ -32,22 +35,14 @@ async function handleCheckin() {
 
 const pageTitle = computed(() => {
   switch (route.name) {
-    case 'home':
-      return '首页'
-    case 'favorites':
-      return '我的收藏'
-    case 'courses':
-      return '课程广场'
-    case 'teaching':
-      return '教辅广场'
-    case 'course-detail':
-      return '课程详情'
-    case 'review':
-      return '复习本'
-    case 'settings':
-      return '设置'
-    default:
-      return '研习岛'
+    case 'home': return '工作台'
+    case 'favorites': return '我的收藏'
+    case 'courses': return '课程广场'
+    case 'teaching': return '教辅广场'
+    case 'course-detail': return '课程详情'
+    case 'review': return '复习本'
+    case 'settings': return '偏好设置'
+    default: return '研习岛'
   }
 })
 
@@ -59,16 +54,6 @@ const formattedRemainingQuota = computed(() => {
   return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`
 })
 
-const vipBadgeLabel = computed(() => {
-  if (userStore.vipActive) {
-    return VIP_TYPE_INFO[userStore.profile.vipType]?.shortLabel || 'VIP'
-  }
-  if (userStore.hasGrayVipBadge && userStore.profile.lastVipType) {
-    return VIP_TYPE_INFO[userStore.profile.lastVipType]?.shortLabel || 'VIP'
-  }
-  return ''
-})
-
 function openLevelTab() {
   userStore.userCenterTab = 'level'
   userStore.showUserCenterModal = true
@@ -76,148 +61,82 @@ function openLevelTab() {
 </script>
 
 <template>
-  <header class="h-16 flex items-center justify-between px-6 border-b border-[#1e2335]/70 bg-[#0c0e17]/80 backdrop-blur select-none z-10 shrink-0">
-    <!-- Breadcrumb -->
-    <div class="flex items-center gap-2.5 text-sm text-slate-300">
-      <div class="w-2 h-2 rounded-full bg-teal-400"></div>
-      <span class="font-medium tracking-wide">{{ pageTitle }}</span>
+  <header class="mac-toolbar h-12 flex items-center justify-between px-4 border-b select-none z-10 shrink-0 gap-3">
+    <!-- Left: macOS History Back/Forward + Title -->
+    <div class="flex items-center gap-2 min-w-0">
+      <div class="flex items-center gap-0.5">
+        <button
+          @click="router.back()"
+          class="mac-icon-btn w-7 h-7 rounded-lg flex items-center justify-center transition-colors cursor-pointer"
+          title="后退"
+        >
+          <ChevronLeft class="w-4 h-4" />
+        </button>
+        <button
+          @click="router.forward()"
+          class="mac-icon-btn w-7 h-7 rounded-lg flex items-center justify-center transition-colors cursor-pointer"
+          title="前进"
+        >
+          <ChevronRight class="w-4 h-4" />
+        </button>
+      </div>
+      <span class="text-sm font-semibold tracking-tight truncate pl-1">{{ pageTitle }}</span>
     </div>
 
-    <!-- Right Controls & User Status Pill -->
-    <div class="flex items-center gap-2.5">
-      <!-- Level & Daily Quota Pill -->
+    <!-- Center: Spotlight quick trigger bar -->
+    <button
+      @click="emit('openSpotlight')"
+      class="mac-search-field hidden md:flex items-center justify-between gap-6 px-3 py-1 rounded-lg text-xs min-w-[14rem] lg:min-w-[18rem] cursor-pointer transition-all"
+      title="打开快捷指令面板 (⌘K / Ctrl+K)"
+    >
+      <span class="flex items-center gap-1.5 opacity-60">
+        <Search class="w-3.5 h-3.5" />
+        <span>快速跳转课程、功能或指令...</span>
+      </span>
+      <kbd class="px-1.5 py-0.5 text-[10px] font-mono rounded border border-current/15 opacity-55">⌘K</kbd>
+    </button>
+
+    <!-- Right: Compact Status Pills -->
+    <div class="flex items-center gap-2 shrink-0">
+      <!-- Quota / VIP pill -->
       <button
         @click="openLevelTab"
-        class="hidden md:flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-[#151928] hover:bg-[#1d2338] border border-[#262c44] transition-all cursor-pointer text-xs"
-        :title="`Lv.${userStore.levelInfo.level} ${userStore.levelInfo.title} | 经验 ${userStore.levelInfo.exp} | 点击查看等级特权`"
+        class="mac-pill hidden sm:flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-mono cursor-pointer transition-colors"
+        :title="`Lv.${userStore.levelInfo.level} ${userStore.levelInfo.title} | 点击查看等级与特权`"
       >
-        <span class="flex items-center gap-1 font-bold text-indigo-300">
-          <Award class="w-3.5 h-3.5 text-indigo-400" />
-          Lv.{{ userStore.levelInfo.level }}
-        </span>
-        <div class="w-12 h-1.5 bg-slate-800 rounded-full overflow-hidden">
-          <div
-            class="h-full bg-gradient-to-r from-teal-400 to-amber-400 transition-all duration-300"
-            :style="{ width: `${userStore.levelInfo.progressPercent}%` }"
-          ></div>
-        </div>
-        <span
-          v-if="userStore.vipActive"
-          class="flex items-center gap-1 text-amber-400 font-semibold text-[11px]"
-        >
-          <Crown class="w-3.5 h-3.5 fill-amber-400/20" />
-          <span>无限时</span>
-          <span v-if="userStore.vipRemainingDays !== null && userStore.vipRemainingDays <= 3" class="text-[10px] text-rose-400">
-            (剩{{ userStore.vipRemainingDays }}天)
-          </span>
-        </span>
-        <span
-          v-else
-          class="flex items-center gap-1 text-[11px] font-mono"
-          :class="userStore.remainingFreeSeconds <= 120 ? 'text-rose-400 font-semibold' : 'text-slate-300'"
-        >
-          <Clock class="w-3 h-3" />
-          <span>今日剩 {{ formattedRemainingQuota }}</span>
+        <Crown v-if="userStore.vipActive" class="w-3.5 h-3.5 text-amber-400 fill-amber-400/20" />
+        <Clock v-else class="w-3.5 h-3.5 opacity-70" />
+        <span :class="!userStore.vipActive && userStore.remainingFreeSeconds <= 120 ? 'text-rose-500 font-bold' : ''">
+          {{ userStore.vipActive ? '无限时' : formattedRemainingQuota }}
         </span>
       </button>
 
-      <!-- Daily Continuous Check-in -->
+      <!-- Daily Check-in pill -->
       <div class="relative">
         <button
           @click="handleCheckin"
           :disabled="isCheckingIn"
           :class="[
-            'header-checkin-btn flex items-center gap-1.5 px-3 py-1.5 rounded-full border transition-all cursor-pointer select-none text-xs font-medium',
+            'flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-medium transition-all cursor-pointer border',
             userStore.profile.hasCheckedInToday
-              ? 'header-checkin-active bg-amber-500/15 hover:bg-amber-500/25 border-amber-500/40 text-amber-400 shadow-sm shadow-amber-500/10'
-              : 'header-checkin-pending bg-[#151928] hover:bg-[#1d2338] border-[#262c44] text-slate-400 hover:text-amber-300 hover:border-amber-500/30 opacity-75 hover:opacity-100'
+              ? 'bg-amber-500/15 border-amber-500/35 text-amber-500 dark:text-amber-300'
+              : 'mac-pill hover:border-amber-500/40'
           ]"
-          :title="userStore.profile.hasCheckedInToday
-            ? `今日已完成打卡，已连续打卡 ${userStore.profile.continuousDays} 天`
-            : `今日未打卡，点击立即打卡 (连续 ${userStore.profile.continuousDays} 天)`"
         >
-          <Flame
-            :class="[
-              'w-4 h-4 shrink-0 transition-transform duration-300',
-              userStore.profile.hasCheckedInToday
-                ? 'fill-amber-400 text-amber-400 scale-105'
-                : 'text-slate-400'
-            ]"
-          />
-          <span class="font-mono whitespace-nowrap">
-            {{ userStore.profile.hasCheckedInToday ? `已打卡 ${userStore.profile.continuousDays}天` : `打卡 · ${userStore.profile.continuousDays}天` }}
-          </span>
+          <Flame class="w-3.5 h-3.5" :class="userStore.profile.hasCheckedInToday ? 'fill-amber-400 text-amber-400' : 'opacity-65'" />
+          <span class="font-mono">{{ userStore.profile.hasCheckedInToday ? `${userStore.profile.continuousDays}天` : '打卡' }}</span>
         </button>
 
-        <!-- Checkin Toast Tip -->
         <transition name="fade">
           <div
             v-if="showCheckinToast"
-            class="header-checkin-toast absolute top-full left-1/2 -translate-x-1/2 mt-2 px-3 py-1.5 rounded-lg bg-indigo-950/95 border border-indigo-500/40 text-indigo-200 text-xs shadow-xl whitespace-nowrap z-50 pointer-events-none flex items-center gap-1.5"
+            class="absolute top-full right-0 mt-2 px-3 py-1.5 rounded-lg bg-slate-900/95 border border-teal-500/40 text-teal-200 text-xs shadow-xl whitespace-nowrap z-50 pointer-events-none flex items-center gap-1.5"
           >
             <Sparkles class="w-3.5 h-3.5 text-amber-400 shrink-0" />
             <span>{{ checkinToastMsg }}</span>
           </div>
         </transition>
       </div>
-
-      <!-- User Avatar / Profile Button -->
-      <button
-        @click="userStore.userCenterTab = 'info'; userStore.showUserCenterModal = true"
-        class="header-avatar-btn flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-[#151928] hover:bg-[#1d2338] border border-[#262c44] transition-all cursor-pointer group"
-      >
-        <div
-          class="user-avatar-wrap w-7 h-7 rounded-full overflow-hidden flex items-center justify-center shrink-0 ring-2"
-          :class="userStore.vipActive ? 'ring-amber-400' : 'ring-indigo-500/40'"
-        >
-          <img
-            :src="userStore.profile.avatar"
-            alt="Avatar"
-            class="user-avatar-img w-full h-full rounded-full object-cover"
-          />
-        </div>
-        <div class="flex items-center gap-1.5 text-xs">
-          <span class="font-semibold text-slate-200 group-hover:text-white transition-colors">
-            {{ userStore.profile.nickname }}
-          </span>
-          <!-- Active Gold VIP Badge -->
-          <span
-            v-if="userStore.vipActive"
-            class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-300 font-bold text-[10px] border border-amber-500/40"
-            :title="userStore.profile.vipExpireAt ? `有效期至 ${userStore.profile.vipExpireAt}` : '终身永久有效'"
-          >
-            <Crown class="w-2.5 h-2.5 fill-amber-400 text-amber-400" />
-            {{ vipBadgeLabel }}
-          </span>
-          <!-- Grayed-out Expired VIP Badge -->
-          <span
-            v-else-if="userStore.hasGrayVipBadge"
-            class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-slate-800 text-slate-500 font-medium text-[10px] border border-slate-700 grayscale"
-            :title="`VIP 已过期，续费即可重新点亮徽章并恢复无限时长`"
-          >
-            <Crown class="w-2.5 h-2.5 text-slate-500" />
-            {{ vipBadgeLabel }}(已过期)
-          </span>
-          <!-- Free user tag -->
-          <span
-            v-else
-            class="px-2 py-0.5 rounded-full bg-[#20263c] text-indigo-300 font-medium text-[10px] border border-indigo-500/20"
-          >
-            普通用户
-          </span>
-        </div>
-      </button>
-
-      <!-- Login Button if unauthenticated -->
-      <button
-        v-if="!userStore.isAuthenticated"
-        @click="router.push('/login')"
-        class="px-3 py-1.5 rounded-full bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold flex items-center gap-1 cursor-pointer transition-colors"
-        title="使用邮箱账号登录"
-      >
-        <LogIn class="w-3.5 h-3.5" />
-        <span>登录</span>
-      </button>
     </div>
   </header>
 </template>

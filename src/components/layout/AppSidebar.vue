@@ -2,6 +2,10 @@
 import { computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useMenuStore } from '../../stores/menuStore'
+import { useSettingsStore } from '../../stores/settingsStore'
+import { useReviewStore } from '../../stores/reviewStore'
+import { useUserStore } from '../../stores/userStore'
+import { VIP_TYPE_INFO } from '../../utils/levelRules'
 import {
   Home,
   Star,
@@ -11,13 +15,20 @@ import {
   Settings,
   Moon,
   Sun,
+  Search,
+  Crown,
 } from 'lucide-vue-next'
-import { useSettingsStore } from '../../stores/settingsStore'
+
+const emit = defineEmits<{
+  (e: 'openSpotlight'): void
+}>()
 
 const route = useRoute()
 const router = useRouter()
 const menuStore = useMenuStore()
 const settingsStore = useSettingsStore()
+const reviewStore = useReviewStore()
+const userStore = useUserStore()
 
 const isLightMode = computed(() => settingsStore.settings.personalization?.theme === 'light')
 
@@ -30,7 +41,28 @@ const iconComponentMap: Record<string, unknown> = {
   Settings,
 }
 
-const visibleItems = computed(() => menuStore.visibleMenuItems)
+const navGroups = computed(() => {
+  const all = menuStore.visibleMenuItems
+  const study = all.filter(i => ['/', '/review'].includes(i.path))
+  const library = all.filter(i => ['/courses', '/teaching', '/favorites'].includes(i.path))
+  const system = all.filter(i => ['/settings'].includes(i.path))
+  const used = new Set([...study, ...library, ...system].map(i => i.id))
+  const extra = all.filter(i => !used.has(i.id))
+  return [
+    { label: '研习', items: study },
+    { label: '题库', items: [...library, ...extra] },
+    { label: '偏好', items: system },
+  ].filter(g => g.items.length > 0)
+})
+
+const pendingReviewCount = computed(() => reviewStore.items.filter(i => !i.isLearned).length)
+
+const vipShortLabel = computed(() => {
+  if (userStore.vipActive) {
+    return VIP_TYPE_INFO[userStore.profile.vipType]?.shortLabel || 'VIP'
+  }
+  return ''
+})
 
 function navigate(path: string) {
   router.push(path)
@@ -43,86 +75,102 @@ function isActive(path: string) {
 </script>
 
 <template>
-  <aside class="w-56 h-screen flex flex-col bg-[#0f121d] border-r border-[#1e2335] select-none shrink-0 z-20">
-    <!-- Logo Header -->
-    <div class="h-16 flex items-center gap-3 px-6 border-b border-[#1e2335]/50">
-      <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-teal-400 via-teal-500 to-emerald-600 p-1.5 flex items-center justify-center shadow-lg shadow-teal-500/25 ring-1 ring-white/20 shrink-0 group transition-transform duration-200 hover:scale-105">
-        <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-sm">
-          <defs>
-            <linearGradient id="logo-star-grad" x1="14" y1="2" x2="14" y2="8" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#ffffff" />
-              <stop offset="1" stop-color="#bae6fd" />
-            </linearGradient>
-            <linearGradient id="logo-book-left" x1="4" y1="10" x2="14" y2="23" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#ffffff" stop-opacity="0.95" />
-              <stop offset="1" stop-color="#c7d2fe" stop-opacity="0.85" />
-            </linearGradient>
-            <linearGradient id="logo-book-right" x1="24" y1="10" x2="14" y2="23" gradientUnits="userSpaceOnUse">
-              <stop stop-color="#ffffff" />
-              <stop offset="1" stop-color="#e0e7ff" />
-            </linearGradient>
-          </defs>
-          <!-- Spark / Beacon of Knowledge -->
-          <path d="M14 2L15.3 5.4L18.5 6.2L15.3 7L14 10.2L12.7 7L9.5 6.2L12.7 5.4L14 2Z" fill="url(#logo-star-grad)" />
-          <!-- Left Page / Wing -->
-          <path d="M4.5 21.5C7.8 19.3 11 19.3 13.8 21V10.5C11 9 7.8 9 4.5 10.5V21.5Z" fill="url(#logo-book-left)" />
-          <!-- Right Page / Wing -->
-          <path d="M23.5 21.5C20.2 19.3 17 19.3 14.2 21V10.5C17 9 20.2 9 23.5 10.5V21.5Z" fill="url(#logo-book-right)" />
-          <!-- Center Island Spine / Lighthouse beam line -->
-          <path d="M14 10.5V21.2" stroke="#0d9488" stroke-width="1.2" stroke-linecap="round" />
-          <!-- Island Horizon Base Wave -->
-          <path d="M5 24.5C9 23 19 23 23 24.5" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.4" stroke-linecap="round" />
-        </svg>
+  <aside class="mac-sidebar w-60 h-full rounded-2xl flex flex-col select-none shrink-0 z-20 border overflow-hidden">
+    <!-- Top Window Accent & Brand -->
+    <div class="px-4 pt-3.5 pb-3 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <!-- Subtle macOS window dots -->
+        <div class="flex items-center gap-1.5 pr-1">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#ff5f57]/90"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-[#febc2e]/90"></span>
+          <span class="w-2.5 h-2.5 rounded-full bg-[#28c840]/90"></span>
+        </div>
+        <div class="w-6 h-6 rounded-lg bg-gradient-to-br from-teal-400 to-emerald-600 flex items-center justify-center shadow-sm">
+          <span class="text-[11px] font-extrabold text-white leading-none">研</span>
+        </div>
+        <span class="text-sm font-bold tracking-tight">研习岛</span>
       </div>
-      <span class="text-xl font-bold tracking-wider text-white">研习岛</span>
-    </div>
 
-    <!-- Navigation List -->
-    <nav class="flex-1 py-4 px-3 space-y-1 overflow-y-auto">
-      <button
-        v-for="item in visibleItems"
-        :key="item.id"
-        @click="navigate(item.path)"
-        :class="[
-          'w-full flex items-center gap-3.5 px-4 py-3 rounded-xl text-sm font-medium transition-all duration-200 text-left',
-          isActive(item.path)
-            ? 'bg-teal-500/15 text-white shadow-sm border border-teal-500/35'
-            : 'text-slate-400 hover:text-slate-200 hover:bg-[#1a2529]'
-        ]"
-      >
-        <component
-          :is="iconComponentMap[item.iconName] || LayoutGrid"
-          :class="['w-5 h-5 shrink-0', isActive(item.path) ? 'text-indigo-400' : 'text-slate-400']"
-        />
-        <span>{{ item.label }}</span>
-      </button>
-    </nav>
-
-    <!-- Bottom Theme Mode Toggle -->
-    <div class="p-3 border-t" :class="isLightMode ? 'border-slate-200' : 'border-[#1e2335]/50'">
+      <!-- Compact Theme Toggle -->
       <button
         @click="settingsStore.toggleTheme()"
-        class="w-full flex items-center justify-between px-3 py-2 rounded-xl transition-all duration-200 cursor-pointer group border"
-        :class="isLightMode ? 'bg-slate-100 hover:bg-slate-200/80 border-slate-200 text-slate-700' : 'bg-[#151928]/80 hover:bg-[#1a2034] border-[#22283e] text-slate-300'"
+        class="mac-icon-btn w-7 h-7 rounded-lg flex items-center justify-center transition-colors cursor-pointer"
         :title="isLightMode ? '点击切换为深色模式' : '点击切换为浅色模式'"
       >
-        <div class="flex items-center gap-2.5 text-xs">
-          <Sun v-if="isLightMode" class="w-4 h-4 text-amber-500 shrink-0" />
-          <Moon v-else class="w-4 h-4 text-indigo-400 shrink-0" />
-          <span :class="isLightMode ? 'font-semibold text-slate-800' : 'font-medium text-slate-300 group-hover:text-white'">
-            {{ isLightMode ? '浅色模式' : '深色模式' }}
-          </span>
-        </div>
+        <Sun v-if="isLightMode" class="w-3.5 h-3.5 text-amber-500" />
+        <Moon v-else class="w-3.5 h-3.5 text-teal-300" />
+      </button>
+    </div>
 
-        <!-- Animated switch pill -->
-        <div
-          class="w-9 h-5 rounded-full p-0.5 transition-colors relative flex items-center shrink-0"
-          :class="isLightMode ? 'bg-amber-100 border border-amber-300 justify-end' : 'bg-[#0f121d] border border-[#27304e] justify-start'"
+    <!-- Spotlight Trigger Search Field -->
+    <div class="px-3 pb-3">
+      <button
+        @click="emit('openSpotlight')"
+        class="mac-search-field w-full flex items-center justify-between gap-2 px-3 py-1.5 rounded-lg text-xs transition-all cursor-pointer"
+      >
+        <span class="flex items-center gap-2 opacity-65">
+          <Search class="w-3.5 h-3.5" />
+          <span>搜索...</span>
+        </span>
+        <kbd class="px-1.5 py-0.5 text-[10px] font-mono rounded border border-current/15 opacity-60">⌘K</kbd>
+      </button>
+    </div>
+
+    <!-- Grouped macOS Navigation -->
+    <nav class="flex-1 px-2.5 pb-3 space-y-4 overflow-y-auto">
+      <div v-for="group in navGroups" :key="group.label" class="space-y-0.5">
+        <div class="px-2.5 pb-1 text-[10px] font-semibold uppercase tracking-wider opacity-45">
+          {{ group.label }}
+        </div>
+        <button
+          v-for="item in group.items"
+          :key="item.id"
+          @click="navigate(item.path)"
+          :class="[
+            'mac-nav-item w-full flex items-center gap-2.5 px-2.5 py-2 rounded-lg text-[13px] font-medium transition-all duration-150 text-left cursor-pointer',
+            isActive(item.path) ? 'is-active' : ''
+          ]"
         >
-          <div
-            class="w-3.5 h-3.5 rounded-full shadow-sm transition-transform"
-            :class="isLightMode ? 'bg-amber-500' : 'bg-indigo-400'"
-          ></div>
+          <component
+            :is="iconComponentMap[item.iconName] || LayoutGrid"
+            class="w-4 h-4 shrink-0"
+            :class="isActive(item.path) ? 'text-teal-500 dark:text-teal-400' : 'opacity-65'"
+          />
+          <span class="flex-1 truncate">{{ item.label }}</span>
+          <span
+            v-if="item.path === '/review' && pendingReviewCount > 0"
+            class="px-1.5 py-0.5 rounded-full text-[10px] font-mono font-bold bg-amber-500/20 text-amber-500 dark:text-amber-300 leading-none"
+          >
+            {{ pendingReviewCount }}
+          </span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Bottom macOS User Profile Tile -->
+    <div class="p-2.5 border-t border-black/5 dark:border-white/5">
+      <button
+        @click="userStore.userCenterTab = 'info'; userStore.showUserCenterModal = true"
+        class="mac-profile-tile w-full flex items-center gap-2.5 p-2 rounded-xl transition-all cursor-pointer text-left"
+      >
+        <div
+          class="user-avatar-wrap w-8 h-8 rounded-full overflow-hidden shrink-0 ring-2"
+          :class="userStore.vipActive ? 'ring-amber-400' : 'ring-teal-500/40'"
+        >
+          <img
+            :src="userStore.profile.avatar"
+            alt="Avatar"
+            class="user-avatar-img w-full h-full object-cover"
+          />
+        </div>
+        <div class="flex-1 min-w-0">
+          <div class="flex items-center gap-1.5">
+            <span class="text-xs font-semibold truncate">{{ userStore.profile.nickname }}</span>
+            <Crown v-if="userStore.vipActive" class="w-3 h-3 text-amber-400 fill-amber-400/30 shrink-0" />
+          </div>
+          <div class="text-[10px] opacity-55 font-mono truncate">
+            Lv.{{ userStore.levelInfo.level }} · {{ vipShortLabel || '普通用户' }}
+          </div>
         </div>
       </button>
     </div>

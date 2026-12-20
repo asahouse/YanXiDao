@@ -4,6 +4,7 @@ import { useRoute, useRouter } from 'vue-router'
 import AppSidebar from './components/layout/AppSidebar.vue'
 import AppHeader from './components/layout/AppHeader.vue'
 import UserCenterModal from './components/modals/UserCenterModal.vue'
+import SpotlightModal from './components/modals/SpotlightModal.vue'
 import { useSettingsStore } from './stores/settingsStore'
 import { useCourseStore } from './stores/courseStore'
 import { useUserStore } from './stores/userStore'
@@ -82,7 +83,17 @@ function onNetworkOnline() {
   }
 }
 
+const showSpotlight = ref(false)
+
+function onGlobalKeydown(e: KeyboardEvent) {
+  if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k' && !isStandaloneLayout.value) {
+    e.preventDefault()
+    showSpotlight.value = !showSpotlight.value
+  }
+}
+
 onMounted(async () => {
+  window.addEventListener('keydown', onGlobalKeydown)
   window.addEventListener('yxd:session-kicked', onSessionKicked)
   document.addEventListener('visibilitychange', onVisibilityChange)
   window.addEventListener('online', onNetworkOnline)
@@ -107,6 +118,7 @@ onMounted(async () => {
 })
 
 onUnmounted(() => {
+  window.removeEventListener('keydown', onGlobalKeydown)
   window.removeEventListener('yxd:session-kicked', onSessionKicked)
   document.removeEventListener('visibilitychange', onVisibilityChange)
   window.removeEventListener('online', onNetworkOnline)
@@ -127,16 +139,19 @@ onUnmounted(() => {
       <router-view />
     </div>
 
-    <!-- Regular Platform Shell (Sidebar + Topbar + Content) -->
-    <div v-else class="flex w-full h-screen overflow-hidden">
-      <AppSidebar />
-      <div class="flex-1 flex flex-col min-w-0 h-full overflow-hidden">
-        <AppHeader />
-        <main class="flex-1 overflow-y-auto bg-[#0a0c13]">
+    <!-- macOS Floating Window Shell (Inset Translucent Sidebar + Rounded Workspace Panel) -->
+    <div v-else class="mac-shell flex w-full h-screen overflow-hidden p-2.5 gap-2.5">
+      <AppSidebar @open-spotlight="showSpotlight = true" />
+      <div class="mac-workspace flex-1 flex flex-col min-w-0 h-full overflow-hidden rounded-2xl border">
+        <AppHeader @open-spotlight="showSpotlight = true" />
+        <main class="flex-1 overflow-y-auto">
           <router-view />
         </main>
       </div>
     </div>
+
+    <!-- Global Spotlight Command Palette (⌘K / Ctrl+K) -->
+    <SpotlightModal v-if="!isStandaloneLayout" :open="showSpotlight" @close="showSpotlight = false" />
 
     <!-- Global User Center Modal -->
     <UserCenterModal v-if="!isStandaloneLayout" />
