@@ -263,14 +263,14 @@ function goToDetail(id: string) {
             {{ material.title }}
           </div>
 
-          <div class="flex items-center justify-between mt-3 text-[11px] text-slate-400">
-            <div class="flex items-center gap-1.5">
-              <span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span>
-              <span>{{ material.instructor.name }}</span>
+          <div class="flex items-center justify-between gap-2 mt-3 text-[11px] text-slate-400 min-w-0">
+            <div class="flex items-center gap-1.5 min-w-0">
+              <span class="w-1.5 h-1.5 rounded-full bg-indigo-400 shrink-0"></span>
+              <span class="truncate" :title="material.instructor.name">{{ material.instructor.name }}</span>
             </div>
-            <div class="flex items-center gap-1">
-              <ListChecks class="w-3 h-3 text-slate-400" />
-              <span>{{ material.lessonCount }}小节</span>
+            <div class="flex items-center gap-1 shrink-0 whitespace-nowrap">
+              <ListChecks class="w-3 h-3 text-slate-400 shrink-0" />
+              <span class="whitespace-nowrap">{{ material.lessonCount }}小节</span>
             </div>
           </div>
         </div>

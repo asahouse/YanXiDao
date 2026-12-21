@@ -268,14 +268,14 @@ function goToCourse(courseId: string) {
             {{ course.title }}
           </div>
 
-          <div class="flex items-center justify-between mt-3 text-[11px] text-slate-400">
-            <div class="flex items-center gap-1.5">
-              <span class="w-1.5 h-1.5 rounded-full bg-blue-400"></span>
-              <span>{{ course.instructor.name }}</span>
+          <div class="flex items-center justify-between gap-2 mt-3 text-[11px] text-slate-400 min-w-0">
+            <div class="flex items-center gap-1.5 min-w-0">
+              <span class="w-1.5 h-1.5 rounded-full bg-blue-400 shrink-0"></span>
+              <span class="truncate" :title="course.instructor.name">{{ course.instructor.name }}</span>
             </div>
-            <div class="flex items-center gap-1">
-              <ListChecks class="w-3 h-3 text-slate-400" />
-              <span>{{ course.lessonCount }}小节</span>
+            <div class="flex items-center gap-1 shrink-0 whitespace-nowrap">
+              <ListChecks class="w-3 h-3 text-slate-400 shrink-0" />
+              <span class="whitespace-nowrap">{{ course.lessonCount }}小节</span>
             </div>
           </div>
         </div>
