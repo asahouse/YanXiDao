@@ -1,8 +1,8 @@
 {
   "format": "yanxidao-course-bundle-v1",
   "appName": "研习岛 (YanXiDao)",
-  "contentVersion": "2026.12.21.2000-k12-cartoon",
-  "exportedAt": "2026-12-21T01:27:19.872Z",
+  "contentVersion": "2026.12.21.2000-k12-split",
+  "exportedAt": "2026-12-21T01:33:22.429Z",
   "summary": {
     "coursesCount": 22,
     "teachingCount": 28,
@@ -16455,7 +16455,7 @@
         "sentence_index": 1,
         "sentence_en": "Good morning, Helen! What is this in English? It is a map.",
         "sentence_cn": "早上好，海伦！这个东西用英语怎么表达？它是一幅世界地图。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_1_2",
@@ -16463,7 +16463,7 @@
         "sentence_index": 2,
         "sentence_en": "Spell it, please. M-A-P, map. What colour is it? It is red.",
         "sentence_cn": "请拼写一下它。M-A-P，地图。它是什么颜色的？它是鲜红色的。",
-        "image_url": "/illustrations/k12/colors_art.jpg"
+        "image_url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_1_3",
@@ -16471,7 +16471,7 @@
         "sentence_index": 3,
         "sentence_en": "Can you see my new green quilt on the bed? Yes, I can.",
         "sentence_cn": "你能看到我床上铺着的那床崭新的绿色棉被吗？是的，我看得到。",
-        "image_url": "/illustrations/k12/colors_art.jpg"
+        "image_url": "https://images.unsplash.com/photo-1544717305-2782549b5136?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_1_4",
@@ -16479,7 +16479,7 @@
         "sentence_index": 4,
         "sentence_en": "Mastering the foundational letters and sounds sets you up for brilliance.",
         "sentence_cn": "扎实熟练打牢二十六个英文字母与核心自然发音的地基，将为你后续的辉煌学业奠定坦途。",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_2_1",
@@ -16487,7 +16487,7 @@
         "sentence_index": 1,
         "sentence_en": "Hello, my name is Gina. What's your first name and last name?",
         "sentence_cn": "你好，我的名字叫吉娜。请问你的名字叫什么，姓氏又是什么呀？",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_2_2",
@@ -16495,7 +16495,7 @@
         "sentence_index": 2,
         "sentence_en": "My first name is Eric, and my family name is Smith.",
         "sentence_cn": "我的英文名字是埃里克，而我世代承袭的家族姓氏则是史密斯。",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_2_3",
@@ -16503,7 +16503,7 @@
         "sentence_index": 3,
         "sentence_en": "What is your telephone number? It is 281-9176.",
         "sentence_cn": "你的家庭住宅固定电话号码是多少？我的电话号码是281-9176。",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_2_4",
@@ -16511,7 +16511,7 @@
         "sentence_index": 4,
         "sentence_en": "Nice to meet you all, let's become close study partners this term.",
         "sentence_cn": "极其荣幸能在这个新集体中与大家结识，希望在这个学期里我们能结成亲密的互助学习伙伴！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_3_1",
@@ -16519,7 +16519,7 @@
         "sentence_index": 1,
         "sentence_en": "This is my sister Mary, and those are my dear parents.",
         "sentence_cn": "这位站在我身旁的女孩是我的亲妹妹玛丽，而站在后排的那两位则是我深爱的父母双亲。",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1511895426328-dc8714191300?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_3_2",
@@ -16527,7 +16527,7 @@
         "sentence_index": 2,
         "sentence_en": "Who are they? They are my loving grandparents from the countryside.",
         "sentence_cn": "在合影最正中间端坐着的那两位和蔼长辈是谁呀？他们是专程从乡下来探望我们的亲爱祖父母。",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1476703993599-0035a21b17a9?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_3_3",
@@ -16535,7 +16535,7 @@
         "sentence_index": 3,
         "sentence_en": "Have a good day at school, boys and girls! Bye-bye, mom!",
         "sentence_cn": "祝你们今天在学校里度过充实愉快的一天，孩子们！再见啦，亲爱的妈妈！",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1536640712-4d4c36ff0e4e?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_3_4",
@@ -16543,7 +16543,7 @@
         "sentence_index": 4,
         "sentence_en": "Family affection is the anchored harbor where our hearts find eternal warmth.",
         "sentence_cn": "血浓于水的深厚家庭亲情，乃是我们每一叶漂泊行舟的心灵得以寻得永恒温暖的避风港湾。",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1554995207-c18c203602cb?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_4_1",
@@ -16551,7 +16551,7 @@
         "sentence_index": 1,
         "sentence_en": "Is this your dictionary, Bob? No, it's not mine. It's hers.",
         "sentence_cn": "这本厚重的牛津高阶英语词典是你的吗，鲍勃？不，它不是我的。它是那位女生的。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_4_2",
@@ -16559,7 +16559,7 @@
         "sentence_index": 2,
         "sentence_en": "Excuse me, I lost my student ID card in the school library.",
         "sentence_cn": "打扰一下老师，今天上午我不小心把自己的专属校园学生证给遗落在学校图书馆阅览室了。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_4_3",
@@ -16567,7 +16567,7 @@
         "sentence_index": 3,
         "sentence_en": "A set of keys was found in the computer lab; call Mike at 685-6034.",
         "sentence_cn": "今天清晨在多媒体计算机房内捡获了一串金属钥匙；失主请火速致电685-6034联系麦克认领。",
-        "image_url": "/illustrations/k12/morning_kid.jpg"
+        "image_url": "https://images.unsplash.com/photo-1544717305-2782549b5136?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_4_4",
@@ -16575,7 +16575,7 @@
         "sentence_index": 4,
         "sentence_en": "Honesty and returning lost items are cherished virtues in our school.",
         "sentence_cn": "拾金不昧、物归原主并恪守诚实守信的道德底线，一直以来皆是我们全校师生引以为傲的崇高美德。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_5_1",
@@ -16583,7 +16583,7 @@
         "sentence_index": 1,
         "sentence_en": "Where are my audio tapes? They are on the bookshelf under the clock.",
         "sentence_cn": "我用来听力训练的那些原声录音带放哪儿去啦？它们就整齐码放在书架最上一层，就在壁钟正下方。",
-        "image_url": "/illustrations/k12/cat_table.jpg"
+        "image_url": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_5_2",
@@ -16591,7 +16591,7 @@
         "sentence_index": 2,
         "sentence_en": "Is the baseball cap on the sofa? No, it is under the wooden chair.",
         "sentence_cn": "我的那顶棒球遮阳帽是扔在沙发上了吗？不在那儿，它掉在了那把木质靠背椅的椅腿正底下。",
-        "image_url": "/illustrations/k12/cat_table.jpg"
+        "image_url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_5_3",
@@ -16599,7 +16599,7 @@
         "sentence_index": 3,
         "sentence_en": "Always keep your desk orderly and disciplined for efficient study sessions.",
         "sentence_cn": "时刻把你的个人学习书桌整理得井然有序、一尘不染，方能为高效深度专注的学习提供环境赋能。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_5_4",
@@ -16607,7 +16607,7 @@
         "sentence_index": 4,
         "sentence_en": "A tidy workspace nurtures a sharp, organized and calm intellectual mind.",
         "sentence_cn": "一个整洁有条理的书案工作台，能够潜移默化孕育培养出一颗敏锐深邃、条理分明且沉静如水的智慧头脑。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_6_1",
@@ -16615,7 +16615,7 @@
         "sentence_index": 1,
         "sentence_en": "Do you have a soccer ball? Let's play soccer together after class!",
         "sentence_cn": "你手头上有现成的标准足球吗？放学铃声一响，咱们一起奔向大操场痛痛快快踢一场友谊赛吧！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_6_2",
@@ -16623,7 +16623,7 @@
         "sentence_index": 2,
         "sentence_en": "That sounds fun, but I don't have a ball. Alan has a brand new one.",
         "sentence_cn": "听起来太诱人刺激了，可惜我没带球。不过艾伦书包里正好装着一只刚拆封的全新比赛用球呢。",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_6_3",
@@ -16631,7 +16631,7 @@
         "sentence_index": 3,
         "sentence_en": "Does Jane play tennis every day? No, she prefers swimming and volleyball.",
         "sentence_cn": "简每天下午都会去网球场挥拍打网球吗？并不是，相比于网球，她其实更偏爱室内游泳与气排球对抗。",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_6_4",
@@ -16639,7 +16639,7 @@
         "sentence_index": 4,
         "sentence_en": "Regular athletic participation builds physical grit and indomitable teamwork.",
         "sentence_cn": "持之以恒地投身于高强度的体育竞技锻炼，不仅能强健体魄筋骨，更能铸造坚韧不拔的团队协作精神！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_7_1",
@@ -16647,7 +16647,7 @@
         "sentence_index": 1,
         "sentence_en": "Do you like crunchy broccoli and carrots? Yes, I love all vegetables.",
         "sentence_cn": "你平时喜欢吃清脆爽口的西兰花和胡萝卜吗？是的，我狂热喜爱大自然馈赠的一切绿色健康蔬菜。",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_7_2",
@@ -16655,7 +16655,7 @@
         "sentence_index": 2,
         "sentence_en": "For dinner, David eats chicken, brown rice and drinking fresh vegetable soup.",
         "sentence_cn": "在每天的晚餐饮食搭配上，大卫一向科学坚持享用低脂白肉鸡胸肉、糙米饭，并配上一大碗鲜蔬菜汤。",
-        "image_url": "/illustrations/k12/farm_animals.jpg"
+        "image_url": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_7_3",
@@ -16663,7 +16663,7 @@
         "sentence_index": 3,
         "sentence_en": "Hamburgers and French fries are delicious, but they are unhealthy junk food.",
         "sentence_cn": "油炸汉堡包与香脆炸薯条固然风味诱人，但长远审视它们本质上终究属于典型的高热量不健康垃圾食品。",
-        "image_url": "/illustrations/k12/fruit_picnic.jpg"
+        "image_url": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_7_4",
@@ -16671,7 +16671,7 @@
         "sentence_index": 4,
         "sentence_en": "Nourish your growing youth with vibrant fruits and nutrient-dense whole foods.",
         "sentence_cn": "请务必懂得在自己长身体的黄金青春时期，用富含天然活性维他命的新鲜应季瓜果与纯天然全营养食物悉心滋养身心。",
-        "image_url": "/illustrations/k12/fruit_picnic.jpg"
+        "image_url": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_8_1",
@@ -16679,7 +16679,7 @@
         "sentence_index": 1,
         "sentence_en": "How much is this green sweater? It is only fifteen dollars on sale.",
         "sentence_cn": "这件套头绿色羊毛套头毛衣特价折后要多少钱？赶上本次年终特惠大促销，仅仅只需要区区十五美元整。",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_8_2",
@@ -16687,7 +16687,7 @@
         "sentence_index": 2,
         "sentence_en": "How much are these black sports trousers? They are twenty-eight dollars.",
         "sentence_cn": "这一条款式挺括的黑色专业防风运动长裤标价几何？这两条裤子的当季统一全国零售价是二十八美元。",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_8_3",
@@ -16695,7 +16695,7 @@
         "sentence_index": 3,
         "sentence_en": "We have sweaters in all colors at extraordinarily affordable prices today.",
         "sentence_cn": "在我们今天的专柜货架上，汇聚了赤橙黄绿青蓝紫各色系高支纯羊毛开衫，且售价极其亲民实在接地气。",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_8_4",
@@ -16703,7 +16703,7 @@
         "sentence_index": 4,
         "sentence_en": "I'll take this jacket, here is the cash. Thank you for your warm service!",
         "sentence_cn": "这件版型优雅的夹克衫我决定买下了，这是应付的现金大钞。万分感谢您自始至终所展现出的热情周到导购服务！",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_9_1",
@@ -16711,7 +16711,7 @@
         "sentence_index": 1,
         "sentence_en": "When is your birthday, Linda? My birthday is on the tenth of October.",
         "sentence_cn": "你的生日是在一年当中的哪一天呀，琳达？我的公历阳历生日是在金秋十月十日那一天。",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1513151233558-d860c5398176?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_9_2",
@@ -16719,7 +16719,7 @@
         "sentence_index": 2,
         "sentence_en": "We have an English speech contest and a basketball game in November.",
         "sentence_cn": "在步入深秋的十一月份里，我们全年级将陆续迎来全校中学生英语演讲大赛，以及扣人心弦的班级篮球对抗联赛。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_9_3",
@@ -16727,7 +16727,7 @@
         "sentence_index": 3,
         "sentence_en": "School Day is on September twenty-eighth; parents are invited to visit.",
         "sentence_cn": "我们学校一年一度的校园开放日定于九月二十八日隆重开幕；届时全体在校生的家长均将受邀亲临课堂随堂听课观摩。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1467810563316-b5476525c0f9?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_9_4",
@@ -16735,7 +16735,7 @@
         "sentence_index": 4,
         "sentence_en": "Every milestone and celebration marks a chapter of unforgettable youth.",
         "sentence_cn": "校历长卷上所标记出的每一个欢腾里程碑与节日盛会，皆在深情定格并浓墨重彩地书写着我们不可复制的青春华彩篇章。",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_10_1",
@@ -16743,7 +16743,7 @@
         "sentence_index": 1,
         "sentence_en": "What's your favorite school subject? My favorite subject is natural science.",
         "sentence_cn": "在目前开设的众多门类科目之中，你内心深处最喜爱的是哪一门学科？我最情有独钟的是探索大自然规律的自然科学。",
-        "image_url": "/illustrations/k12/classroom.jpg"
+        "image_url": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_10_2",
@@ -16751,7 +16751,7 @@
         "sentence_index": 2,
         "sentence_en": "Why do you like science best? Because it is endlessly challenging and exciting.",
         "sentence_cn": "你究竟是因何缘由独独对自然科学这般痴迷神往？因为探索未知的过程既蕴含着无尽的逻辑挑战，又令人热血沸腾振奋不已。",
-        "image_url": "/illustrations/k12/classroom.jpg"
+        "image_url": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_10_3",
@@ -16759,7 +16759,7 @@
         "sentence_index": 3,
         "sentence_en": "Who is your history teacher? Mrs. Davis makes history come alive vividly.",
         "sentence_cn": "执教你们班级世界通史的是哪一位敬业老师？戴维斯老师善于在课堂上引经据典，总能把枯燥的历史人物与事件讲得跃然纸上、栩栩如生。",
-        "image_url": "/illustrations/k12/classroom.jpg"
+        "image_url": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_up_10_4",
@@ -16767,7 +16767,7 @@
         "sentence_index": 4,
         "sentence_en": "Cultivating genuine curiosity for diverse disciplines ignites lifelong mastery.",
         "sentence_cn": "从少年时期便对人文社科与自然理工等多元跨学科领域倾注由衷纯粹的好奇探索之火，乃是铸就终身博雅博学造诣的无尽源头活水！",
-        "image_url": "/illustrations/k12/classroom.jpg"
+        "image_url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_1_1",
@@ -16775,7 +16775,7 @@
         "sentence_index": 1,
         "sentence_en": "Can you play the acoustic guitar? No, but I can play the drums loudly.",
         "sentence_cn": "你能熟练弹奏木吉他进行民谣弹唱吗？我吉他弹得一般，但我能坐在架子鼓后激情四溢地敲响铿锵有力的鼓点。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_1_2",
@@ -16783,7 +16783,7 @@
         "sentence_index": 2,
         "sentence_en": "I want to join the school music club and learn how to sing opera.",
         "sentence_cn": "在这个新学期的社团招新季，我下定决心想要正式递交申请加入校级音乐合唱社，系统学习专业美声演唱发声技巧。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1529699211952-734e80c4d42b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_1_3",
@@ -16791,7 +16791,7 @@
         "sentence_index": 3,
         "sentence_en": "Are you good at telling jokes and stories? Then join our drama club!",
         "sentence_cn": "在日常生活与舞台上，你是否天生就擅长声情并茂地向众人讲幽默段子与生动故事？若是如此，请毫不犹豫立刻加盟我们的话剧话剧社大舞台吧！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_1_4",
@@ -16799,7 +16799,7 @@
         "sentence_index": 4,
         "sentence_en": "Developing multifaceted creative talents enriches your secondary education.",
         "sentence_cn": "在抓紧学业攻坚之余全面拓展并发展自身的多元化文艺与体魄才华，将为你这段不可多得的中学生涯注入无与伦比的丰沛斑斓亮色！",
-        "image_url": "/illustrations/k12/colors_art.jpg"
+        "image_url": "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_2_1",
@@ -16807,7 +16807,7 @@
         "sentence_index": 1,
         "sentence_en": "What time do you usually get up on weekdays? I get up at six-ten sharp.",
         "sentence_cn": "在周一至周五的繁忙常规上学日里，你通常都是清晨几点准时起身？我雷打不动每天清晨六点十分准时掀被翻身下床洗漱。",
-        "image_url": "/illustrations/k12/morning_kid.jpg"
+        "image_url": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_2_2",
@@ -16815,7 +16815,7 @@
         "sentence_index": 2,
         "sentence_en": "I always take a warm shower and eat a hearty breakfast before running out.",
         "sentence_cn": "在背起沉甸甸的书包推门飞奔冲出家门奔赴车站前，我总会抓紧洗个温水澡并气定神闲地吃下一顿营养扎实热气腾腾的丰盛早餐。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_2_3",
@@ -16823,7 +16823,7 @@
         "sentence_index": 3,
         "sentence_en": "The yellow school bus picks us up at seven o'clock right at the corner.",
         "sentence_cn": "那辆醒目的明黄色校车，每天早晨七点整不差分秒准点停靠在我们所居住社区马路街角的大樟树下迎候接送我们上学。",
-        "image_url": "/illustrations/k12/morning_kid.jpg"
+        "image_url": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_2_4",
@@ -16831,7 +16831,7 @@
         "sentence_index": 4,
         "sentence_en": "Punctuality and meticulous self-management reflect personal accountability.",
         "sentence_cn": "一个学生在日常细微之处所展现出的守时守纪素养与精细化时间自律管控力，在更深层面上折射反映出其对自己人生高度负责的严谨成人品格。",
-        "image_url": "/illustrations/k12/morning_kid.jpg"
+        "image_url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_3_1",
@@ -16839,7 +16839,7 @@
         "sentence_index": 1,
         "sentence_en": "How does Mary get to school? She takes the underground subway every day.",
         "sentence_cn": "玛丽平时究竟是依靠何种交通工具去往远在十公里外的实验中学通学？她每天清晨都从容步入地铁站搭乘快速准时的地下轨道交通。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_3_2",
@@ -16847,7 +16847,7 @@
         "sentence_index": 2,
         "sentence_en": "How far is it from your home to school? It's about five kilometers away.",
         "sentence_cn": "从你家温馨的居民楼大门出发直达学校校门口，这中间的单程物理直线跨度具体有多远？总路程大约有整整五公里左右那么远。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_3_3",
@@ -16855,7 +16855,7 @@
         "sentence_index": 3,
         "sentence_en": "In mountainous villages, brave children cross turbulent rivers on ropeways.",
         "sentence_cn": "在某些地势险峻闭塞的偏远大山深处村寨里，为了追逐知识梦想，坚毅勇敢的求学儿童甚至需要每天冒着生命危险踩着晃晃悠悠的钢索飞渡水流湍急的滔滔大河！",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1500835556837-99ac94a94552?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_3_4",
@@ -16863,7 +16863,7 @@
         "sentence_index": 4,
         "sentence_en": "Education is the transformative bridge that carries youth toward bright futures.",
         "sentence_cn": "知识改变命运，教育本身就是一座能够横跨崇山峻岭与命运沟壑的奇迹般跨江大桥，它正稳稳托举着这批胸怀天下的大山赤子坚定阔步迈向无限光明的未来舞台！",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_4_1",
@@ -16871,7 +16871,7 @@
         "sentence_index": 1,
         "sentence_en": "Don't arrive late for class, and never run recklessly in the hallways.",
         "sentence_cn": "上课铃声敲响之际严禁无故迟到，课间在教学楼长廊内行走时更切记要稳重大方，决不允许毫无顾忌地狂奔追逐打闹嬉戏！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_4_2",
@@ -16879,7 +16879,7 @@
         "sentence_index": 2,
         "sentence_en": "We must wear our neat school uniforms on Mondays for the flag ceremony.",
         "sentence_cn": "每逢周一清晨全校师生齐聚操场隆重举行升国旗仪式的庄严时刻，全体学生必须毫无例外统一整齐着装穿戴好我们浆洗平整的标准蓝白校服！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_4_3",
@@ -16887,7 +16887,7 @@
         "sentence_index": 3,
         "sentence_en": "I have to finish all my assignments and practice violin before bedtime.",
         "sentence_cn": "按照我从小与父母约法三章立下的铁打家规，每天入夜临睡之前，我都必须雷打不动保质保量完成全科家庭作业并全神贯注练琴一整小时！",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1544717305-2782549b5136?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_4_4",
@@ -16895,7 +16895,7 @@
         "sentence_index": 4,
         "sentence_en": "Rules and discipline exist not to constrain freedom, but to protect community order.",
         "sentence_cn": "学校班规与现代社会法律制度的制定确立，其终极初衷从来绝非是为了无端束缚限制个体的天性自由，而恰恰是为了有力捍卫并维系整个文明集体大环境的健康和谐秩序！",
-        "image_url": "/illustrations/k12/fruit_picnic.jpg"
+        "image_url": "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_5_1",
@@ -16903,7 +16903,7 @@
         "sentence_index": 1,
         "sentence_en": "Why do you adore giant pandas? Because they are peaceful and adorable.",
         "sentence_cn": "为何在浩瀚的大自然造物生灵图谱之中，你唯独对来自中国的大熊猫怀揣着这般无以复加的狂热喜爱？因为它们天性热爱和平且憨态可掬、令人见之忘忧。",
-        "image_url": "/illustrations/k12/zoo_animals.jpg"
+        "image_url": "https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_5_2",
@@ -16911,7 +16911,7 @@
         "sentence_index": 2,
         "sentence_en": "Elephants are highly intelligent and empathetic animals with complex memories.",
         "sentence_cn": "野生陆地庞然大物非洲大象，实乃是拥有着超高智慧情商、懂得彼此深度同理共情，且脑海中铭刻着长达数十年复杂长效记忆地图的非凡高等群居智慧生灵。",
-        "image_url": "/illustrations/k12/zoo_animals.jpg"
+        "image_url": "https://images.unsplash.com/photo-1527118732049-c88155f2107c?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_5_3",
@@ -16919,7 +16919,7 @@
         "sentence_index": 3,
         "sentence_en": "Lions and tigers are majestic predators that maintain ecological balance.",
         "sentence_cn": "雄姿英发的威严狮群与森林之王斑斓猛虎，作为处于生态食物链金字塔顶端的大型顶级捕食猛兽，以其自然天择在悄无声息间捍卫维系着整个地球生物圈的脆弱大平衡。",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1534567153574-2b12153a87f0?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_5_4",
@@ -16927,7 +16927,7 @@
         "sentence_index": 4,
         "sentence_en": "We must fiercely combat illegal poaching to prevent irreversible extinctions.",
         "sentence_cn": "国际社会与全体人类必须以雷霆手段铁腕出击、坚决向任何形式的跨国非法盗猎走私野生动物象牙皮毛等罪恶行径亮剑宣战，全力斩断黑手彻底杜绝不可逆的物种灭绝悲剧上演！",
-        "image_url": "/illustrations/k12/zoo_animals.jpg"
+        "image_url": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_6_1",
@@ -16935,7 +16935,7 @@
         "sentence_index": 1,
         "sentence_en": "What are you doing right now, Steve? I am watching a live football match.",
         "sentence_cn": "你此时此刻手头上正在忙着干什么呢，史蒂夫？我此时正一眨不眨地盯着大屏幕，聚精会神收看着一场全球瞩目的世界级足球豪门巅峰对决直播！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1511895426328-dc8714191300?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_6_2",
@@ -16943,7 +16943,7 @@
         "sentence_index": 2,
         "sentence_en": "My father is washing his car outside, while my sister is doing the dishes.",
         "sentence_cn": "我亲爱的父亲此时正在院子车库外顶着微风认真冲洗着家用轿车，而勤劳懂事的小妹妹则正在厨房水槽旁动作娴熟利落地刷洗着碗筷餐具。",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1476703993599-0035a21b17a9?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_6_3",
@@ -16951,7 +16951,7 @@
         "sentence_index": 3,
         "sentence_en": "The children are playing hide-and-seek and laughing happily in the courtyard.",
         "sentence_cn": "一群放假在家的天真无邪烂漫孩童，正迎着夕阳晚霞在开阔的四合院小天井里嬉笑追逐捉迷藏，清脆欢快的纯真笑声此起彼伏飘荡在整条深巷之间。",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1536640712-4d4c36ff0e4e?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_6_4",
@@ -16959,7 +16959,7 @@
         "sentence_index": 4,
         "sentence_en": "Cherish these mundane domestic moments; they form the bedrock of enduring peace.",
         "sentence_cn": "请一定要倍加深情珍视眼前这些看似平淡无奇、烟火气十足的平凡家庭琐碎瞬间；恰恰正是这一帧帧柴米油盐的温情微光，汇聚筑牢了浮世红尘中最坚实的岁月静好大基石。",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1554995207-c18c203602cb?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_7_1",
@@ -16967,7 +16967,7 @@
         "sentence_index": 1,
         "sentence_en": "How is the weather in Boston today? It is freezing cold and snowing heavily.",
         "sentence_cn": "今天此时此刻波士顿整座城市的天气境况究竟如何？外面早已是滴水成冰的天寒地冻景象，而且鹅毛大雪正遮天蔽日、极其凶猛地漫天狂卷倾泻而下！",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_7_2",
@@ -16975,7 +16975,7 @@
         "sentence_index": 2,
         "sentence_en": "I am writing this picturesque postcard to you from a sun-drenched beach in Hawaii.",
         "sentence_cn": "此时此刻，我正手握钢笔，端坐在夏威夷那片被灿烂金黄热带阳光倾情洒满的椰林海滩遮阳伞下，满心欢喜地提笔为您手写着这张风景美不胜收的风光明信片。",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_7_3",
@@ -16983,7 +16983,7 @@
         "sentence_index": 3,
         "sentence_en": "People are drinking chilled juice, swimming in waves, and soaking up the sun.",
         "sentence_cn": "成群结队来自世界各地的度假游客们，正惬意地吮吸着冰镇鲜榨热带果汁，三五成群跳入层层涌动的蔚蓝海浪中击水畅泳，尽情享受着日光浴的大自然无私犒赏。",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1501854140801-50d01698950b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_7_4",
@@ -16991,7 +16991,7 @@
         "sentence_index": 4,
         "sentence_en": "Rain or shine, maintaining inner equanimity ensures life is perpetually luminous.",
         "sentence_cn": "不论头顶的天幕是晴空万里亦或是狂风暴雨倾盆，只要自己的内心深处能够时刻保持波澜不惊的豁达笃定与淡泊从容，那么漫漫人生旅途中的每一寸光景便自会永远璀璨生辉！",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_8_1",
@@ -16999,7 +16999,7 @@
         "sentence_index": 1,
         "sentence_en": "Is there a bank near here? Yes, there is one right across from the hospital.",
         "sentence_cn": "请问这附近街区周边有可以办理业务的商业银行网点吗？有的，穿过前面那条横向马路，就在那座红十字综合大医院的正对面方向上立着一家。",
-        "image_url": "/illustrations/k12/cat_table.jpg"
+        "image_url": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_8_2",
@@ -17007,7 +17007,7 @@
         "sentence_index": 2,
         "sentence_en": "The central library is between the flower shop and the historical museum.",
         "sentence_cn": "我们这座城市的标志性藏书海量的市立中央图书馆，其地理位置恰好不偏不倚优雅坐落在芬芳四溢的鲜花精品工坊与厚重庄严的市历史艺术博物馆之间。",
-        "image_url": "/illustrations/k12/colors_art.jpg"
+        "image_url": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_8_3",
@@ -17015,7 +17015,7 @@
         "sentence_index": 3,
         "sentence_en": "Walk along North Bridge Road for five minutes and you will arrive at the park.",
         "sentence_cn": "只要你气定神闲沿着整洁宽阔的北桥路一直往前漫步走上区区五分钟路程，一片绿意葱茏、湖光潋滟的市民生态湿地大公园便会立刻映入你的眼帘。",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_8_4",
@@ -17023,7 +17023,7 @@
         "sentence_index": 4,
         "sentence_en": "A thriving and interconnected neighborhood fosters community warmth and mutual care.",
         "sentence_cn": "一个基础设施配套健全完善、街坊邻里之间守望相助的人文社区环境，最能够源源不断在钢筋水泥丛林中孕育传递出浓郁的人性温情与无微不至的互助关怀。",
-        "image_url": "/illustrations/k12/cat_table.jpg"
+        "image_url": "https://images.unsplash.com/photo-1514565131-fce0801e5785?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_9_1",
@@ -17031,7 +17031,7 @@
         "sentence_index": 1,
         "sentence_en": "What does your favorite actor look like? He is tall with medium build and blonde hair.",
         "sentence_cn": "你心目中最崇拜喜爱的那位奥斯卡影帝其外在相貌生得何等模样？他身形挺拔矫健、骨架比例适中匀称，长着一头令人过目难忘的金黄色卷曲短发。",
-        "image_url": "/illustrations/k12/colors_art.jpg"
+        "image_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_9_2",
@@ -17039,7 +17039,7 @@
         "sentence_index": 2,
         "sentence_en": "He has a neatly trimmed beard and wears dark round glasses when reading books.",
         "sentence_cn": "他在下颌部位蓄着修剪打理得极其精致严谨的浅棕色修长络腮胡须，在埋头阅读案头书卷时往往习惯于佩戴上一副复古黑色圆框金丝眼镜。",
-        "image_url": "/illustrations/k12/colors_art.jpg"
+        "image_url": "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_9_3",
@@ -17047,7 +17047,7 @@
         "sentence_index": 3,
         "sentence_en": "She has striking blue eyes, curly brown hair and radiating boundless charisma.",
         "sentence_cn": "那位女科学家拥有一双摄人心魄、仿佛能看穿灵魂深处的深邃湛蓝色眼眸，留着一头随性浪漫的褐色大波浪卷发，周身上下时刻散发出无穷无尽的人格气场魅力！",
-        "image_url": "/illustrations/k12/colors_art.jpg"
+        "image_url": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_9_4",
@@ -17055,7 +17055,7 @@
         "sentence_index": 4,
         "sentence_en": "True nobility shines not through surface aesthetics, but through moral character.",
         "sentence_cn": "真正由内而外征服人心的崇高贵族风范，绝非仅仅浮于表面皮囊五官的浅层视觉美学，而是唯有依托于其历经岁月千锤百炼后依然坚守如初的高洁道德品格方能绽放出夺目光彩！",
-        "image_url": "/illustrations/k12/colors_art.jpg"
+        "image_url": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_10_1",
@@ -17063,7 +17063,7 @@
         "sentence_index": 1,
         "sentence_en": "What kind of noodles would you like, sir? I would like a large bowl of beef noodles.",
         "sentence_cn": "尊敬的贵宾，请问您今天想品尝何种风味的面条？我想要来一大海碗热气腾腾、铺满厚实肉块的香浓秘制原汤红烧牛肉面。",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_10_2",
@@ -17071,7 +17071,7 @@
         "sentence_index": 2,
         "sentence_en": "Would you like any special ingredients added? Please add an egg and some green onions.",
         "sentence_cn": "在面汤的配料小料选择上，您是否有何特殊的定制加料需求？请务必帮我在上面卧上一枚金黄荷包蛋，并慷慨撒上一大把清香扑鼻的嫩绿细葱花。",
-        "image_url": "/illustrations/k12/colors_art.jpg"
+        "image_url": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_10_3",
@@ -17079,7 +17079,7 @@
         "sentence_index": 3,
         "sentence_en": "In Chinese tradition, eating uncut long noodles on one's birthday symbolizes longevity.",
         "sentence_cn": "在源远流长、底蕴深厚的中华传统民俗饮食大智慧中，每逢长辈或子孙过寿诞辰之际亲手吃上一碗连绵不断的手工长寿面，深深象征着‘福如东海、寿比南山’的延年益寿崇高祈愿。",
-        "image_url": "/illustrations/k12/fruit_picnic.jpg"
+        "image_url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_7_down_10_4",
@@ -17087,7 +17087,7 @@
         "sentence_index": 4,
         "sentence_en": "Culinary arts are the living tapestry where history, agriculture, and love intertwine.",
         "sentence_cn": "这世间一切凝聚着人类匠心巧思的伟大餐饮烹饪艺术，本质上皆是一幅幅将农耕土壤文明的历史沉淀、田野农作物的无私馈赠以及人与人之间滚烫深情紧密编织交融的鲜活史诗画卷！",
-        "image_url": "/illustrations/k12/colors_art.jpg"
+        "image_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_1_1",
@@ -17095,7 +17095,7 @@
         "sentence_index": 1,
         "sentence_en": "Where did you go on vacation, Tina? I went to the mountains with my family.",
         "sentence_cn": "刚刚过去的充实暑假里你都随家人去何处游玩啦，蒂娜？我和全家人一起奔赴了西南大山深处的避暑胜地。",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_1_2",
@@ -17103,7 +17103,7 @@
         "sentence_index": 2,
         "sentence_en": "Did you do anything special or exciting? Yes, we paraglided over the valley.",
         "sentence_cn": "在那场旅行中你是否有体验尝试任何别具一格或惊险刺激的探险项目？有的，我们在风声呼啸的高山峡谷上方体验了刺激的无动力滑翔伞翱翔！",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_1_3",
@@ -17111,7 +17111,7 @@
         "sentence_index": 3,
         "sentence_en": "We visited Huangguoshu Waterfall; the roaring cascading water was truly magnificent.",
         "sentence_cn": "我们实地慕名考察探访了闻名遐迩的黄果树大瀑布；那飞流直下三千尺、轰鸣咆哮震撼山谷的漫天水雾绝景，着实雄奇壮丽令人叹为观止！",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_1_4",
@@ -17119,7 +17119,7 @@
         "sentence_index": 4,
         "sentence_en": "Keeping a meticulous travel journal preserves vivid sensory details of our fleeting youth.",
         "sentence_cn": "在求学成长路上坚持养成严谨手写旅行观察日记的优良习惯，能够把我们转瞬即逝的青葱岁月里那些最为鲜活动人的五感细节永久淬炼封存。",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_2_1",
@@ -17127,7 +17127,7 @@
         "sentence_index": 1,
         "sentence_en": "How often do you exercise during the week? I run around the track four times a week.",
         "sentence_cn": "在寻常周内你平均大概隔多久会开展一次深度体育锻炼？我雷打不动每周固定四次准时出现在红色塑胶田径跑道上跑满五公里。",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_2_2",
@@ -17135,7 +17135,7 @@
         "sentence_index": 2,
         "sentence_en": "Do you ever stay up late playing mobile video games? No, I hardly ever stay up past ten.",
         "sentence_cn": "你平时是否有过抱着智能手机熬夜打网络联机游戏的坏毛病？从来没有，我平日里几乎破天荒极少极少会在夜间十点钟之后还不熄灯就寝。",
-        "image_url": "/illustrations/k12/morning_kid.jpg"
+        "image_url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_2_3",
@@ -17143,7 +17143,7 @@
         "sentence_index": 3,
         "sentence_en": "A balanced diet combined with consistent cardio workouts boosts immune vitality dramatically.",
         "sentence_cn": "清淡均衡的科学膳食营养摄入，再深度结合持之以恒的高效有氧心肺耐力训练，能够以立竿见影的惊人幅度全方位筑牢拔高青少年的免疫机能屏障！",
-        "image_url": "/illustrations/k12/cat_table.jpg"
+        "image_url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_2_4",
@@ -17151,7 +17151,7 @@
         "sentence_index": 4,
         "sentence_en": "Health is not merely an absence of disease; it is complete physical and mental vigor.",
         "sentence_cn": "所谓真正的健康，绝不仅仅意味着体检报告单上各项器质性病变指标的消极阴性，它本质上象征着一种充盈饱满、神采奕奕的蓬勃身心全维生命力！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_3_1",
@@ -17159,7 +17159,7 @@
         "sentence_index": 1,
         "sentence_en": "Is Tara more outgoing and conversational than Tina? Yes, Tara is far louder and funnier.",
         "sentence_cn": "塔拉在日常待人接物上是否较之蒂娜显得更为外向开朗且健谈？是的，塔拉在公众场合说话底气往往洪亮得多，而且幽默段子张口就来逗乐全场。",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_3_2",
@@ -17167,7 +17167,7 @@
         "sentence_index": 2,
         "sentence_en": "A true friend reaches for your hand when you stumble and touches your soul with sincerity.",
         "sentence_cn": "一个称得上人生知己的真正患难挚友，永远会在你在泥泞坎坷中踉跄跌倒时毫不犹豫向你伸出有力的大手，并用其毫无算计的滚烫真诚直击抚慰你的灵魂深处。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_3_3",
@@ -17175,7 +17175,7 @@
         "sentence_index": 3,
         "sentence_en": "My best friend Larry is much more hard-working and disciplined than anyone in our grade.",
         "sentence_cn": "我最好的知心挚友拉里，在整个年级大排名里是他人都无可比拟的刻苦自律楷模，他在学业上倾注的钢铁意志力令所有同龄学子由衷自愧不如。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_3_4",
@@ -17183,7 +17183,7 @@
         "sentence_index": 4,
         "sentence_en": "Differences between close friends do not divide them; they complement each other harmoniously.",
         "sentence_cn": "真正的志同道合知己之间即便在具体性格秉性与处事风格上存在天壤之别的差异，也绝不会成为彼此疏远的隔阂，相反它们会在更高维度上相得益彰、琴瑟和鸣。",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_4_1",
@@ -17191,7 +17191,7 @@
         "sentence_index": 1,
         "sentence_en": "Which cinema has the biggest screen and the most comfortable seats in the downtown area?",
         "sentence_cn": "在寸土寸金的市中心核心繁华商圈内部，究竟是哪一家连锁品牌影城坐拥着面积最为开阔震撼的巨幕大屏以及最令人深陷其中的人体工学舒适航空沙发座椅？",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_4_2",
@@ -17199,7 +17199,7 @@
         "sentence_index": 2,
         "sentence_en": "Town Cinema is the closest to our school, but Movie Palace provides the friendliest service.",
         "sentence_cn": "城镇影院虽然在物理地理直线距离上离我们学校最近最便捷，但若论及售票员与大堂经理自始至终所流露出的亲切微笑与至臻周到服务，当数皇宫影城独占鳌头。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_4_3",
@@ -17207,7 +17207,7 @@
         "sentence_index": 3,
         "sentence_en": "Superlative forms reflect subjective value judgments based on rigorous criteria.",
         "sentence_cn": "在英语文法修辞体系中，任何最高级Superlative形容词与副词的郑重动用，背后皆严肃折射并依托着一套经由严苛量化指标审慎衡定后的主观价值审美裁决判定。",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_4_4",
@@ -17215,7 +17215,7 @@
         "sentence_index": 4,
         "sentence_en": "Striving for the best in craftsmanship requires infinite patience and perfectionism.",
         "sentence_cn": "在立身处世与工匠精神淬炼的过程中，若想在某一项专门技能领域登峰造极、傲视群雄问鼎全行业最佳头衔，就必须在暗处耐得住长达数十年如一日的寂寞苦熬与对极致完美主义的苛求执念！",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_5_1",
@@ -17223,7 +17223,7 @@
         "sentence_index": 1,
         "sentence_en": "Do you plan to watch the talent show tonight? No, I expect to watch a nature documentary.",
         "sentence_cn": "你今晚黄金档期有守在电视机前观看大型真人选秀才艺大赛的收视计划吗？没有，我更翘首以盼能静心收看央视科教频道关于深海物种科考的高清自然纪录片。",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_5_2",
@@ -17231,7 +17231,7 @@
         "sentence_index": 2,
         "sentence_en": "I can't stand brainless talk shows; they are mindless entertainment without substance.",
         "sentence_cn": "我个人实在难以忍受那些充斥着低俗无聊恶俗炒作的所谓无脑脱口秀综艺秀；它们纯粹属于谋杀宝贵时光、毫无营养沉淀与思想精神硬核内涵的廉价感官消遣麻醉品。",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_5_3",
@@ -17239,7 +17239,7 @@
         "sentence_index": 3,
         "sentence_en": "News broadcasts and investigative reports help citizens stay informed about global affairs.",
         "sentence_cn": "保持每天准时收看权威严肃的天下时事新闻联播与深度调查报道，能够强有力地助益当代青年学子时刻站在世界舞台中央把脉摸清全球地缘政治与经济风云变幻。",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_5_4",
@@ -17247,7 +17247,7 @@
         "sentence_index": 4,
         "sentence_en": "Cultivating discriminating cultural taste shields the intellectual soul from triviality.",
         "sentence_cn": "从小自觉在内心深处培塑起极具辨识力、拒绝随波逐流的高品位文化审美鉴赏眼光，乃是护佑一个人纯粹的思辨智力灵魂免遭平庸庸俗大浪泥沙俱下吞噬的最强精神免疫盔甲。",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_6_1",
@@ -17255,7 +17255,7 @@
         "sentence_index": 1,
         "sentence_en": "What are you going to be when you grow up? I am determined to become a software engineer.",
         "sentence_cn": "在未来长大踏入社会之际你誓要成为一名怎样对国家有益的栋梁之才？我早已在心底暗暗立下坚如磐石的远大誓愿：我必将成为一名能够改变底层算法生态的卓越顶尖软件架构工程师！",
-        "image_url": "/illustrations/k12/classroom.jpg"
+        "image_url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_6_2",
@@ -17263,7 +17263,7 @@
         "sentence_index": 2,
         "sentence_en": "How are you going to achieve that lofty ambition? I am going to study computer science diligently.",
         "sentence_cn": "你究竟打算以何种脚踏实地日拱一卒的硬核实操路径去兑现兑现你这一宏伟志向？我必将全力以赴在接下来的数载寒窗苦读中，以头悬梁锥刺股的钻研拼搏精神精深攻读计算机科学核心原典。",
-        "image_url": "/illustrations/k12/classroom.jpg"
+        "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_6_3",
@@ -17271,7 +17271,7 @@
         "sentence_index": 3,
         "sentence_en": "Most people make ambitious New Year resolutions, but only the disciplined keep them alive.",
         "sentence_cn": "大千世界中的绝大多数凡夫俗子往往在岁末年初信誓旦旦写下一大串宏伟壮丽的年度新年愿景计划，然而残酷的客观历史规律表明，唯有极少数骨子里深植铁律自律基因的硬汉勇者才能将其贯彻到底！",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_6_4",
@@ -17279,7 +17279,7 @@
         "sentence_index": 4,
         "sentence_en": "A clear life mission paired with daily execution creates an unstoppable compound effect.",
         "sentence_cn": "一个被灵魂深处彻底认同清晰锚定的崇高人生主线使命，一旦能够深度咬合对接于每分每秒极其严酷苛刻的高效执行落实落地动作，必将在时代复利天平上掀起摧枯拉朽、不可阻挡的磅礴核爆级复合聚变伟力！",
-        "image_url": "/illustrations/k12/classroom.jpg"
+        "image_url": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_7_1",
@@ -17287,7 +17287,7 @@
         "sentence_index": 1,
         "sentence_en": "Will people have humanoid robots in their homes in fifty years? Yes, robots will handle chores.",
         "sentence_cn": "再过整整半个世纪之后人类的普通平民家庭中是否家家户户皆会普及标配高度仿生的人形实体智慧机器人管家？那是必然的，所有那些繁重脏乱、重复枯燥的家务劳动届时均将被高度全自动化智能机器全面接管！",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_7_2",
@@ -17295,7 +17295,7 @@
         "sentence_index": 2,
         "sentence_en": "Will there be less pollution and more green energy? I believe science will heal our biosphere.",
         "sentence_cn": "未来的地球天幕上是否会彻底告别工业重污染、迎来百分之百清洁可再生绿色清洁能源大普及？我坚信不疑人类前沿物理与合成生物科学的惊人狂飙突破，终将彻底治愈并修复我们饱经创伤的蓝色生态圈！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_7_3",
@@ -17303,7 +17303,7 @@
         "sentence_index": 3,
         "sentence_en": "Humans will establish self-sustaining scientific research bases on the dusty red soil of Mars.",
         "sentence_cn": "在不远的壮阔未来纪元之中，人类航天科考探险勇士的坚毅足迹必将跨越深空星辰大海，在火星那片苍凉古老的赤红岩层土壤之上，亲手拔地筑起自给自足、生生不息的跨行星科研先锋前哨永久聚落基地！",
-        "image_url": "/illustrations/k12/colors_art.jpg"
+        "image_url": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_7_4",
@@ -17311,7 +17311,7 @@
         "sentence_index": 4,
         "sentence_en": "The best way to predict the future is to actively build and invent it today.",
         "sentence_cn": "全人类历史上最著名计算机泰斗阿兰·凯曾掷地有声留下一句振聋发聩的传世名言：‘想要精准预测预见不可知的未来大势的最有效最强硬核手段，莫过于由我们在今天这个阳光灿烂的日子里，亲自动手将其实质发明建造出来！’",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_8_1",
@@ -17319,7 +17319,7 @@
         "sentence_index": 1,
         "sentence_en": "First, peel three ripe bananas and cut them into slices on the wooden cutting board.",
         "sentence_cn": "第一步操作工序，请先用双手麻利剥开三根熟透了的金黄香蕉外皮，然后平稳放在实木砧板料理台上用不锈钢水果刀将其均匀切成薄厚适中的小圆片。",
-        "image_url": "/illustrations/k12/fruit_picnic.jpg"
+        "image_url": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_8_2",
@@ -17327,7 +17327,7 @@
         "sentence_index": 2,
         "sentence_en": "Next, put the banana slices and two scoops of vanilla yogurt into the electric blender.",
         "sentence_cn": "接下来的紧随第二步关键动作，是将这些切好的香蕉果肉薄片以及两大勺浓郁绵密的香草风味天然生牛乳酸奶，稳妥倾倒入多功能高速破壁料理搅拌机的玻璃容腔内部。",
-        "image_url": "/illustrations/k12/fruit_picnic.jpg"
+        "image_url": "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_8_3",
@@ -17335,7 +17335,7 @@
         "sentence_index": 3,
         "sentence_en": "Pour in one cup of cold fresh milk and blend on high speed for exactly thirty seconds.",
         "sentence_cn": "随后往容腔中缓缓注入整整一杯冰镇新鲜纯牛奶，盖紧密封杯盖，果断启动强劲马达开启高速旋风破壁模式，严密计时精准高速搅拌轰鸣运转整整三十秒钟。",
-        "image_url": "/illustrations/k12/fruit_picnic.jpg"
+        "image_url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_8_4",
@@ -17343,7 +17343,7 @@
         "sentence_index": 4,
         "sentence_en": "Finally, pour the creamy frothy milk shake into tall glasses and serve chilled.",
         "sentence_cn": "待机器完全停止平息后，将这杯表面泛着丝滑细腻奶泡、香气四溢扑鼻的顶级香蕉奶昔徐徐倾注于高脚玻璃杯中，趁着冰凉沁脾的完美温度立刻端上餐桌供宾客享用。",
-        "image_url": "/illustrations/k12/fruit_picnic.jpg"
+        "image_url": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_9_1",
@@ -17351,7 +17351,7 @@
         "sentence_index": 1,
         "sentence_en": "Can you come to my housewarming celebration this Saturday? I would love to attend!",
         "sentence_cn": "这个星期六上午你能够抽出宝贵档期亲临舍下，出席并参加我们全家精心筹办的新居乔迁温居庆祝大派对吗？我真是求之不得，太乐意全情出席共襄盛举了！",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1513151233558-d860c5398176?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_9_2",
@@ -17359,7 +17359,7 @@
         "sentence_index": 2,
         "sentence_en": "I am deeply sorry, but I can't make it because I have to prepare for the physics olympiad.",
         "sentence_cn": "我内心感到万分抱歉与扼腕遗憾，此番我实在分身乏术无法亲临现场捧场，皆因这个周末我必须关在书房封闭冲刺备战即将打响的全国中学生物理奥林匹克竞赛决战。",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_9_3",
@@ -17367,7 +17367,7 @@
         "sentence_index": 3,
         "sentence_en": "Please reply by Wednesday so we can finalize the catering arrangements with the restaurant.",
         "sentence_cn": "如蒙各位贵客惠允，烦请务必于本周三傍晚五点之前以正式短信回执知会我一声，以便我们主办方能同承办星级宴席的大饭店最终核实敲定落座桌数与菜品采购配比。",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1467810563316-b5476525c0f9?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_9_4",
@@ -17375,7 +17375,7 @@
         "sentence_index": 4,
         "sentence_en": "Social obligations require balance, sincerity, and respectful communication at all times.",
         "sentence_cn": "在漫长的人际社交世俗礼尚往来长河之中，如何拿捏把握好为人处世的分寸尺度平衡感、永远报以赤诚相见之心，并在任何突发变数面前做到文明体面受尊重的双向沟通，乃是一门至高的修行。",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_10_1",
@@ -17383,7 +17383,7 @@
         "sentence_index": 1,
         "sentence_en": "If you attend the leadership summit, you will forge connections with exceptional peers.",
         "sentence_cn": "倘若你能在本周末下定决心克服怠惰出席参加这场高规格的青年领袖峰会论坛，你必将在现场深度结识并链接上一大批在各个专业领域极具非凡才华与远见卓识的同龄翘楚！",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_10_2",
@@ -17391,7 +17391,7 @@
         "sentence_index": 2,
         "sentence_en": "If we don't act aggressively against climate change now, future generations will suffer immensely.",
         "sentence_cn": "倘若整个人类文明社会在当下这个严峻历史节点，依然不能以壮士断腕的铁血雷霆决绝意志全面打响遏制全球气候剧烈变暖的绿色攻坚战役，那么等待我们子孙后代的必将是生灵涂炭的漫长无穷苦难！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_10_3",
@@ -17399,7 +17399,7 @@
         "sentence_index": 3,
         "sentence_en": "If you fail to plan your academic semester strategically, you plan to fail inevitably.",
         "sentence_cn": "这是一句在全美常春藤盟校老教授口中广为流传的至理警世恒言：‘一个人倘若在学期伊始未能以战略高度审慎精细地为自己谋篇布局规划求学生涯，那么他在事实上便等于是在处心积虑地规划着自己的惨烈溃败！’",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_up_10_4",
@@ -17407,7 +17407,7 @@
         "sentence_index": 4,
         "sentence_en": "Every conscious choice made today casts a powerful vote for the person you become tomorrow.",
         "sentence_cn": "你在今天这个平淡无奇的日子里所做出的每一个看似微不足道的清醒自觉自律选择，其本质上都在无形中代表着你在命运的选票箱里，为你明天最终蜕变成一个怎样卓越挺拔的人郑重投下了一张具有千钧之重的一票！",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_1_1",
@@ -17415,7 +17415,7 @@
         "sentence_index": 1,
         "sentence_en": "What's the matter with you, young man? I have a severe stomachache and feel dizzy.",
         "sentence_cn": "你怎么了年轻人，身体哪里觉得不对劲？我此刻下腹部正经历如刀割般的剧烈绞痛，而且眼前发黑头晕目眩站立不稳。",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_1_2",
@@ -17423,7 +17423,7 @@
         "sentence_index": 2,
         "sentence_en": "You should lie down, take this fever-reducing medicine, and drink plenty of warm water.",
         "sentence_cn": "你现在必须立刻就地平躺静卧，温水送服下这粒高效退烧抗炎胶囊，并在接下来的数小时内持续大量补充温热白开水。",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_1_3",
@@ -17431,7 +17431,7 @@
         "sentence_index": 3,
         "sentence_en": "The heroic bus driver stopped the vehicle instantly to rescue an elderly passenger.",
         "sentence_cn": "那位英勇无畏的模范公交车老司机在察觉到后排异样的一瞬间，当机立断一脚踩下紧急刹车驻车制动，争分夺秒联手乘客全力施救突发心梗的古稀老人！",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_1_4",
@@ -17439,7 +17439,7 @@
         "sentence_index": 4,
         "sentence_en": "Mastering fundamental CPR and first-aid protocols empowers ordinary people to save lives.",
         "sentence_cn": "在青少年群体中大范围高标准普及心肺复苏CPR按压与止血包扎等急救硬核技能，能够赋予每一个普通平凡人在死神面前挺身而出改写生命的底气与奇迹！",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_2_1",
@@ -17447,7 +17447,7 @@
         "sentence_index": 1,
         "sentence_en": "We are organizing a student volunteer group to clean up litter in the municipal park.",
         "sentence_cn": "我们共青团支部目前正在紧锣密鼓发起组织一支由青年中学生骨干带头的志愿奉献突击队，专程前往市政中心公园清理绿化带死角垃圾杂物。",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_2_2",
@@ -17455,7 +17455,7 @@
         "sentence_index": 2,
         "sentence_en": "Mario volunteers four hours every weekend to read fascinating books to visually impaired children.",
         "sentence_cn": "品学兼优的马里奥同学在过去三年间坚持每周六牺牲宝贵的半天闲暇时光，义务前往盲童福利特殊教育学校，为那些双目失明的心灵之窗朗读精彩纷呈的盲文大书。",
-        "image_url": "/illustrations/k12/classroom.jpg"
+        "image_url": "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_2_3",
@@ -17463,7 +17463,7 @@
         "sentence_index": 3,
         "sentence_en": "Giving your time and compassion to those in need illuminates the deepest corners of society.",
         "sentence_cn": "毫无保留、满怀赤诚地将你宝贵的青春光阴与博爱慈悲同理心无私馈赠给那些深陷困顿绝望之中的弱势同胞，能够如一盏长明神灯般瞬间照亮驱散这人世间最隐秘冰冷的角落！",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_2_4",
@@ -17471,7 +17471,7 @@
         "sentence_index": 4,
         "sentence_en": "Voluntary service is the purest metric measuring the moral soul of a civilized community.",
         "sentence_cn": "在衡量一座现代都市乃至整个社会文明精神图腾究竟能够达到何等崇高深度的考卷面前，公民自发投身志愿服务公益事业的普及度永远是最纯粹、最无可辩驳的金标准试金石！",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_3_1",
@@ -17479,7 +17479,7 @@
         "sentence_index": 1,
         "sentence_en": "Could you please take out the trash and fold the laundry after finishing homework?",
         "sentence_cn": "在把书桌上的各科作业彻底保质保量做完之后，能否劳烦你顺手把厨房门口那大袋生活垃圾拎出去扔掉，并把烘干机里洗净的衣服整齐叠好？",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_3_2",
@@ -17487,7 +17487,7 @@
         "sentence_index": 2,
         "sentence_en": "Could I invite my classmates over for a collaborative science project this afternoon?",
         "sentence_cn": "亲爱的妈妈，我今天下午能否冒昧申请邀请我们实验小组的另外三名同窗好友来咱们家宽敞的客厅，一起并肩动手组装搭建那项复杂的自然科学模型？",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_3_3",
@@ -17495,7 +17495,7 @@
         "sentence_index": 3,
         "sentence_en": "Sharing domestic chores equally fosters a sense of mutual respect within every household.",
         "sentence_cn": "在家庭屋檐之下懂得主动自觉、毫无怨言地共同分担挑起每日柴米油盐洗涮烹饪等繁琐家务重担，能够在无形中春风化雨般孕育夯实家庭成员之间互相体谅理解的无上深情！",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_3_4",
@@ -17503,7 +17503,7 @@
         "sentence_index": 4,
         "sentence_en": "Politeness in phrasing softens rigid demands into affectionate and joyful cooperation.",
         "sentence_cn": "在家庭日常琐碎沟通交流中始终懂得运用饱含温情敬意的礼貌祈使情态句式，能够把生硬冰冷的单向强迫命令，巧妙化解转化为其乐融融、心甘情愿的双向奔赴高效家庭协同！",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_4_1",
@@ -17511,7 +17511,7 @@
         "sentence_index": 1,
         "sentence_en": "Why don't you sit down and have an open, non-defensive dialogue with your father?",
         "sentence_cn": "你为什么不尝试卸下全身那副浑身带刺的防御戒备铠甲，心平气和、坦诚相对地坐在你亲爱的父亲对面，同他开展一场毫无保留、直抒胸臆的成年人级别真诚深度对话呢？",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1511895426328-dc8714191300?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_4_2",
@@ -17519,7 +17519,7 @@
         "sentence_index": 2,
         "sentence_en": "I feel overwhelmed because my parents constantly compare my grades to my brilliant cousin's.",
         "sentence_cn": "我近来内心感到窒息一般的巨大精神内耗与压抑绝望，皆因我的父母总是无休无止、毫无界限感地把我的模考排名同我那位天资过人的神童表兄生搬硬套进行残酷攀比！",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1476703993599-0035a21b17a9?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_4_3",
@@ -17527,7 +17527,7 @@
         "sentence_index": 3,
         "sentence_en": "Communicating vulnerability is not a symptom of weakness; it is the ultimate courageous act.",
         "sentence_cn": "敢于在自己最深爱的至亲家人面前主动袒露展现自己内心的脆弱无助与真实困顿，绝非是懦弱无能的怯懦投降表征，相反它恰恰是人类灵魂所能展现出的最至高无上、最需要勇气的非凡英雄壮举！",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1536640712-4d4c36ff0e4e?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_4_4",
@@ -17535,7 +17535,7 @@
         "sentence_index": 4,
         "sentence_en": "Family friction dissolves under the persistent warmth of mutual empathy and active listening.",
         "sentence_cn": "即便看似再不可调和、坚如磐石的激烈代际家庭隔阂与观念冲突坚冰，只要置身于旷日持久的同理换位思考共情与俯下身子全神贯注倾听的春风暖阳沐浴之下，终将如残雪遇沸汤般寸寸消融殆尽！",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1554995207-c18c203602cb?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_5_1",
@@ -17543,7 +17543,7 @@
         "sentence_index": 1,
         "sentence_en": "What were you doing when the catastrophic rainstorm battered against the windows?",
         "sentence_cn": "当那场数十年一遇、狂风呼啸电闪雷鸣的滔天特大黑色极端暴风雨疯狂肆虐拍打着临街玻璃窗台之际，彼时彼刻的你究竟身在何处、正在全神贯注做着何事？",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_5_2",
@@ -17551,7 +17551,7 @@
         "sentence_index": 2,
         "sentence_en": "I was diligently doing my mathematics homework while my mother was preparing hot tea.",
         "sentence_cn": "在窗外暴雨倾盆的万分凶险惊魂时刻，我正坐在明亮柔和的台灯光晕下心无旁骛攻克着复杂的数学大题，而我慈爱的母亲则正在厨房灶台前为我精心熬煮着姜茶驱寒。",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_5_3",
@@ -17559,7 +17559,7 @@
         "sentence_index": 3,
         "sentence_en": "Millions of viewers were watching television breathlessly when astronauts set foot on the moon.",
         "sentence_cn": "当阿波罗十一号登月舱飞船宇航员阿姆斯特朗将人类历史的第一只探险脚印深深烙印在月球那片苍茫寂寥的尘土之上之际，全球数以亿计的平民大众正屏住呼吸目不转睛死死盯着黑白电视机直播！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_5_4",
@@ -17567,7 +17567,7 @@
         "sentence_index": 4,
         "sentence_en": "Historical turning points forever freeze collective memory into indelible tapestries.",
         "sentence_cn": "整个人类文明演进史上每一个惊天地泣鬼神的划时代历史命运重大历史分水岭拐点时刻，皆如雷霆劈过长空般，将全人类全民族那一刻的集体共同记忆永久深深刻骨铭心地铸造成了一幅幅永不磨灭的巨幅史诗长卷！",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_6_1",
@@ -17575,7 +17575,7 @@
         "sentence_index": 1,
         "sentence_en": "Yu Gong believed that his sons and grandsons would persist in digging away the rugged mountains.",
         "sentence_cn": "白发苍苍却目光如炬的老愚公之所以敢教日月换新天，皆因他自始至终坚信不疑：纵使太行王屋高耸万仞阻绝去路，只要自己的子子孙孙世世代代生生不息、持之以恒移山不止，这苍茫大山就终有被彻底铲平夷为坦途的一天！",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_6_2",
@@ -17583,7 +17583,7 @@
         "sentence_index": 2,
         "sentence_en": "The Monkey King possesses seventy-two supernatural transformations and battles evil tirelessly.",
         "sentence_cn": "名震寰宇的大闹天宫美猴王齐天大圣孙悟空，不仅通晓上天入地、变化多端的七十二般惊天玄妙神通幻化大法，更敢于在西天取经漫漫九九八十一难征程中，挥舞如意金箍棒横扫一切吃人妖魔鬼怪、除恶务尽！",
-        "image_url": "/illustrations/k12/zoo_animals.jpg"
+        "image_url": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_6_3",
@@ -17591,7 +17591,7 @@
         "sentence_index": 3,
         "sentence_en": "Western fairy tales celebrate individual heroism, whereas Eastern mythology honors collective grit.",
         "sentence_cn": "倘若将东西方两大文明古国的神话母题进行深度横向对比剖析便会豁然发现：传统西方童话往往偏好歌颂讴歌单枪匹马力挽狂澜的个人英雄主义屠龙壮举，而厚重雄浑的东方华夏古老神话体系，则自古至今永远在以最深沉的敬畏讴歌弘扬那种‘精卫填海、愚公移山’般为了苍生福祉百折不挠、代代接力死磕的集体主义钢铁意志！",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_6_4",
@@ -17599,7 +17599,7 @@
         "sentence_index": 4,
         "sentence_en": "Ancient folklore endures precisely because it articulates immortal human aspirations.",
         "sentence_cn": "那些穿越数千年漫长历史烟云与朝代兴衰更替却依然在民间千家万户口口相传、历久弥新的古老神话史诗传说，之所以能够拥有永不褪色的磅礴生命力，恰恰正是因为它们在最质朴的原点上，高度浓缩并替全人类道出了那份对于战胜大自然残酷法则、实现彻底自由解放的永恒不朽崇高心愿！",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_7_1",
@@ -17607,7 +17607,7 @@
         "sentence_index": 1,
         "sentence_en": "Mount Qomolangma is the highest and most treacherous peak on Earth, towering at 8,848 meters.",
         "sentence_cn": "横亘在世界屋脊青藏高原之巅的巍峨珠穆朗玛峰，乃是这颗蔚蓝星球上地势最为险峻致命、令人敬畏仰止的最高极寒极点，其傲然刺破苍穹的长空海拔高达八千八百四十八点八六米之巨！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_7_2",
@@ -17615,7 +17615,7 @@
         "sentence_index": 2,
         "sentence_en": "The Sahara Desert is the vastest and most arid subtropical desert landscape across the globe.",
         "sentence_cn": "横跨整个北非大陆腹地的辽阔撒哈拉大沙漠，其苍茫无垠的漫漫黄沙连绵万里，在严酷干旱与物理占地面积维度无愧于全球大盘所有亚热带荒漠中无可撼动的绝对巨无霸！",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_7_3",
@@ -17623,7 +17623,7 @@
         "sentence_index": 3,
         "sentence_en": "China has built world-class conservation reserves to nurse giant pandas back from vulnerability.",
         "sentence_cn": "为了抢救拯救国宝大熊猫免遭灭绝的达摩克利斯之剑厄运，中国政府以前瞻性的生态战略魄力，在西南深山腹地倾力打造了多座世界顶尖水准的大熊猫国家公园自然保护区，成功推动这一百万年古老物种彻底摘掉了‘极度濒危’的凄惨帽子！",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_7_4",
@@ -17631,7 +17631,7 @@
         "sentence_index": 4,
         "sentence_en": "Humility before geographic extremes fosters awe for the fragile biosphere we inhabit.",
         "sentence_cn": "当我们人类置身于这些超越凡俗想象极限的宏伟地理奇观极境面前深鞠一躬之际，心底涌起的那份发自肺腑的敬畏谦卑，恰恰是对我们脚下这方孤悬于浩瀚漆黑宇宙深空之中、生机盎然却又脆弱不堪的蓝色生命绿洲的最深沉敬意与呵护！",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_8_1",
@@ -17639,7 +17639,7 @@
         "sentence_index": 1,
         "sentence_en": "Have you read Robert Louis Stevenson's classic masterpiece Treasure Island yet?",
         "sentence_cn": "在过往的人生阅读涉猎清单之中，你是否已经有幸拜读通读过英国著名文学巨匠罗伯特·路易斯·史蒂文森笔下那部名垂青史、扣人心弦的世界探险探宝文学至高传世名著《金银岛》了？",
-        "image_url": "/illustrations/k12/classroom.jpg"
+        "image_url": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_8_2",
@@ -17647,7 +17647,7 @@
         "sentence_index": 2,
         "sentence_en": "Robinson Crusoe survived on a deserted tropical island for twenty-eight harrowing years.",
         "sentence_cn": "面对全船触礁覆没、举目无亲孤悬海外的绝境死局，孤胆英雄鲁滨逊·克鲁索凭借着人类最原始顽强的求生智慧与巧夺天工的双手，硬生生在一座杳无人烟的热带荒岛上艰难顽强生存了整整二十八个惊心动魄、险象环生的春秋！",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_8_3",
@@ -17655,7 +17655,7 @@
         "sentence_index": 3,
         "sentence_en": "Literature transports our consciousness beyond physical boundaries across centuries and continents.",
         "sentence_cn": "伟大传世文学作品所蕴含的无上神奇魔法，恰恰在于它能够轻而易举打破物理肉身所被禁锢锁死的时间与空间双重严苛物理枷锁，携带着我们自由飞翔的灵魂意识跨越数百年光阴长河与重重大洲版图，与古往今来最伟大的灵魂并肩促膝长谈！",
-        "image_url": "/illustrations/k12/classroom.jpg"
+        "image_url": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_8_4",
@@ -17663,7 +17663,7 @@
         "sentence_index": 4,
         "sentence_en": "A well-read mind is fortified against superficiality, prejudice, and intellectual stagnation.",
         "sentence_cn": "一个自幼饱读经书、腹有诗书气自华的丰盈深邃学者头脑，早已在长年累月的精神食粮淬炼之中，为自身构筑起了坚不可摧的无敌精神堡垒，天然免疫并绝缘于任何浮躁浅薄的庸俗流毒、狭隘偏见与认知思维的停滞僵化！",
-        "image_url": "/illustrations/k12/classroom.jpg"
+        "image_url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_9_1",
@@ -17671,7 +17671,7 @@
         "sentence_index": 1,
         "sentence_en": "Have you ever visited the awe-inspiring Terracotta Army mausoleum in historic Xi'an?",
         "sentence_cn": "在你的过往人生游历见闻履历中，你是否曾有机会亲临底蕴雄厚悠久的十三朝古都西安，亲眼瞻仰目睹过那一尊尊沉睡两千年后破土重见天日、令举世为之倒吸凉气震撼惊叹的秦始皇兵马俑地下军阵军容奇迹？",
-        "image_url": "/illustrations/k12/colors_art.jpg"
+        "image_url": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_9_2",
@@ -17679,7 +17679,7 @@
         "sentence_index": 2,
         "sentence_en": "The science and technology museum offers interactive exhibits elucidating fundamental quantum mechanics.",
         "sentence_cn": "这座斥巨资新建的现代化综合性前沿国家级自然科学技术馆内部，精心布设了数十套顶尖的多模态交互式沉浸体验展项装置，旨在以通俗直观、生动有趣的手法向广大青少年前沿科普阐释最深奥复杂的量子力学基本物理公理法则！",
-        "image_url": "/illustrations/k12/colors_art.jpg"
+        "image_url": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_9_3",
@@ -17687,7 +17687,7 @@
         "sentence_index": 3,
         "sentence_en": "Singapore combines lush tropical greenery, futuristic gardens, and multicultural culinary diversity seamlessly.",
         "sentence_cn": "享誉全球的璀璨星洲花园城市国家新加坡，在弹丸之地极其令人叹为观止地将郁郁葱葱的热带雨林生态植被景观、极具科幻未来感的水上擎天树超级温室穹顶花园，以及多元文明兼容并包的饕餮风味美食餐饮文化给做到了天衣无缝、登峰造极的极致交融！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_9_4",
@@ -17695,7 +17695,7 @@
         "sentence_index": 4,
         "sentence_en": "Broadening experiential horizons inoculates youth against provincialism and close-minded biases.",
         "sentence_cn": "在青春年少世界观成型定格的黄金关键阶段，多走出国门放眼看世界、全方位拓宽丰富个人的眼界见闻与生活阅历底色，能够像注射最强强效疫苗一样，彻底免疫并终身涤除狭隘坐井观天的乡土狭隘狭隘偏见与盲目自大的闭目塞听认知闭环！",
-        "image_url": "/illustrations/k12/cat_table.jpg"
+        "image_url": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_10_1",
@@ -17703,7 +17703,7 @@
         "sentence_index": 1,
         "sentence_en": "How long have you owned this vintage steel bicycle? I have had it for three full years.",
         "sentence_cn": "这一辆被擦拭得锃光瓦亮、齿轮链条保养完好的复古钢架老自行车你究竟购置拥有多长时间啦？屈指一算，它陪伴着我迎风破浪在求学通勤路上奔波穿梭，已经整整长达足足三个春秋冬夏了。",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_10_2",
@@ -17711,7 +17711,7 @@
         "sentence_index": 2,
         "sentence_en": "My family decided to hold a community yard sale to clear out nostalgic memorabilia.",
         "sentence_cn": "经过全家老小一致表决同意，我们决定在本周日风和日丽的上午，在自家向阳的前院草坪上热热闹闹举办一场别开生面的社区跳蚤旧物慈善义卖市集，把那些封存在储物间阁楼里陪伴童年成长的怀旧玩具纪念品拿出来广结善缘。",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_10_3",
@@ -17719,7 +17719,7 @@
         "sentence_index": 3,
         "sentence_en": "Old objects serve as tangible time capsules anchoring our most innocent childhood moments.",
         "sentence_cn": "那些饱经岁月摩挲打磨、表面甚至泛出温润包浆的老旧日常器物，其真正不菲的价值绝非在于它标牌上的折旧金钱价格，它们宛如一枚枚实实在在触手可及的物质时间胶囊时光机，牢牢锚定并永远庇护着我们那段最为清澈无邪、天真烂漫的最初金色童年美好记忆！",
-        "image_url": "/illustrations/k12/morning_kid.jpg"
+        "image_url": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_8_down_10_4",
@@ -17727,7 +17727,7 @@
         "sentence_index": 4,
         "sentence_en": "Letting go of material possessions teaches grace, while the intangible love remains forever untouched.",
         "sentence_cn": "在岁月滚滚向前的大浪淘沙中，坦然学会同那些曾陪伴过自己的物质具象旧物件微笑道别释怀放手，教会了一个人何为落落大方的优雅豁达舍得之道；因为所有人都明白：那些在岁月深处沉淀下的、无形而炙热的真挚亲情与同窗之爱，将穿越时空万劫长青，永远毫发无伤地驻留在我们心灵最柔软深处！",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_1_1",
@@ -17735,7 +17735,7 @@
         "sentence_index": 1,
         "sentence_en": "How do you learn English grammar so effectively? I study by making vocabulary flashcards.",
         "sentence_cn": "你在日常复习备考中究竟是凭借何等行之有效的神奇法门，把庞杂繁复的英语语法与句型结构攻克得如此透彻游刃有余？我平日里一贯坚持通过亲手整理制作分类单词语法便携抽认卡来强化高频记忆回溯。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_1_2",
@@ -17743,7 +17743,7 @@
         "sentence_index": 2,
         "sentence_en": "Reading aloud every morning dramatically improves pronunciation, oral fluency, and memory retention.",
         "sentence_cn": "在每天清晨迎着第一缕朝阳坚持开展为期二十分钟的全神贯注大声朗读晨读，不仅能够立竿见影地大幅纠偏你的发音口型咬字缺陷、极大催化你的口语流利输出表达度，更能在更深层面上数倍巩固强化大脑海马体对核心语言资产的长期神经记忆固化！",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_1_3",
@@ -17751,7 +17751,7 @@
         "sentence_index": 3,
         "sentence_en": "Do not be afraid of making grammatical errors; mistakes are the stepping stones to true mastery.",
         "sentence_cn": "在张嘴开口说英语与提笔撰写高分作文的实战训练过程中，千千万万不要杯弓蛇影、畏首畏尾地害怕出现任何微小的语法瑕疵与拼写笔误；跌倒爬起的每一个试错教训，皆是通往最终炉火纯青精深造诣的不可或缺铺路基石！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_1_4",
@@ -17759,7 +17759,7 @@
         "sentence_index": 4,
         "sentence_en": "Metacognitive awareness of how you absorb knowledge unlocks lifelong learning velocity.",
         "sentence_cn": "在浩瀚的知识海洋中，一个人唯有在内心深处真正觉醒建立起对自己究竟‘如何接收、过滤、消化并重构知识底层信息流’的元认知监控自省力，方能彻底打破智力平庸枷锁，解锁终身以几何级数狂飙突进的超强自主学习进化时速！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_2_1",
@@ -17767,7 +17767,7 @@
         "sentence_index": 1,
         "sentence_en": "I believe that the Mid-Autumn Festival is the most romantic celebration in Chinese culture.",
         "sentence_cn": "在历经岁月淘洗沉淀的华夏千年传统民俗节日长卷中，我始终坚定地认为：八月十五中秋佳节无疑是东方文明大智慧中最为含蓄婉转、浪漫入骨且极具东方美学神韵的阖家团聚盛大庆典仪式！",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1513151233558-d860c5398176?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_2_2",
@@ -17775,7 +17775,7 @@
         "sentence_index": 2,
         "sentence_en": "The legend of Chang'e flying to the moon illustrates humanity's timeless fascination with the cosmos.",
         "sentence_cn": "在民间千家万户流传了数千年的凄美浪漫神话‘嫦娥奔月’故事传说，生动而深刻地在文明源头便淋漓尽致地展现刻画出了华夏先民乃至全人类对于那片清冷高悬的浩瀚神秘苍穹宇宙亘古未变的无限神往与浪漫求索！",
-        "image_url": "/illustrations/k12/colors_art.jpg"
+        "image_url": "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_2_3",
@@ -17783,7 +17783,7 @@
         "sentence_index": 3,
         "sentence_en": "Thanksgiving in North America serves as a poignant reminder to count our everyday blessings with gratitude.",
         "sentence_cn": "每年金秋深冬交汇之际在北美大陆隆重上演的传统感恩节大聚餐，其背后最直击人心的深层文化内核，便是在于以庄严温情的节日仪式感，当头棒喝般警醒世人在日复一日庸碌奔波的生活洪流中停下脚步，带着由衷的谦卑敬畏去细数并感恩生命中所拥有的每一份来自上天的馈赠与亲友相伴！",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1467810563316-b5476525c0f9?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_2_4",
@@ -17791,7 +17791,7 @@
         "sentence_index": 4,
         "sentence_en": "Subordinate noun clauses elevate conversational and essay sophistication in competitive exams.",
         "sentence_cn": "在各类中考与中高级英语学术测评选拔大考的硬核评分标准中，能否娴熟地在长篇写作与口语论述中自如驾驭运用宾语从句、表语从句及同位语从句等名词性复合从属复合从句句式结构，乃是拉开考生学术思维层次与语言档次等级的最关键分水岭！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_3_1",
@@ -17799,7 +17799,7 @@
         "sentence_index": 1,
         "sentence_en": "Excuse me, could you please tell me where I can purchase high-speed train tickets?",
         "sentence_cn": "打扰一下这位尊敬的女士，能否劳驾您为我指引一下，我究竟应该前往何处的大厅售票窗口才能顺利便捷地购买到前往省会的高铁客运车票？",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_3_2",
@@ -17807,7 +17807,7 @@
         "sentence_index": 2,
         "sentence_en": "Do you happen to know whether the national heritage museum is open to the public on Mondays?",
         "sentence_cn": "不知您手头上是否恰好清楚知晓，那座著名的国家级非物质文化遗产历史博物馆，在每逢星期一的常规闭馆维护日里是否依然会面向外地游客破例开放参观？",
-        "image_url": "/illustrations/k12/colors_art.jpg"
+        "image_url": "https://images.unsplash.com/photo-1556761175-b413da4baf72?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_3_3",
@@ -17815,7 +17815,7 @@
         "sentence_index": 3,
         "sentence_en": "Transforming blunt direct questions into polished indirect structures exhibits diplomatic refinement.",
         "sentence_cn": "在跨国涉外高阶商务社交与高端人际往来语境中，懂得极其敏锐自如地将那些可能显得过于生硬唐突的直球式直接疑问句，巧妙润色转化为优雅得体、文质彬彬的嵌入式间接复合疑问句式，最能彰显出一个人身上所深植的顶尖外交官式精英教养与儒雅谈吐底蕴！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_3_4",
@@ -17823,7 +17823,7 @@
         "sentence_index": 4,
         "sentence_en": "Polite phrasing lubricates social friction and unlocks willing assistance from strangers instantly.",
         "sentence_cn": "在陌生冰冷的现代都市人海森林中，一句饱含温度与修养的优雅礼貌客套措辞，宛如最神奇的高级人际关系润滑剂，往往能够在一眨眼的瞬息之间彻底卸下陌生人内心的所有戒备坚冰，为你赢得对方发自内心、毫无保留的热情慷慨相助！",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_4_1",
@@ -17831,7 +17831,7 @@
         "sentence_index": 1,
         "sentence_en": "I used to be terrified of speaking in front of crowds, but now I command debates boldly.",
         "sentence_cn": "在数载之前的中学低年级萌芽岁月里，我曾经是一个连在几十人班级众目睽睽之下开口站立发言都会双腿打颤、面红耳赤的极度胆小自卑少年；然而凝视今朝，我已然能够毫无惧色、气场全开地在全校大型辩论赛总决赛讲台前挥斥方遒、舌战群儒！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_4_2",
@@ -17839,7 +17839,7 @@
         "sentence_index": 2,
         "sentence_en": "My hometown used to be an impoverished secluded village; now it flourishes as an eco-tourism hub.",
         "sentence_cn": "生我养我的故乡古老热土，在二十年前曾经是一个交通闭塞险阻、经济极度贫困凋敝的大山深处穷乡僻壤；然而伴随着国家乡村振兴浩荡东风的强力吹拂，如今它已然华丽蜕变腾飞为一座游人如织、绿水青山就是金山银山的全国标杆级生态全域旅游度假胜地！",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_4_3",
@@ -17847,7 +17847,7 @@
         "sentence_index": 3,
         "sentence_en": "People used to communicate via slow handwritten correspondence; today instantaneous connectivity reigns.",
         "sentence_cn": "在昔日那个车马很慢、书信很远的从前慢时代，人们彼此寄托相思往往不得不依赖于漫长数月等待的墨迹手写纸质书信穿山跨海；而放眼身处当下万物互联互通的数字时代，毫秒级的跨国光纤音视频连接早已如空气水流般成为人类日常不可分割的生存标配！",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_4_4",
@@ -17855,7 +17855,7 @@
         "sentence_index": 4,
         "sentence_en": "Growth is a relentless distillation process whereby past limitations dissolve into present strength.",
         "sentence_cn": "所谓的成长成人，其本质上乃是一场旷日持久、冷酷无情却又伟大壮烈的去伪存真自我精神提纯蒸馏长征；在这场生命的烈火淬炼中，所有过往曾看似不可逾越的性格弱点与恐惧藩篱，终将在岁月的熔炉中彻底消融瓦解，并千锤百炼铸造成为支撑你当下无畏前行的铮铮铁骨！",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_5_1",
@@ -17863,7 +17863,7 @@
         "sentence_index": 1,
         "sentence_en": "These precision microchips are manufactured in high-tech cleanrooms in Shenzhen and exported globally.",
         "sentence_cn": "这批技术参数极其严苛精密的高性能半导体微处理器芯片，全部是在深圳拥有世界顶尖恒温无尘车间标准的现代化晶圆厂房中封装制造而成，并由此整装启航大批量出口畅销至全球上百个工业强国！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_5_2",
@@ -17871,7 +17871,7 @@
         "sentence_index": 2,
         "sentence_en": "Traditional Chinese silk embroidery was hand-woven using fine mulberry threads for millennia.",
         "sentence_cn": "名扬四海、巧夺天工的中华传统非遗苏绣蜀绣等顶级刺绣艺术品，在过去数千年的漫长文明长河中，一直以来皆是由历代世代家传的绝顶匠人，完全纯手工选用最上乘的极细纯天然优质桑蚕丝线，经由数万道繁复工序精雕细琢飞针走线而成！",
-        "image_url": "/illustrations/k12/classroom.jpg"
+        "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_5_3",
@@ -17879,7 +17879,7 @@
         "sentence_index": 3,
         "sentence_en": "Made in China has transitioned from low-cost assembly toward pioneering smart intelligent manufacturing.",
         "sentence_cn": "举世瞩目的‘中国制造’这块金字招牌，在历经数十载卧薪尝胆的深刻产业结构性优化升级蝶变之后，早已彻底决绝告别了过往处于微笑曲线底端的廉价代工组装粗放模式，以势不可挡的雷霆万钧之势，阔步全方位大踏步挺进占据全球高端智能工业研发制造的制高点！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_5_4",
@@ -17887,7 +17887,7 @@
         "sentence_index": 4,
         "sentence_en": "Passive constructions shift analytical focus onto the object undergoing transformation.",
         "sentence_cn": "在严谨规范的科技英文学术写作与政经高阶议论文法体系中，之所以高频大量选用被动语态Passive Voice句式结构，其核心修辞哲学目的恰恰在于能够极其客观冷静、去主观化地将读者的全部聚焦视线，牢牢锚定并牵引至那个正在经历深刻物理或化学工艺转变的客体对象本身！",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_6_1",
@@ -17895,7 +17895,7 @@
         "sentence_index": 1,
         "sentence_en": "The movable-type printing technique was invented by Bi Sheng during the ancient Song Dynasty.",
         "sentence_cn": "在人类知识传播文明史上占据着绝对枢纽核心里程碑地位的活字印刷术，最早是由我国古代北宋时期的伟大平民发明家毕昇在深思熟虑与千万次反复实验中匠心发明面世的！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_6_2",
@@ -17903,7 +17903,7 @@
         "sentence_index": 2,
         "sentence_en": "The telephone was patented by Alexander Graham Bell in 1876, revolutionizing human connection.",
         "sentence_cn": "现代有线双向即时语音通信设备电话机，由发明巨匠亚历山大·格拉汉姆·贝尔于公元1876年正式在全球范围内成功申请并获批核心专利，由此彻底掀起了一场天翻地覆、彻底重塑人类长途沟通链路维度的工业信息革命！",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_6_3",
@@ -17911,7 +17911,7 @@
         "sentence_index": 3,
         "sentence_en": "The steam engine was perfected by James Watt, unleashing the First Industrial Revolution worldwide.",
         "sentence_cn": "近代大工业文明的真正破晓引擎蒸汽机，在经由苏格兰传奇机械工程大师詹姆斯·瓦特的毕生钻研改良与精妙热力学结构优化之后，终于以无可匹敌的澎湃动能，在全球历史大舞台上彻底引爆并释放了波澜壮阔的第一波工业革命狂飙巨浪！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_6_4",
@@ -17919,7 +17919,7 @@
         "sentence_index": 4,
         "sentence_en": "Inventions do not emerge in isolation; they crystallize collective human ingenuity through centuries.",
         "sentence_cn": "世间任何一项足以彪炳史册、开辟崭新纪元的伟大技术发明突破，从来绝非是凭空孤立降临的偶然而为；它本质上是千百年来全人类无数前仆后继的先驱者智慧火花在漫长实践探索长河中不断碰撞、交融并最终迎来水到渠成历史性结晶质变的璀璨果实！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_7_1",
@@ -17927,7 +17927,7 @@
         "sentence_index": 1,
         "sentence_en": "Teenagers should be encouraged to cultivate self-expression, but reasonable safety limits must be enforced.",
         "sentence_cn": "身处价值观与个性蓬勃绽放青春期的中学生，理应受到全社会的充分尊重与正向鼓励，去大胆探索展示积极健康的自我个性表达；然而涉及人身与道德底线的合理必要安全边界公约，同样必须以铁的刚性纪律得到严格贯彻执行！",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_7_2",
@@ -17935,7 +17935,7 @@
         "sentence_index": 2,
         "sentence_en": "Students should not be permitted to bring smartphones into examination halls under any circumstances.",
         "sentence_cn": "无论出于何种冠冕堂皇的借口或特殊客观事由，全体在校考生在正式迈入严肃庄严的国家级或校级大考考场之际，均应当被严词立法规定：在任何极端假设情形下均严禁随身携带任何具有通信计算功能的智能手机设备入场！",
-        "image_url": "/illustrations/k12/cat_table.jpg"
+        "image_url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_7_3",
@@ -17943,7 +17943,7 @@
         "sentence_index": 3,
         "sentence_en": "Harmonious youth development requires autonomy balanced by disciplined parental stewardship.",
         "sentence_cn": "青少年身心心智要想在长周期的漫长求学生涯中迎来最为健康饱满的和谐茁壮成长，既离不开外界给予其足够宽广的大展拳脚的自主自决探索空间，更须臾不可剥离来自为人父母长辈那份饱含慈爱却又极具原则自律约束的理性护航与督导掌舵！",
-        "image_url": "/illustrations/k12/family_home.jpg"
+        "image_url": "https://images.unsplash.com/photo-1544717305-2782549b5136?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_7_4",
@@ -17951,7 +17951,7 @@
         "sentence_index": 4,
         "sentence_en": "Rights and responsibilities are two inseparable sides of the exact same civic coin.",
         "sentence_cn": "在现代法治文明社会的人文公民素养框架大厦基石中，一个享有崇高法定权利的人，必须清醒铭记：个体所享受的主张权利之自由，同其肩膀上所必须硬核扛起的对他人与集体的法定社会责任与契约担当，永远是铸造在同一枚公民道德硬币两面上血肉相连、须臾不可割裂的不可分割整体！",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_8_1",
@@ -17959,7 +17959,7 @@
         "sentence_index": 1,
         "sentence_en": "This French dictionary must belong to Carla because she is the only student studying French here.",
         "sentence_cn": "这本封面考究的精装版原版法汉大词典绝对毫无疑问必定归属于卡拉同学所有，皆因放眼全班所有在籍学生，她是目前全校唯一一位同时在选修攻读第二外语法语的语言尖子生！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_8_2",
@@ -17967,7 +17967,7 @@
         "sentence_index": 2,
         "sentence_en": "The backpack cannot be Mark's; he was absent all week recuperating from an appendectomy.",
         "sentence_cn": "遗落在讲台角落的这个蓝色登山背包断然绝无可能是马克的东西；本周一连整整五天他都因在综合医院接受急性阑尾炎切除手术而一直躺在病房里遵医嘱卧床静养！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_8_3",
@@ -17975,7 +17975,7 @@
         "sentence_index": 3,
         "sentence_en": "The strange footprints in the snow might be a wolf's, but they could also belong to a huge dog.",
         "sentence_cn": "雪地里那些新近留下的深邃可疑未知动物梅花脚印，在理论概率上或许的确有可能是饥肠辘辘的野狼所踩踏出来的，但根据资深护林员的现场勘验，它们也极有可能是某位村民家里圈养的大型猛犬所留下的活动足迹！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_8_4",
@@ -17983,7 +17983,7 @@
         "sentence_index": 4,
         "sentence_en": "Deductive reasoning bridges circumstantial evidence to indisputable objective truth.",
         "sentence_cn": "福尔摩斯式的严密逻辑演绎法推理论断体系，宛如一柄无坚不摧的理性解剖手术刀，能够将纷繁杂乱、看似支离破碎的案发现场客观间接孤证碎片，一步步严丝合缝地无缝搭桥拼接，直至最终彻底还原拼凑出那尊水落石出、坚不可摧的客观绝对铁证真相！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_9_1",
@@ -17991,7 +17991,7 @@
         "sentence_index": 1,
         "sentence_en": "I prefer acoustic musicians who write their own original lyrics and sing with raw soul.",
         "sentence_cn": "在浩瀚如烟海的全球流行乐坛流派之中，我个人始终更加独独偏爱并推崇那些能够凭借自身深厚人文底蕴亲笔谱写原创诗意歌词，且登台开嗓时能够以最质朴纯粹的原生态灵魂真声去震撼击穿听众心灵防线的实力派独立音乐唱作人！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_9_2",
@@ -17999,7 +17999,7 @@
         "sentence_index": 2,
         "sentence_en": "She loves watching cinematic documentaries that explore breathtaking natural biodiversity.",
         "sentence_cn": "在闲暇的周末时光里，她最痴迷的莫过于捧上一杯热饮，全神贯注地静静收看那些由顶尖摄影团队历经数年风餐露宿、以极致电影级超高清画质深入全球各大无人区纵深探寻并全景展现地球上令人叹为观止的壮美生物多样性奇观的高清自然纪录片！",
-        "image_url": "/illustrations/k12/bear.jpg"
+        "image_url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_9_3",
@@ -18007,7 +18007,7 @@
         "sentence_index": 3,
         "sentence_en": "The novel which was recommended by our literature teacher kept me awake until midnight.",
         "sentence_cn": "那本在上周三的语文拓展阅读课上由我们学识渊博的文学老师极力向全班郑重推荐的长篇巨著，其跌宕起伏、扣人心弦的传奇史诗故事情节与深邃的哲学思辨，竟然具有如此强大的魔性吸附力，以至于引得我挑灯夜战手不释卷，直到万籁俱寂的午夜长空依然舍不得合上书页！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1544717305-2782549b5136?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_9_4",
@@ -18015,7 +18015,7 @@
         "sentence_index": 4,
         "sentence_en": "Relative clauses allow writers to embed intricate qualifying details without fragmenting flow.",
         "sentence_cn": "在高端英语学术写作与文学修辞造句的殿堂里，定语从句Attributive Clauses的精妙之处，恰恰在于它能够赋予创作者一种挥洒自如的高维语言掌控调度能力——在绝不割裂切碎主干句子行云流水般的顺畅阅读韵律节拍的前提之下，举重若轻地将颗粒度极细的限定修饰信息与生动背景细节如抽屉般优雅地嵌入句中！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_10_1",
@@ -18023,7 +18023,7 @@
         "sentence_index": 1,
         "sentence_en": "In American business protocol, you are expected to shake hands firmly and look into the other person's eyes.",
         "sentence_cn": "在标准严谨的传统美式主流商务职场社交礼仪规范之中，每逢初次与客户正式会面之时，你被普遍约定俗成地严格要求必须身体微微前倾，以沉稳有力、刚劲自信的姿态同对方坚定相握，并同时用坦荡清澈的目光饱含敬意地直视对方的眼眸！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_10_2",
@@ -18031,7 +18031,7 @@
         "sentence_index": 2,
         "sentence_en": "In Japanese corporate culture, bowing deeply symbolizes profound humility and utmost deference.",
         "sentence_cn": "而在底蕴极其深厚森严的传统日本现代企业职场文化图景中，面对行业尊长或核心大客户之际，将腰身与脊背笔直弯下折成九十度角进行深鞠躬行礼，在深层次文化心理学上深刻象征着自身毫无保留的极致谦卑敬畏、对对方崇高地位的无上尊崇，以及对彼此契约关系的庄重承诺！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1556761175-b413da4baf72?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_10_3",
@@ -18039,7 +18039,7 @@
         "sentence_index": 3,
         "sentence_en": "In Switzerland, arriving even three minutes late to an appointment is regarded as a severe breach of courtesy.",
         "sentence_cn": "身处于将精密钟表制造与时间严谨性刻入民族骨髓基因的瑞士国土之上，凡是与瑞士商务伙伴提前确立约定好的会面日程，你即便仅仅因为路上堵车等客观事由迟到了微不足道的区区三分钟时间，在当地严苛挑剔的社交评价体系中，也同样会被极其无情地直接定性视作一次对社交礼节的严重冒犯与不守信诺！",
-        "image_url": "/illustrations/k12/morning_kid.jpg"
+        "image_url": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_junior_9_all_10_4",
@@ -18047,7 +18047,7 @@
         "sentence_index": 4,
         "sentence_en": "Cross-cultural sensitivity and adaptive etiquette are the indispensable currency of global citizens.",
         "sentence_cn": "在这个地球村各主权经济体与多元文明版图早已深度千丝万缕交织咬合的大交融全球化时代，内心深处对于异质文化的敏锐同理包容感知力，以及在不同文明礼仪规范之间自如无缝切换的跨文化适应驾驭素养，早已毫无争议地演变成为衡量一名二十一世纪真正合格全球化世界精英公民最硬核、最不可或缺的通行硬通货！",
-        "image_url": "/illustrations/k12/dog_playful.jpg"
+        "image_url": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_1_1",
@@ -18055,7 +18055,7 @@
         "sentence_index": 1,
         "sentence_en": "The harder you labor on your academic weaknesses today, the brighter your examination score will shine.",
         "sentence_cn": "你今天在自己薄弱科目的知识漏洞与错题集上倾注挥洒的汗水与心血越是深沉苦熬，在中考考场发榜大喜的日子里，你试卷上最终斩获的耀眼中考总分成绩便越是绚烂夺目！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_1_2",
@@ -18063,7 +18063,7 @@
         "sentence_index": 2,
         "sentence_en": "The more books you devour in youth, the more comprehensive and nuanced your worldview becomes.",
         "sentence_cn": "一个人在年少求知若渴的青春岁月里所涉猎吞吐阅读下的经典书籍越是浩瀚庞大，伴随岁月年轮的积淀，他胸膛中所铸造形成的人生观、世界观与全局大势研判眼光便越是开阔通透、邃密精微！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_1_3",
@@ -18071,7 +18071,7 @@
         "sentence_index": 3,
         "sentence_en": "The earlier you cultivate rigorous self-discipline, the greater control you wield over your destiny.",
         "sentence_cn": "你在人生破晓时分越早地以铁的手腕在体内扎稳筑牢严苛冷峻的终身自律作息习惯，在未来充满惊涛骇浪与未知的漫漫人生征程之中，你所能够随心所欲从容挥洒掌控并扼住自身命运咽喉的战略主动权便越是磅礴坚实！",
-        "image_url": "/illustrations/k12/morning_kid.jpg"
+        "image_url": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_1_4",
@@ -18079,7 +18079,7 @@
         "sentence_index": 4,
         "sentence_en": "Parallel comparative constructions deliver rhythmic momentum and persuasive impact in writing.",
         "sentence_cn": "在各类中考乃至高考英语命题作文的高阶评分标准考量中，工整巧妙地动用‘The+比较级，The+比较级’这种对称平行的递进复合格局句式，能够为你的整篇文章行文瞬间注入气势如虹的磅礴音律节拍与排山倒海般令人折服的高分说服穿透力！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_2_1",
@@ -18087,7 +18087,7 @@
         "sentence_index": 1,
         "sentence_en": "It is crucial for graduating ninth-graders to balance intense revision with restorative sleep.",
         "sentence_cn": "对于即将披挂上阵奔赴中考中考生死决战沙场的全体初三年级毕业班莘莘学子而言，时刻懂得在争分夺秒的高强度题海复习攻坚，与确保每夜拥有深睡眠高质量修复性睡眠之间找寻到科学的动态大平衡，实乃关乎成败的大道法则！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_2_2",
@@ -18095,7 +18095,7 @@
         "sentence_index": 2,
         "sentence_en": "It was extraordinarily kind and generous of the community doctor to volunteer his weekend time.",
         "sentence_cn": "那位德艺双馨、受人敬仰的社区老全科大夫，在刚刚过去的那个礼拜天里，居然毫不犹豫、毫无保留地自愿放弃属于自己的私人休假时光，主动奔赴敬老院为孤寡老人开展全天候义务义诊，这般高风亮节的医者仁心品格实乃令人由衷动容与钦佩万分！",
-        "image_url": "/illustrations/k12/morning_kid.jpg"
+        "image_url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_2_3",
@@ -18103,7 +18103,7 @@
         "sentence_index": 3,
         "sentence_en": "Remember: 'of' evaluates the character of the person, while 'for' evaluates the difficulty of action.",
         "sentence_cn": "请所有初三学子在笔记本上用红笔狠狠牢记这条中考必考考点口诀：当形容词是用于精准品评刻画行事者本人的道德人格品行质地时，介词一律铁定选用‘of’；而当形容词仅仅是用于客观中立评估这项动作本身的难易程度属性时，介词则必须毫无悬念地选用‘for’！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1544717305-2782549b5136?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_2_4",
@@ -18111,7 +18111,7 @@
         "sentence_index": 4,
         "sentence_en": "Using 'It' as an anticipatory dummy subject keeps the sentence head light and balanced.",
         "sentence_cn": "在严谨规范的现代英语句法结构平衡美学中，之所以大范围推崇选用非人称代词‘It’来充当先行形式主语Dummy Subject，其根本逻辑目的便在于能够极其巧妙地避免主语部分头重脚轻的臃肿拖沓，从而让整个主干句式的重心平稳过渡、张弛有度！",
-        "image_url": "/illustrations/k12/classroom.jpg"
+        "image_url": "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_3_1",
@@ -18119,7 +18119,7 @@
         "sentence_index": 1,
         "sentence_en": "The physics examination was so challenging that only three students achieved full marks.",
         "sentence_cn": "本次全市九年级统一期末质量教学抽测统考的物理试卷命题深度是如此险峻刁钻、极具拔高区分度，以至于放眼全区数千名应届中考尖子生大盘，最终能够一分不扣、斩获满分桂冠的考生仅仅只有凤毛麟角的区区三位绝顶学霸！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_3_2",
@@ -18127,7 +18127,7 @@
         "sentence_index": 2,
         "sentence_en": "She gave such an eloquent and touching graduation speech that the entire auditorium wept.",
         "sentence_cn": "她在全校毕业典礼庄严主席台前所发表的那篇饱含深情、词采华茂的告别母校谢师演说，其修辞之华美、情感之真挚炽烈是如此摄人心魄、穿透肺腑，以至于令台下就座的数千名师生与家长在动情处无不潸然泪下、掌声雷动！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_3_3",
@@ -18135,7 +18135,7 @@
         "sentence_index": 3,
         "sentence_en": "Master the fundamental distinction: 'so' modifies adjectives/adverbs, whereas 'such' modifies nouns.",
         "sentence_cn": "请将这一条年年中考必考的失分雷区铁律牢牢焊死在你的语法肌肉记忆之中：副词属性的‘so’在法理上只能用于修饰限定单纯的形容词或副词原级，而具备限定代词属性的‘such’其天职则必须且只能用于修饰限定名词或被形容词修饰包裹的名词短语大实体！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_3_4",
@@ -18143,7 +18143,7 @@
         "sentence_index": 4,
         "sentence_en": "These correlative intensifiers create dramatic narrative impact in your essay climaxes.",
         "sentence_cn": "只要你能在中考英语大作文的谋篇布局叙事大高潮段落之中，不着痕迹、恰到好处地熟练镶嵌进这一套表达因果烈度爆棚的关联强化连词句式，必将能让阅卷名师眼前一亮，瞬间为你的整篇作文赋予如电影大片般的非凡戏剧张力与拔尖得分光环！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_4_1",
@@ -18151,7 +18151,7 @@
         "sentence_index": 1,
         "sentence_en": "The suitcase was too heavy for the exhausted child to lift onto the luggage rack.",
         "sentence_cn": "那个装满了沉重冬装的硬壳大行李箱分量是如此超乎想象地沉重压手，以至于对于那个早已经历长途奔波、精疲力竭的瘦弱幼童而言，他纵使使出吃奶的力气也根本无法凭一己之力将其举过头顶搁置在车厢顶棚的行李架之上。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_4_2",
@@ -18159,7 +18159,7 @@
         "sentence_index": 2,
         "sentence_en": "He is mature and resilient enough to handle constructive criticism without losing composure.",
         "sentence_cn": "经过三年初中大风大浪学业淬炼洗礼后的他，如今在心智心胸层面上早已拥有了足够深沉沉稳的成熟度与抗挫抗逆力，其强大心理素质完全足够从容淡定地坦然包容接纳任何来自恩师与同伴的尖锐批评意见，而绝不会在冲动之下失态破防失衡。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_4_3",
@@ -18167,7 +18167,7 @@
         "sentence_index": 3,
         "sentence_en": "Remember that 'too... to' conveys an inherently negative meaning without needing 'not'.",
         "sentence_cn": "请每一位冲刺中考的考生务必在脑海中拉响一级红色预警警报：在‘too... to...’这一经典句法格式框架内部，其本身早已天然不言自明地蕴含内嵌了‘太……以至于无法/不能办到某事’的强烈否定含义，因而句中千万严禁画蛇添足、错误地再额外添加任何否定词‘not’！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1544717305-2782549b5136?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_4_4",
@@ -18175,7 +18175,7 @@
         "sentence_index": 4,
         "sentence_en": "Be alert: when 'too' is preceded by 'only' or 'all', the meaning flips to intensely positive!",
         "sentence_cn": "然而在此处更要打起十二分精神严防中考出题名师故意布设的终极神坑考点：一旦当副词‘too’的前方冷不丁被前置加上了‘only’或者‘all’这类特殊限定词构成‘only too pleased/ready to do’之时，整句话的语义色彩将瞬间发生惊天大逆转，变成极其肯定强烈的‘非常乐意、喜出望外去办某事’！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_5_1",
@@ -18183,7 +18183,7 @@
         "sentence_index": 1,
         "sentence_en": "Not only does regular exercise enhance physical cardiovascular stamina, but it also sharpens cognitive focus.",
         "sentence_cn": "持之以恒、雷打不动地长期投身于规律性的有氧体育锻炼，其所能带来的综合生命复利红利是全方位的：它不仅能够显著大幅拔高人体自身的心肺耐力储备天花板，更能够在神经生物学层面上强力激活动态脑区、成倍成倍地大幅锐化你的高阶逻辑专注力！",
-        "image_url": "/illustrations/k12/cat_table.jpg"
+        "image_url": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_5_2",
@@ -18191,7 +18191,7 @@
         "sentence_index": 2,
         "sentence_en": "Not only the head teacher but also all the subject instructors are rooting for your success.",
         "sentence_cn": "在眼前这场决定人生命运轨道的六月中考总决战冲锋号角即将吹响的关头，请你深信你绝非在孤军奋战：不仅你们亲爱的班主任老师，而且包括各学科的所有任课授业恩师在内的整个强大导师天团，自始至终都在身后毫无保留地为你加油助威、为你保驾护航！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_5_3",
@@ -18199,7 +18199,7 @@
         "sentence_index": 3,
         "sentence_en": "Strict rule: when 'not only' starts a sentence, partial inversion of the auxiliary verb is mandatory.",
         "sentence_cn": "请用最高规格红色批注死死记住这条令无数考生惨痛折戟沉沙的拔尖拉分语法死规矩：一旦为了追求极致的强调文学修辞效果而将否定连词词组‘Not only’悍然强行提置到整个主干句子的最句首位置之时，紧随其后的前半句必须强制严格执行部分倒装Partial Inversion，强行将助动词前置！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_5_4",
@@ -18207,7 +18207,7 @@
         "sentence_index": 4,
         "sentence_en": "Proximity rule applies: the verb agrees with the subject closest to it in compound pairings.",
         "sentence_cn": "而在处理由‘not only... but also...’所连接的主语主谓一致Subject-Verb Agreement单复数考题时，则必须严格恪守无可争议的‘就近原则Proximity Rule’——位于谓语动词物理距离最近的那一位主语名词其自身的单复数属性，才是决定谓语动词究竟采用单数还是复数的唯一合法仲裁者！",
-        "image_url": "/illustrations/k12/classroom.jpg"
+        "image_url": "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_6_1",
@@ -18215,7 +18215,7 @@
         "sentence_index": 1,
         "sentence_en": "Neither fear of failure nor exhaustion will deter our resolve to conquer this examination.",
         "sentence_cn": "不论是对中考失利的内心潜在恐惧魔障，亦或是日夜兼程熬夜刷题所带来的生理上的极限肉体疲惫，这二者中的任何一样，都断然休想、绝无可能动摇撼动我们誓要在这场六月大考中斩将夺旗、横扫千军的如铁雄心壮志与钢铁誓愿！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_6_2",
@@ -18223,7 +18223,7 @@
         "sentence_index": 2,
         "sentence_en": "Either you commit wholeheartedly to deliberate revision now, or you harvest bitter regret later.",
         "sentence_cn": "摆在每一位站在中考历史十字路口初三学子面前的客观现实铁律残酷而公正，再无任何第三条投机取巧的捷径可走：要么你从今日此时此刻起便彻底收心敛性、全神贯注破釜沉舟地投入深度的针对性靶向查漏补缺复习，要么等待你在放榜那一刻独自吞下的，便只有撕心裂肺的苦涩懊悔！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_6_3",
@@ -18231,7 +18231,7 @@
         "sentence_index": 3,
         "sentence_en": "Under both structures, the predicate verb must agree strictly with the nearer subject noun.",
         "sentence_cn": "无论是面对表达‘两者皆非、全盘否定’的‘neither... nor’句型，还是面对表达‘二者择一、非此即彼’的‘either... or’复合配对结构，在判定其后方紧跟的谓语动词单复数形态之际，必须铁面无私毫无例外地严格遵照‘就近一致原则’，唯后一个紧邻主语马首是瞻！",
-        "image_url": "/illustrations/k12/classroom.jpg"
+        "image_url": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_6_4",
@@ -18239,7 +18239,7 @@
         "sentence_index": 4,
         "sentence_en": "Crisp and logically airtight, these paired coordinators eliminate verbose redundancy.",
         "sentence_cn": "在初中向高中过渡的学术性逻辑严密议论文中，极其熟练精巧地在关键论证段落排布动用这两套严丝合缝的成双成对并列关联代词武器，能够以雷厉风行的极高文法效率彻底肃清荡涤所有拖泥带水、含混不清的啰嗦废话赘述，令阅卷名师拍案称绝！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_7_1",
@@ -18247,7 +18247,7 @@
         "sentence_index": 1,
         "sentence_en": "As long as you refuse to surrender your vision, no setback can declare permanent defeat.",
         "sentence_cn": "这世间没有任何人能够真正宣布你被打倒出局——只要你自己的内心深处始终拒绝向命运的惊涛骇浪缴械投降屈服、只要你胸膛中那团炙热的理想野心之火依然在熊熊燃烧，那么过往所经历的任何暂时的挫折泥泞与溃退，就永远只配充当成就你传奇加冕的垫脚石背景板！",
-        "image_url": "/illustrations/k12/weather_park.jpg"
+        "image_url": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_7_2",
@@ -18255,7 +18255,7 @@
         "sentence_index": 2,
         "sentence_en": "As soon as the examination proctor distributes the answer sheets, scan the overall structure calmly.",
         "sentence_cn": "在中考终极主战场上，当面容严肃的主考监考名师将封装着命运的密封答题卡与高考试卷袋启封并正式下发分发到你书桌课桌上的那第一秒钟起，切莫慌乱抓笔盲目抢答；请用深呼吸让自己沉静如深潭，在最初的三分钟里气定神闲、全景宏观地将整张试卷的题型题量大势快速通盘鸟瞰一番！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_7_3",
@@ -18263,7 +18263,7 @@
         "sentence_index": 3,
         "sentence_en": "The golden grammar iron law applies: use simple present tense to replace future inside adverbial clauses.",
         "sentence_cn": "请将这一道在全国各省市历年中考单选、语法填空以及完形填空中重复考察率高达百分之百的‘黄金文法天条铁律’以金刚石般的硬度深深烙印铭刻于心：但凡置身于由‘as long as’引导的条件状语从句、或是由‘as soon as/when’引导的时间状语从句内部，无论语境多么指向未来，必须毫无例外一律严格贯彻‘主将从现’（主句用将来时，从句强制动用一般现在时代替一般将来时）！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_7_4",
@@ -18271,7 +18271,7 @@
         "sentence_index": 4,
         "sentence_en": "Temporal and conditional connectors orchestrate logical momentum, bridging premises to outcomes.",
         "sentence_cn": "各类经由严密筛选锤炼的时间连词与条件状语从属连接词，宛如一整座交响乐团中那位掌控全局乐章起承转合的顶级首席指挥大师手中的指挥棒，能够在毫厘之间精准调度全篇行文的因果推进气势逻辑流速，将前置的宏大战略假定前提同后续必然水到渠成的辉煌结果紧密无缝焊接！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_8_1",
@@ -18279,7 +18279,7 @@
         "sentence_index": 1,
         "sentence_en": "Although the final mock exam proved exceptionally punishing, it revealed vital knowledge blind spots.",
         "sentence_cn": "尽管那场在高考与中考前夕举办的最后一次全真全真模拟冲刺联考的题型难度与扣分严苛程度堪称近乎残酷无情与摧残意志，然而客观冷静审视，它却以最冷酷无私的姿态，在决战打响前的最后关头为我们全景精准无遗漏地扫描排查出了那几处平日里自以为早已掌握的致命知识盲区死角！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_8_2",
@@ -18287,7 +18287,7 @@
         "sentence_index": 2,
         "sentence_en": "Even though external circumstances may fluctuate wildly, internal mental fortitude remains within our grasp.",
         "sentence_cn": "即便身处外部宏观大环境风云变幻莫测、考场临场状态甚至可能会遭遇突发不可控黑天鹅客观变数的惊扰波动，然而一个人内心深处那座经由数千个不眠之夜苦修淬炼而成的强大自制力与钢铁心理防线城堡，其掌控权自始至终都百分之百牢牢握在我们自己这双坚强有力的手中！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_8_3",
@@ -18295,7 +18295,7 @@
         "sentence_index": 3,
         "sentence_en": "Absolute cardinal sin in English syntax: 'although' and 'but' must NEVER appear together in one sentence!",
         "sentence_cn": "请把这道堪称整个初高中英语教学体系中最为经典、最具标志性意义、也让无数粗心大意考生在考卷上痛失宝贵分数的‘第一原罪禁忌红线’大声朗读三遍并刻入骨髓：在同一个独立复合句的主谓宾骨架体系内部，‘Although/Though’（尽管）与并列转折连词‘But’（但是）二者乃是势不两立的死敌，终身绝对严禁在同一句话中同时登台并存！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1544717305-2782549b5136?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_8_4",
@@ -18303,7 +18303,7 @@
         "sentence_index": 4,
         "sentence_en": "Concessive clauses demonstrate nuanced critical thinking by weighing trade-offs objectively.",
         "sentence_cn": "在考场高分议论文与综合学术评述写作之中，敢于并且能够自如熟练调度运用以‘Although/Even though’为代表的让步状语从句Concessive Clauses，能够以无懈可击的雄辩事实向中考阅卷大宗师与阅卷组生动展现出该考生身上所具备的极高水准、能够客观理性公允权衡事物利弊两面性得失的深邃批判性辩证思辨才华！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_9_1",
@@ -18311,7 +18311,7 @@
         "sentence_index": 1,
         "sentence_en": "I spent three dedicated hours reviewing historical dates and memorizing chemistry formulas last night.",
         "sentence_cn": "在昨晚那个万籁俱寂的挑灯夜战备战夜晚，我独自一人坐在案头整整全神贯注‘花费Spend’了整整三个完整小时的宝贵光阴，高密度集中精研复盘梳理了全部近现代世界历史关键大事纪年表，并一字不漏扎实死记硬背下了数十道复杂的初中化学反应方程式！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_9_2",
@@ -18319,7 +18319,7 @@
         "sentence_index": 2,
         "sentence_en": "It takes tremendous grit and unyielding perseverance to master a foreign language from scratch.",
         "sentence_cn": "想要把一门原本全然陌生的异国第二语言从零基础音标启蒙一路摸爬滚打攻克直至能够登台即兴演讲交锋的高维精深境地，其背后‘耗费Take’一个人体内所蕴藏的坚毅意志力心力沉淀与百折不挠的执着苦熬，是凡夫俗子根本无法想象的惊人庞大数量级！",
-        "image_url": "/illustrations/k12/birthday_party.jpg"
+        "image_url": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_9_3",
@@ -18327,7 +18327,7 @@
         "sentence_index": 3,
         "sentence_en": "This advanced scientific graphing calculator cost my parents seventy dollars at the bookstore.",
         "sentence_cn": "这台摆放在我书包铅笔盒旁、能够在毫秒之间绘制出极其精密函数解析曲线图的高级可编程专业自然科学图形计算器，在当初新华大书店的数码文具专柜货架上，实打实‘耗费Cost’了我勤劳简朴的父母足足七十美元整的血汗钱。",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_9_4",
@@ -18335,7 +18335,7 @@
         "sentence_index": 4,
         "sentence_en": "You must pay attention to the subject: 'Human' spends/pays, 'It' takes time, and 'Thing' costs money!",
         "sentence_cn": "请将这句在历年中考中无往而不利、一招制敌秒杀一切辨析选择题的‘四花动词终极通关口诀’大声背诵下来：主语是活生生‘人’的时候，花费金钱时间固定搭配动词‘Spend’（其后接on sth.或in doing sth.）以及付钱的‘Pay for’；当以虚词形式主语‘It’打头时，耗费时光岁月一律动用‘It takes sb. some time to do sth.’；而当主语是冷冰冰无生命的‘商品事物Thing’时，标价几何则必须毫无争议地唯一选用及物动词‘Cost’！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_10_1",
@@ -18343,7 +18343,7 @@
         "sentence_index": 1,
         "sentence_en": "Never in my entire secondary school journey did I encounter a challenge that could break my spirit.",
         "sentence_cn": "纵观回望我整段波澜壮阔、充满欢笑与汗水的中学校园求学生涯长卷，我在这片洒满阳光的母校土地上，从来未曾、也绝无可能哪怕遇到过任何一次足以将我胸膛中那颗高傲挺拔的钢铁灵魂与斗志给彻底击垮折断的绝境灾厄！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_10_2",
@@ -18351,7 +18351,7 @@
         "sentence_index": 2,
         "sentence_en": "Seldom do we realize the transcendent value of a mundane classroom day until graduation beckons.",
         "sentence_cn": "年轻懵懂的莘莘学子在日复一日看似平淡无奇、周而复始的琅琅书声平凡校园课堂日常里，往往‘极少Seldom’能够在当下便当场清醒深刻体悟感知到这一寸寸与同窗恩师相伴晨昏的韶华时光究竟蕴含着何等超越凡俗的无价千金重量；唯有当离别的离歌悄然奏响、栀子花开毕业典礼的钟声在天际尽头缓缓回荡招手之际，所有人方才如梦初醒、泪如雨下！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_10_3",
@@ -18359,7 +18359,7 @@
         "sentence_index": 3,
         "sentence_en": "I do believe that every drop of sweat shed in darkness will illuminate our path on examination day.",
         "sentence_cn": "我的确在灵魂最深处毫无保留、坚如磐石地坚信不疑：我们全体初三将士在无数个无人问津的漆黑寒夜里、在孤灯案头前所默默挥洒滴落进试卷草稿纸纹理之中的每一滴滚烫热汗与心血，终将在我们昂首阔步迈入六月中考终极大决战考场撕开试卷封条的那一刹那，化作照亮我们奔向辉煌胜利彼岸的万丈璀璨万道金芒！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1544717305-2782549b5136?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_zhongkao_core_10_4",
@@ -18367,7 +18367,7 @@
         "sentence_index": 4,
         "sentence_en": "Deploying emphatic 'do' and negative inversions crowns your essay with undeniable literary mastery.",
         "sentence_cn": "在全年中考决定生死的最后大作文收官点睛段落之中，只要你敢于在最饱含战略深情的核心誓言金句处，果断果敢地祭出强调助动词‘I do believe/We do cherish’，抑或是精妙绝伦地排布上一组以‘Never/Seldom/Hardly did we...’为先导的否定倒装排比句式，必将能让阅卷大宗师们在阅卷的瞬息之间拍案惊叹，毫不犹豫、全票一致为你奉上那份令全省全区无数考生梦寐以求的满分特优皇冠！",
-        "image_url": "/illustrations/k12/school_gate.jpg"
+        "image_url": "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&q=80&auto=format&fit=crop"
       },
       {
         "id": "s_tm_senior_1_up_1_1",
