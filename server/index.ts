@@ -1870,6 +1870,7 @@ app.get('/api/lessons/:id', async (req, res) => {
       completedCount: lesson.completed_count,
       isRecent: Boolean(lesson.is_recent),
       sentences: sRows.map(s => ({
+        id: s.id,
         index: s.sentence_index,
         sentenceEn: s.sentence_en,
         sentenceCn: s.sentence_cn,
@@ -1879,6 +1880,47 @@ app.get('/api/lessons/:id', async (req, res) => {
     })
   } catch (err: unknown) {
     res.status(500).json({ error: (err as Error).message })
+  }
+})
+
+// Update a single sentence's attributes (content, translation, illustration imageUrl)
+app.put('/api/sentences/:id', requireAdmin, async (req, res) => {
+  try {
+    const { id } = req.params
+    const { sentenceEn, sentenceCn, imageUrl } = req.body || {}
+
+    const [existingRows] = await pool.query<any[]>('SELECT * FROM sentences WHERE id = ?;', [id])
+    if (existingRows.length === 0) {
+      return res.status(404).json({ success: false, error: 'Sentence not found' })
+    }
+    const existing = existingRows[0]
+    const nextEn = typeof sentenceEn === 'string' ? sentenceEn.trim() : existing.sentence_en
+    const nextCn = typeof sentenceCn === 'string' ? sentenceCn.trim() : existing.sentence_cn
+    const nextImg = imageUrl === undefined
+      ? existing.image_url
+      : (typeof imageUrl === 'string' && imageUrl.trim() ? imageUrl.trim() : null)
+
+    if (!nextEn) {
+      return res.status(400).json({ success: false, error: '英文句子内容不能为空' })
+    }
+
+    await pool.query(
+      'UPDATE sentences SET sentence_en = ?, sentence_cn = ?, image_url = ? WHERE id = ?;',
+      [nextEn, nextCn, nextImg, id]
+    )
+
+    res.json({
+      success: true,
+      sentence: {
+        id,
+        index: existing.sentence_index,
+        sentenceEn: nextEn,
+        sentenceCn: nextCn,
+        imageUrl: nextImg,
+      },
+    })
+  } catch (err: unknown) {
+    res.status(500).json({ success: false, error: (err as Error).message })
   }
 })
 

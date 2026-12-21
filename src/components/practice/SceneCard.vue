@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, ref, watch } from 'vue'
 import {
   Plane,
   Coffee,
@@ -116,23 +116,43 @@ const matchedScene = computed<SceneTheme>(() => {
   return SCENES[SCENES.length - 1]
 })
 
-const hasRealImage = computed(() => Boolean(props.imageUrl && props.imageUrl.trim()))
+const imageError = ref(false)
+watch(() => props.imageUrl, () => {
+  imageError.value = false
+})
+
+const hasRealImage = computed(() => Boolean(props.imageUrl && props.imageUrl.trim() && !imageError.value))
 </script>
 
 <template>
   <!-- Real sentence illustration when available -->
   <div
     v-if="hasRealImage"
-    class="w-60 h-36 rounded-2xl overflow-hidden shadow-2xl border border-[#2c3554] bg-slate-800 shrink-0 transition-all duration-300"
+    class="relative w-full max-w-[30rem] md:max-w-[36rem] h-44 sm:h-52 md:h-60 rounded-2xl overflow-hidden shadow-xl border border-black/10 dark:border-white/10 bg-slate-200 dark:bg-slate-800 shrink-0 transition-all duration-300 group"
   >
-    <img :src="imageUrl!" alt="场景配图" class="w-full h-full object-cover" />
+    <img
+      :src="imageUrl!"
+      alt="场景配图"
+      class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+      loading="eager"
+      @error="imageError = true"
+    />
+    <div class="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-black/50 via-black/15 to-transparent pointer-events-none flex items-end justify-between px-3.5 pb-2">
+      <span class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-white/95 drop-shadow">
+        <component :is="matchedScene.icon || Compass" class="w-3.5 h-3.5" />
+        {{ matchedScene.label }}
+      </span>
+      <span v-if="lessonTitle || courseTitle" class="text-[10px] text-white/85 truncate max-w-[14rem] drop-shadow">
+        {{ lessonTitle || courseTitle }}
+      </span>
+    </div>
   </div>
 
   <!-- Rich offline-safe scene illustration fallback when sentence has no imageUrl -->
   <div
     v-else
     :class="[
-      'relative w-64 h-32 rounded-2xl overflow-hidden border shadow-xl shrink-0 flex items-center justify-center bg-gradient-to-br transition-all duration-300',
+      'relative w-full max-w-[30rem] md:max-w-[36rem] h-44 sm:h-52 md:h-60 rounded-2xl overflow-hidden border shadow-xl shrink-0 flex items-center justify-center bg-gradient-to-br transition-all duration-300',
       matchedScene.gradient,
       matchedScene.ring
     ]"

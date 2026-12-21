@@ -1230,8 +1230,8 @@ function handleGlobalKeydown(e: KeyboardEvent) {
     </header>
 
     <!-- Main Practice Center Stage -->
-    <main class="flex-1 flex flex-col items-center justify-center p-5 md:p-6 overflow-y-auto relative">
-      <div v-if="currentSentence" class="w-full max-w-3xl flex flex-col items-center text-center space-y-5">
+    <main class="flex-1 flex flex-col items-center justify-center px-4 py-3 overflow-y-auto relative">
+      <div v-if="currentSentence" class="w-full max-w-4xl flex flex-col items-center text-center space-y-2.5 md:space-y-3">
         <!-- Scene Illustration Card (real photo when available, rich offline scene card otherwise) -->
         <SceneCard
           v-if="practiceStore.showImage"
@@ -1388,7 +1388,7 @@ function handleGlobalKeydown(e: KeyboardEvent) {
               <!-- 抽出的单个单词核心聚焦卡片 -->
               <div
                 :class="[
-                  'split-core-card relative flex flex-col items-center justify-center p-6 md:p-8 rounded-3xl border select-none w-full max-w-xl mx-auto shadow-2xl transition-all duration-200',
+                  'split-core-card relative flex flex-col items-center justify-center p-4 md:p-5 rounded-2xl border select-none w-full max-w-xl mx-auto shadow-xl transition-all duration-200',
                   practiceStore.isShaking ? 'animate-shake' : '',
                   'bg-[#121629]/95 border-indigo-500/40 shadow-indigo-500/10'
                 ]"
@@ -1445,7 +1445,7 @@ function handleGlobalKeydown(e: KeyboardEvent) {
                 </div>
 
                 <!-- 核心大号输入槽位 -->
-                <div class="flex items-center justify-center min-w-[14rem] py-4 px-8 rounded-2xl bg-[#090b14] border-2 border-[#222942] shadow-inner text-3xl md:text-4xl font-bold font-mono tracking-widest my-3">
+                <div class="flex items-center justify-center min-w-[12rem] py-2.5 px-6 rounded-2xl bg-[#090b14] border-2 border-[#222942] shadow-inner text-2xl md:text-3xl font-bold font-mono tracking-widest my-2">
                   <template v-for="(char, cIdx) in (currentSplitWord?.raw || '')" :key="cIdx">
                     <!-- 已输入字符 -->
                     <span
@@ -1498,7 +1498,7 @@ function handleGlobalKeydown(e: KeyboardEvent) {
             <div
               v-else
               :class="[
-                'flex flex-wrap items-center justify-center gap-3.5 py-4 text-2xl font-bold font-mono tracking-wider',
+                'flex flex-wrap items-center justify-center gap-2 py-1.5 text-lg md:text-xl font-bold font-mono tracking-wider',
                 practiceStore.isShaking ? 'animate-shake' : ''
               ]"
             >
@@ -1507,7 +1507,7 @@ function handleGlobalKeydown(e: KeyboardEvent) {
                 :key="w.index"
                 @click="selectWord(wIdx)"
                 :class="[
-                  'sentence-word-card relative flex flex-col items-center p-2.5 px-3 rounded-2xl transition-all duration-200 cursor-pointer border select-none group',
+                  'sentence-word-card relative flex flex-col items-center py-1.5 px-2.5 rounded-xl transition-all duration-200 cursor-pointer border select-none group',
                   activeWordIndex === wIdx
                     ? 'is-active bg-indigo-950/50 border-indigo-500 shadow-lg shadow-indigo-500/25 scale-[1.04]'
                     : isWordCompleted(wIdx)
@@ -1557,7 +1557,7 @@ function handleGlobalKeydown(e: KeyboardEvent) {
                 <!-- Underline Status Indicator -->
                 <div
                   :class="[
-                    'w-full h-1 rounded-full mt-2 transition-all duration-200',
+                    'w-full h-0.5 rounded-full mt-1 transition-all duration-200',
                     activeWordIndex === wIdx
                       ? 'bg-teal-400 shadow-sm shadow-teal-400/50'
                       : isWordCompleted(wIdx)
@@ -1569,7 +1569,7 @@ function handleGlobalKeydown(e: KeyboardEvent) {
                 <!-- Meaning Label (if available) -->
                 <div
                   v-if="w.meaning"
-                  class="text-[10px] font-sans font-normal text-slate-400 mt-1 max-w-[6.5rem] truncate text-center"
+                  class="text-[10px] font-sans font-normal text-slate-400 mt-0.5 max-w-[6rem] truncate text-center"
                   :title="w.meaning"
                 >
                   {{ w.meaning }}
